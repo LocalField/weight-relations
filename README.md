@@ -27,7 +27,7 @@ Measurements never certify mathematics here. Numerical records are exported with
 ## Reproduce
 
 ```sh
-python -m pip install -e '.[dev]' && pytest -q        # 374 tests; 5 DuckDB tests skip without duckdb
+python -m pip install -e '.[dev]' && pytest -q        # tests needing the duckdb or oracle extras skip without them
 cd formal && lake exe cache get && lake build && cd .. && python3 formal/check.py   # proofs + axiom audit
 python examples/qwen4_qknorm_scan.py --out results/qwen4-35b-a3b-qknorm-scan.json  # 10 KB of ranged reads
 ```
