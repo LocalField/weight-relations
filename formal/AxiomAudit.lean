@@ -1,0 +1,27 @@
+import WeightRelations
+
+#print axioms WeightRelations.commute_rope_one_iff
+#print axioms WeightRelations.commutes_all_rope_iff_of_angles
+#print axioms WeightRelations.preserves_rope_family_iff
+#print axioms WeightRelations.augmented_rope_kernel_invariant
+#print axioms WeightRelations.plain_frequency_commutant_iff
+#print axioms WeightRelations.plain_frequency_preserves_family_iff
+#print axioms WeightRelations.witness_delta_one
+#print axioms WeightRelations.witness_augmented_delta_one
+#print axioms WeightRelations.rmsNorm_orthogonal
+#print axioms WeightRelations.orthogonal_of_score_invariant
+#print axioms WeightRelations.normScore_scale_invariant_of_eps_zero
+#print axioms WeightRelations.qwen3_score_eq
+#print axioms WeightRelations.qknorm_gauge_of_offsets_zero_one
+#print axioms WeightRelations.gainConj_score_invariant
+#print axioms WeightRelations.qknorm_gauge_int_iff
+#print axioms WeightRelations.qknorm_gauge_iff
+#print axioms WeightRelations.qknorm_gauge_sign_iff
+#print axioms WeightRelations.qwen3_qknorm_gauge_iff
+#print axioms WeightRelations.witness_quarter_turn_symmetric
+#print axioms WeightRelations.witness_quarter_turn_asymmetric
+#print axioms WeightRelations.sublayer_gauge
+#print axioms WeightRelations.stack_gauge
+#print axioms WeightRelations.logits_gauge
+#print axioms WeightRelations.orthogonal_of_sublayer_equivariant
+#print axioms WeightRelations.scale_not_sublayer_symmetry

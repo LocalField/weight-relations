@@ -1,0 +1,541 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/weight-relations/evidence/v0.2.0",
+  "title": "Weight Relations numerical observation v0.2.0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "kind",
+    "subject",
+    "operator",
+    "operator_ir",
+    "normalization",
+    "normalization_tensor",
+    "relative_position",
+    "ir_version",
+    "scope",
+    "gauge_contract",
+    "assumptions",
+    "measurement",
+    "evidence_kind",
+    "verification_status",
+    "formal_status"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "0.2.0"
+    },
+    "kind": {
+      "const": "numerical_observation"
+    },
+    "subject": {
+      "type": "object",
+      "required": [
+        "model_id",
+        "architecture",
+        "config_sha256",
+        "checkpoint_sha256",
+        "layer",
+        "circuit",
+        "query_head",
+        "kv_head"
+      ],
+      "properties": {
+        "model_id": {
+          "type": "string"
+        },
+        "architecture": {
+          "enum": [
+            "qwen2",
+            "qwen3"
+          ]
+        },
+        "config_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "checkpoint_sha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "layer": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "circuit": {
+          "enum": [
+            "qk",
+            "ov"
+          ]
+        },
+        "query_head": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "kv_head": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "operator": {
+      "type": "string"
+    },
+    "operator_ir": {
+      "type": "object",
+      "required": [
+        "left",
+        "right",
+        "composition",
+        "paired_factorization_rule",
+        "assumptions",
+        "normalization",
+        "normalization_tensor",
+        "relative_position",
+        "ir_version"
+      ],
+      "properties": {
+        "left": {
+          "$ref": "#/$defs/factor"
+        },
+        "right": {
+          "$ref": "#/$defs/factor"
+        },
+        "composition": {
+          "const": "left @ right"
+        },
+        "paired_factorization_rule": {
+          "type": "string"
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "normalization": {
+          "enum": [
+            "folded",
+            "unfolded"
+          ]
+        },
+        "normalization_tensor": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "relative_position": {
+          "enum": [
+            0,
+            null
+          ]
+        },
+        "ir_version": {
+          "enum": [
+            "operator_ir_v1",
+            "operator_ir_v2"
+          ]
+        }
+      }
+    },
+    "normalization": {
+      "enum": [
+        "folded",
+        "unfolded"
+      ]
+    },
+    "normalization_tensor": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "relative_position": {
+      "enum": [
+        0,
+        null
+      ]
+    },
+    "ir_version": {
+      "enum": [
+        "operator_ir_v1",
+        "operator_ir_v2"
+      ]
+    },
+    "scope": {
+      "enum": [
+        "weight_only_local_product",
+        "weight_only_rope_delta0",
+        "weight_only_ov",
+        "weight_only_qknorm_delta0"
+      ]
+    },
+    "gauge_contract": {
+      "enum": [
+        "paired_head_factorization_product_v1",
+        "rope_qk_commutant_v2",
+        "paired_head_factorization_product_v2",
+        "rope_qknorm_gauge_v1"
+      ]
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "measurement": {
+      "$ref": "#/$defs/measurement"
+    },
+    "rope_sectors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "plane_index",
+          "frequency",
+          "cosine",
+          "sine"
+        ],
+        "properties": {
+          "plane_index": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "frequency": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "cosine": {
+            "$ref": "#/$defs/measurement"
+          },
+          "sine": {
+            "$ref": "#/$defs/measurement"
+          }
+        }
+      }
+    },
+    "evidence_kind": {
+      "const": "numerical"
+    },
+    "verification_status": {
+      "const": "numerical_only"
+    },
+    "formal_status": {
+      "const": "not_submitted_to_lean"
+    },
+    "qk_norm_planes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "plane_index",
+          "frequency",
+          "q_gains",
+          "k_gains",
+          "q_relative_gap",
+          "k_relative_gap",
+          "q_pair_symmetric",
+          "k_pair_symmetric",
+          "gauge",
+          "formal_reference"
+        ],
+        "properties": {
+          "plane_index": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "frequency": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "q_gains": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "k_gains": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "q_relative_gap": {
+            "type": "number",
+            "minimum": 0
+          },
+          "k_relative_gap": {
+            "type": "number",
+            "minimum": 0
+          },
+          "q_pair_symmetric": {
+            "type": "boolean"
+          },
+          "k_pair_symmetric": {
+            "type": "boolean"
+          },
+          "gauge": {
+            "enum": [
+              "circle",
+              "sign",
+              "outside_theorem"
+            ]
+          },
+          "formal_reference": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "subject": {
+            "properties": {
+              "circuit": {
+                "const": "qk"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "rope_sectors"
+        ],
+        "properties": {
+          "relative_position": {
+            "const": 0
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "relative_position": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "normalization": {
+            "const": "folded"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "normalization_tensor": {
+            "type": "string"
+          },
+          "operator_ir": {
+            "properties": {
+              "normalization_tensor": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "normalization_tensor": {
+            "type": "null"
+          },
+          "operator_ir": {
+            "properties": {
+              "normalization_tensor": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "ir_version": {
+            "const": "operator_ir_v1"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "normalization": {
+            "const": "unfolded"
+          },
+          "scope": {
+            "const": "weight_only_local_product"
+          },
+          "gauge_contract": {
+            "const": "paired_head_factorization_product_v1"
+          },
+          "rope_sectors": {
+            "maxItems": 0
+          }
+        }
+      },
+      "else": {
+        "if": {
+          "properties": {
+            "subject": {
+              "properties": {
+                "circuit": {
+                  "const": "qk"
+                }
+              }
+            }
+          }
+        },
+        "then": {
+          "if": {
+            "properties": {
+              "subject": {
+                "properties": {
+                  "architecture": {
+                    "const": "qwen3"
+                  }
+                }
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "qk_norm_planes"
+            ],
+            "properties": {
+              "scope": {
+                "const": "weight_only_qknorm_delta0"
+              },
+              "gauge_contract": {
+                "const": "rope_qknorm_gauge_v1"
+              },
+              "qk_norm_planes": {
+                "minItems": 1
+              }
+            }
+          },
+          "else": {
+            "not": {
+              "required": [
+                "qk_norm_planes"
+              ]
+            },
+            "properties": {
+              "scope": {
+                "const": "weight_only_rope_delta0"
+              },
+              "gauge_contract": {
+                "const": "rope_qk_commutant_v2"
+              }
+            }
+          }
+        },
+        "else": {
+          "properties": {
+            "scope": {
+              "const": "weight_only_ov"
+            },
+            "gauge_contract": {
+              "const": "paired_head_factorization_product_v2"
+            }
+          },
+          "not": {
+            "required": [
+              "qk_norm_planes"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "factor": {
+      "type": "object",
+      "required": [
+        "tensor",
+        "selection"
+      ],
+      "properties": {
+        "tensor": {
+          "type": "string"
+        },
+        "selection": {
+          "type": "string"
+        }
+      }
+    },
+    "measurement": {
+      "type": "object",
+      "required": [
+        "rank",
+        "rank_tolerance",
+        "structural_rank_bound",
+        "spectral_norm",
+        "frobenius_norm",
+        "nuclear_norm",
+        "stable_rank",
+        "effective_rank",
+        "singular_values"
+      ],
+      "properties": {
+        "rank": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "rank_tolerance": {
+          "type": "number",
+          "minimum": 0
+        },
+        "structural_rank_bound": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "spectral_norm": {
+          "type": "number",
+          "minimum": 0
+        },
+        "frobenius_norm": {
+          "type": "number",
+          "minimum": 0
+        },
+        "nuclear_norm": {
+          "type": "number",
+          "minimum": 0
+        },
+        "stable_rank": {
+          "type": "number",
+          "minimum": 0
+        },
+        "effective_rank": {
+          "type": "number",
+          "minimum": 0
+        },
+        "singular_values": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0
+          }
+        }
+      }
+    }
+  }
+}

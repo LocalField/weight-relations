@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "weight-relations"
+version = "0.4.0"
+description = "Queryable checkpoint archives, tiny SQL reference execution, and weight-only operator circuits"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "safetensors>=0.4"]
+
+[project.optional-dependencies]
+duckdb = ["duckdb>=1.1", "pandas>=2.0"]
+bf16 = ["torch>=2.2"]
+oracle = ["torch>=2.2", "transformers==5.9.0"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+weight-relations = "weight_relations.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
