@@ -107,6 +107,16 @@ def _initialize(db):
         raise
 
 
+def fetch_one(db, sql: str, params=()):
+    """The first row of a query, or None, reading the whole result.
+
+    DuckDB 2 keeps a partly read result open on its connection and refuses any other statement until the result is
+    drained, so a bare ``execute(...).fetchone()`` followed by more work fails there. SQLite is unaffected.
+    """
+    rows = db.execute(sql, params).fetchall()
+    return rows[0] if rows else None
+
+
 def connect_database(path: str | Path):
     p = Path(path)
     p.parent.mkdir(parents=True, exist_ok=True)

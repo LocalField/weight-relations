@@ -13,7 +13,7 @@ import sqlite3
 import sys
 import tempfile
 
-from .storage import connect_database
+from .storage import connect_database, fetch_one
 from .tensor_bits import numeric_values, parse_header, read_header
 
 
@@ -129,7 +129,7 @@ def import_checkpoint(checkpoint: str | Path, db_path: str | Path, model_id: str
     try:
         db.execute("BEGIN TRANSACTION")
         try:
-            if db.execute("SELECT 1 FROM checkpoint_models WHERE model_id=?", (model_id,)).fetchone():
+            if fetch_one(db, "SELECT 1 FROM checkpoint_models WHERE model_id=?", (model_id,)):
                 raise ValueError("checkpoint model_id already exists; choose a new archive ID")
             db.execute("INSERT INTO checkpoint_models VALUES (?, ?, ?)", (model_id, FORMAT_VERSION, ""))
             for name, content in assets.items():
@@ -292,7 +292,7 @@ def export_checkpoint(db_path: str | Path, model_id: str, output: str | Path,
         if not files:
             raise ValueError("SQL checkpoint has no shard files")
         by_name = {row["tensor_name"]: row for row in tensors}
-        scalar_count = db.execute("SELECT count(*) FROM checkpoint_weights WHERE model_id=?", (model_id,)).fetchone()[0]
+        scalar_count = fetch_one(db, "SELECT count(*) FROM checkpoint_weights WHERE model_id=?", (model_id,))[0]
         entries, planned, seen = [], [], set()
         for file in files:
             name = _relative_name(file["file_name"])

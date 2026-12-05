@@ -3,7 +3,7 @@ import sqlite3
 
 import pytest
 
-from weight_relations.storage import connect_database, upsert
+from weight_relations.storage import connect_database, fetch_one, upsert
 
 
 # Original v0.1 DDL, copied from the repository at 52460c5. Keeping it literal
@@ -163,7 +163,7 @@ def test_folded_rows_coexist_with_migrated_unfolded_measurements(legacy_database
             ("neurons", "neuron=0"),
         ]:
             columns = _columns(db, table)
-            original = db.execute(f"SELECT * FROM {table} WHERE {selector}").fetchone()
+            original = fetch_one(db, f"SELECT * FROM {table} WHERE {selector}")
             folded = dict(zip(columns, original))
             folded["normalization"] = "folded"
             if table == "operator_pairs":

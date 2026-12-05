@@ -14,7 +14,7 @@ from pathlib import Path
 import numpy as np
 from .checkpoints import SafetensorsCheckpoint
 from .spectral import gqa_kv_head, qk_circuit, ov_circuit, neuron_features
-from .storage import connect_database, upsert
+from .storage import connect_database, fetch_one, upsert
 from .operator_ir import qk_pair, ov_pair
 from .rope import iter_rope_sectors
 from .qk_norm import FORMAL_REFERENCE, classify_planes
@@ -74,9 +74,9 @@ def ingest(checkpoint: str | Path, db_path: str | Path, model_id: str,
     if cfg.qk_norm:
         counts["qk_norm_planes"] = 0
     try:
-        prior = db.execute("SELECT config_sha256, checkpoint_sha256 FROM models WHERE model_id=?", (model_id,)).fetchone()
+        prior = fetch_one(db, "SELECT config_sha256, checkpoint_sha256 FROM models WHERE model_id=?", (model_id,))
         if prior and prior[1] is None:
-            measured = any(db.execute(f"SELECT 1 FROM {table} WHERE model_id=? LIMIT 1", (model_id,)).fetchone()
+            measured = any(fetch_one(db, f"SELECT 1 FROM {table} WHERE model_id=? LIMIT 1", (model_id,))
                            for table in ("circuits", "neurons", "rope_sectors", "weight_rows", "qk_norm_planes"))
             if measured:
                 raise ValueError("model_id has unhashed measurements; use a new model_id to avoid mixing checkpoints")
@@ -210,7 +210,7 @@ def materialize_rows(checkpoint: str | Path, db_path: str | Path,
     rows = model.rows(tensor_name, max_rows)
     db = connect_database(db_path)
     try:
-        existing = db.execute("SELECT config_sha256, checkpoint_sha256 FROM models WHERE model_id=?", (model_id,)).fetchone()
+        existing = fetch_one(db, "SELECT config_sha256, checkpoint_sha256 FROM models WHERE model_id=?", (model_id,))
         if not existing:
             raise ValueError("ingest the model before materializing raw rows")
         if existing[0] != model.config.config_sha256:
