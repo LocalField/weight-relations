@@ -14,6 +14,7 @@ that measures them in real Qwen checkpoints from the weights alone.
 | 5 | Goedel-Formalizer-V2-8B (a Qwen3): 5 of 2,304 (layer, plane) pairs have a continuous gauge; all others only ±1. | [Qwen3 q/k norm](docs/qwen3-qk-norm.md) | Measured. The 5 may be bf16 coincidences. |
 | 6 | Weights predict behaviour: the bias–bias kernel ranks previous-token heads on Qwen2.5-0.5B. | [preregistration](prereg/previous-token-bias.md), [result](results/previous-token-qwen25-05b.json), [write-up](docs/previous-token-experiment.md) | Registered before inspection. Spearman 0.32; 0 of 100 shuffled-plane controls as high (median 0.096); per layer −0.84 to +0.82. Modest. Related: Li, arXiv:2607.06621 (per-frequency QK spectra; no Qwen models). |
 | 7 | Qwen4-35B-A3B (released 2026-12-04): which results carry over, which do not, and a weight-only q/k-norm scan of its full-attention layers (0 of 320 rotary planes continuous). | [Qwen4](docs/qwen4.md), [scan](results/qwen4-35b-a3b-qknorm-scan.json) | Architecture from primary sources. Partial-RoPE and gated-output statements are derived and numerically checked, not yet in Lean. |
+| 8 | Qwen3.8-27B (dense, Qwen3.5 architecture): the residual O(d) gauge carries (plain pre-norm residual, unlike Qwen4); 0 of 512 rotary planes continuous; stored q and k norm gains bit-identical on 2,038 of 3,072 position-free coordinates (Qwen4: 11 of 1,920). | [Qwen3.8](docs/qwen3.8.md), [scan](results/qwen3.8-27b-qknorm-scan.json), [gain equality](results/qwen3.8-27b-qknorm-gain-equality.json) | Residual carry-over derived and checked on a tiny model built from the Transformers implementation, not proved in Lean for this architecture. Gain equality measured; its explanation is partial. |
 
 The Lean project (`formal/`) builds on Lean 4.29.1 and Mathlib `5e932f97dd`. Its 25 audited results use only
 `propext`, `Classical.choice` and `Quot.sound`, with no `sorry`. See [formal/README.md](formal/README.md).
@@ -30,6 +31,8 @@ Measurements never certify mathematics here. Numerical records are exported with
 python -m pip install -e '.[dev]' && pytest -q        # tests needing the duckdb or oracle extras skip without them
 cd formal && lake exe cache get && lake build && cd .. && python3 formal/check.py   # proofs + axiom audit
 python examples/qwen4_qknorm_scan.py --out results/qwen4-35b-a3b-qknorm-scan.json  # 10 KB of ranged reads
+python examples/qwen4_qknorm_scan.py --repo Qwen/Qwen3.8-27B --revision 37561816e66b5b9153b1b64c10968c18c1e6f4a0 \
+    --out results/qwen3.8-27b-qknorm-scan.json                                    # 16 KB; same for qknorm_gain_equality.py
 ```
 
 The previous-token experiment (finding 6) needs Qwen2.5-0.5B locally; see its write-up.
@@ -191,7 +194,7 @@ checks for each stage.
 
 Licensed under the Apache License 2.0 ([LICENSE](LICENSE)).
 Synthetic tests use no externally licensed checkpoint weights. Files in `results/` hold derived numbers and
-hashes, plus the few gain values they classify, from Qwen2.5-0.5B and Qwen4-35B-A3B (both Apache-2.0).
+hashes, plus the few gain values they classify, from Qwen2.5-0.5B, Qwen4-35B-A3B and Qwen3.8-27B (all Apache-2.0).
 
 ### Selected raw values (SQLite JSON1 or DuckDB JSON)
 

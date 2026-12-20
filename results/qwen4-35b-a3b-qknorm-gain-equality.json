@@ -1,0 +1,206 @@
+{
+ "repo": "Qwen/Qwen4-35B-A3B",
+ "revision": "849378c8db0d4537b7c6731738147378729d8920",
+ "head_dim": 256,
+ "rotary_dim": 64,
+ "full_attention_layers": [
+  3,
+  7,
+  11,
+  15,
+  19,
+  23,
+  27,
+  31,
+  35,
+  39
+ ],
+ "summary": {
+  "q_eq_k_rotary": 10,
+  "rotary_coordinates": 640,
+  "q_eq_k_position_free": 11,
+  "position_free_coordinates": 1920
+ },
+ "layers": [
+  {
+   "layer": 3,
+   "q_eq_k_rotary": 2,
+   "q_eq_k_position_free": 11,
+   "position_free_q": {
+    "min": 0.2255859375,
+    "max": 0.373046875,
+    "bf16_values_in_range": 89,
+    "distinct": 64
+   },
+   "position_free_k": {
+    "min": 0.2275390625,
+    "max": 0.376953125,
+    "bf16_values_in_range": 89,
+    "distinct": 62
+   },
+   "position_free_distinct_products": 92
+  },
+  {
+   "layer": 7,
+   "q_eq_k_rotary": 2,
+   "q_eq_k_position_free": 0,
+   "position_free_q": {
+    "min": 0.34765625,
+    "max": 0.416015625,
+    "bf16_values_in_range": 36,
+    "distinct": 31
+   },
+   "position_free_k": {
+    "min": 0.3515625,
+    "max": 0.41796875,
+    "bf16_values_in_range": 35,
+    "distinct": 33
+   },
+   "position_free_distinct_products": 60
+  },
+  {
+   "layer": 11,
+   "q_eq_k_rotary": 0,
+   "q_eq_k_position_free": 0,
+   "position_free_q": {
+    "min": 0.3828125,
+    "max": 0.53125,
+    "bf16_values_in_range": 69,
+    "distinct": 33
+   },
+   "position_free_k": {
+    "min": 0.388671875,
+    "max": 0.5390625,
+    "bf16_values_in_range": 68,
+    "distinct": 34
+   },
+   "position_free_distinct_products": 70
+  },
+  {
+   "layer": 15,
+   "q_eq_k_rotary": 0,
+   "q_eq_k_position_free": 0,
+   "position_free_q": {
+    "min": 0.4609375,
+    "max": 0.66015625,
+    "bf16_values_in_range": 62,
+    "distinct": 45
+   },
+   "position_free_k": {
+    "min": 0.484375,
+    "max": 0.69921875,
+    "bf16_values_in_range": 60,
+    "distinct": 42
+   },
+   "position_free_distinct_products": 99
+  },
+  {
+   "layer": 19,
+   "q_eq_k_rotary": 1,
+   "q_eq_k_position_free": 0,
+   "position_free_q": {
+    "min": 0.453125,
+    "max": 0.71875,
+    "bf16_values_in_range": 81,
+    "distinct": 45
+   },
+   "position_free_k": {
+    "min": 0.5,
+    "max": 0.8046875,
+    "bf16_values_in_range": 79,
+    "distinct": 40
+   },
+   "position_free_distinct_products": 121
+  },
+  {
+   "layer": 23,
+   "q_eq_k_rotary": 2,
+   "q_eq_k_position_free": 0,
+   "position_free_q": {
+    "min": 0.484375,
+    "max": 0.734375,
+    "bf16_values_in_range": 69,
+    "distinct": 40
+   },
+   "position_free_k": {
+    "min": 0.5390625,
+    "max": 0.83203125,
+    "bf16_values_in_range": 76,
+    "distinct": 39
+   },
+   "position_free_distinct_products": 128
+  },
+  {
+   "layer": 27,
+   "q_eq_k_rotary": 2,
+   "q_eq_k_position_free": 0,
+   "position_free_q": {
+    "min": 0.4921875,
+    "max": 0.76171875,
+    "bf16_values_in_range": 72,
+    "distinct": 44
+   },
+   "position_free_k": {
+    "min": 0.546875,
+    "max": 0.8125,
+    "bf16_values_in_range": 69,
+    "distinct": 47
+   },
+   "position_free_distinct_products": 123
+  },
+  {
+   "layer": 31,
+   "q_eq_k_rotary": 0,
+   "q_eq_k_position_free": 0,
+   "position_free_q": {
+    "min": 0.47265625,
+    "max": 0.7578125,
+    "bf16_values_in_range": 81,
+    "distinct": 51
+   },
+   "position_free_k": {
+    "min": 0.515625,
+    "max": 0.80859375,
+    "bf16_values_in_range": 76,
+    "distinct": 52
+   },
+   "position_free_distinct_products": 133
+  },
+  {
+   "layer": 35,
+   "q_eq_k_rotary": 0,
+   "q_eq_k_position_free": 0,
+   "position_free_q": {
+    "min": 0.25390625,
+    "max": 0.67578125,
+    "bf16_values_in_range": 172,
+    "distinct": 61
+   },
+   "position_free_k": {
+    "min": 0.296875,
+    "max": 0.71484375,
+    "bf16_values_in_range": 160,
+    "distinct": 57
+   },
+   "position_free_distinct_products": 127
+  },
+  {
+   "layer": 39,
+   "q_eq_k_rotary": 1,
+   "q_eq_k_position_free": 0,
+   "position_free_q": {
+    "min": 0.37109375,
+    "max": 0.66796875,
+    "bf16_values_in_range": 110,
+    "distinct": 68
+   },
+   "position_free_k": {
+    "min": 0.41015625,
+    "max": 0.71484375,
+    "bf16_values_in_range": 102,
+    "distinct": 64
+   },
+   "position_free_distinct_products": 150
+  }
+ ]
+}

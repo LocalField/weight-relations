@@ -1,0 +1,7750 @@
+{
+ "repo": "Qwen/Qwen3.8-27B",
+ "revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+ "head_dim": 256,
+ "rotary_dim": 64,
+ "rope_theta": 10000000,
+ "full_attention_layers": [
+  3,
+  7,
+  11,
+  15,
+  19,
+  23,
+  27,
+  31,
+  35,
+  39,
+  43,
+  47,
+  51,
+  55,
+  59,
+  63
+ ],
+ "num_attention_heads": 24,
+ "num_key_value_heads": 4,
+ "gain_rule": "float32 1 + w (Qwen3_5RMSNorm)",
+ "tensors": {
+  "model.language_model.layers.3.self_attn.q_norm.weight": {
+   "sha256_bf16_bytes": "4dfb9b152ad10548a134f39448e62a0c3ddea4d7c79a71ec129ce1603c0cff71",
+   "shard": "model-00001-of-00018.safetensors"
+  },
+  "model.language_model.layers.3.self_attn.k_norm.weight": {
+   "sha256_bf16_bytes": "b46080bc2f1217b8db5df05cc9c6cab7bfa1b6fc7afb492e69a9e8ec2c65c0df",
+   "shard": "model-00001-of-00018.safetensors"
+  },
+  "model.language_model.layers.7.self_attn.q_norm.weight": {
+   "sha256_bf16_bytes": "4f76322778a3ee463e6522dc503f241374a24fc73d9226986d51aaebd8499307",
+   "shard": "model-00002-of-00018.safetensors"
+  },
+  "model.language_model.layers.7.self_attn.k_norm.weight": {
+   "sha256_bf16_bytes": "423b541661be6252b77a685d989a5a112ef25afc7e1c7ede1aeb2a2053a707b7",
+   "shard": "model-00002-of-00018.safetensors"
+  },
+  "model.language_model.layers.11.self_attn.q_norm.weight": {
+   "sha256_bf16_bytes": "3664876a2df3cde45012cac2bddf0187ef9be703be0706c70d6f70f4a9ed66d1",
+   "shard": "model-00004-of-00018.safetensors"
+  },
+  "model.language_model.layers.11.self_attn.k_norm.weight": {
+   "sha256_bf16_bytes": "9c2ed53a82ead56c90d48c395121d135ebc90f8e716af8f546e9b33ebe4b1c4a",
+   "shard": "model-00004-of-00018.safetensors"
+  },
+  "model.language_model.layers.15.self_attn.q_norm.weight": {
+   "sha256_bf16_bytes": "c428f00a5c3384a25ff26661157fc3ed988a0dfdaae1c238be755ab82b1e9c86",
+   "shard": "model-00005-of-00018.safetensors"
+  },
+  "model.language_model.layers.15.self_attn.k_norm.weight": {
+   "sha256_bf16_bytes": "f884f323d2fbdbd3e352d819c5fb02946aba83ef96d749254f00c2bc8ea29eb7",
+   "shard": "model-00005-of-00018.safetensors"
+  },
+  "model.language_model.layers.19.self_attn.q_norm.weight": {
+   "sha256_bf16_bytes": "b44fb2902130a1524e0efd113f17bb073f8d5675c521de3b6f7cf83fb8cde4d4",
+   "shard": "model-00006-of-00018.safetensors"
+  },
+  "model.language_model.layers.19.self_attn.k_norm.weight": {
+   "sha256_bf16_bytes": "232ec62def3938b387649a7427b3a5775c42aa071faaff4038ad8e7895b6b54d",
+   "shard": "model-00006-of-00018.safetensors"
+  },
+  "model.language_model.layers.23.self_attn.q_norm.weight": {
+   "sha256_bf16_bytes": "3a2835aad78aff03d769a1cc5a3255d91efe9a28892e39a4e52e51676be01002",
+   "shard": "model-00007-of-00018.safetensors"
+  },
+  "model.language_model.layers.23.self_attn.k_norm.weight": {
+   "sha256_bf16_bytes": "b062ab100b68148092fd9990e1b22932f1acd4da9898f56f3da8237e72040b22",
+   "shard": "model-00007-of-00018.safetensors"
+  },
+  "model.language_model.layers.27.self_attn.q_norm.weight": {
+   "sha256_bf16_bytes": "99cef3a3aae4e13dda25072ea3840d48f6adae4614351eac72e4936b446e0975",
+   "shard": "model-00008-of-00018.safetensors"
+  },
+  "model.language_model.layers.27.self_attn.k_norm.weight": {
+   "sha256_bf16_bytes": "8badc1af73efc2a7fe627a5da74904b73819f65f21201e314d2cd5e3c7ede793",
+   "shard": "model-00008-of-00018.safetensors"
+  },
+  "model.language_model.layers.31.self_attn.q_norm.weight": {
+   "sha256_bf16_bytes": "bb1d6872ebf6683ed08144f611b2bdc45767cf1bf60a52ebdad53e1002545b01",
+   "shard": "model-00009-of-00018.safetensors"
+  },
+  "model.language_model.layers.31.self_attn.k_norm.weight": {
+   "sha256_bf16_bytes": "ca7aacf4db64c23aea06abff95a349f98031d3fc6bc5ae08be4e5e6485ab9c4c",
+   "shard": "model-00009-of-00018.safetensors"
+  },
+  "model.language_model.layers.35.self_attn.q_norm.weight": {
+   "sha256_bf16_bytes": "38294eadc43d358b10dcbb57cac17d8c9a0756e53229f846c47c46cfab9689a0",
+   "shard": "model-00010-of-00018.safetensors"
+  },
+  "model.language_model.layers.35.self_attn.k_norm.weight": {
+   "sha256_bf16_bytes": "cc3baa1b2dd88a6b6d514a3296e898a0c92ed0eb2218f76c88bcdd9e42c440d0",
+   "shard": "model-00010-of-00018.safetensors"
+  },
+  "model.language_model.layers.39.self_attn.q_norm.weight": {
+   "sha256_bf16_bytes": "ee2afb6548b0f603afbdb539ad6011fa88ed74f776415ae9ef3c893899b5b28d",
+   "shard": "model-00011-of-00018.safetensors"
+  },
+  "model.language_model.layers.39.self_attn.k_norm.weight": {
+   "sha256_bf16_bytes": "378862eb7a42ab8938f4c6f1e90ecff3e6d8430113404670a5c49f9082e279d2",
+   "shard": "model-00011-of-00018.safetensors"
+  },
+  "model.language_model.layers.43.self_attn.q_norm.weight": {
+   "sha256_bf16_bytes": "88097e605c726e221d08f854e251147314441df58825e90ea604b51620b7e0f5",
+   "shard": "model-00012-of-00018.safetensors"
+  },
+  "model.language_model.layers.43.self_attn.k_norm.weight": {
+   "sha256_bf16_bytes": "27a8d7d0f21510fc09f515e644e01bd46d895ca468f447421119b076d3779964",
+   "shard": "model-00012-of-00018.safetensors"
+  },
+  "model.language_model.layers.47.self_attn.q_norm.weight": {
+   "sha256_bf16_bytes": "c414c1293ce4d88e0f189adc3baf802f58c89f5179dcc0b63591aeaea4b21495",
+   "shard": "model-00013-of-00018.safetensors"
+  },
+  "model.language_model.layers.47.self_attn.k_norm.weight": {
+   "sha256_bf16_bytes": "5cc87ad87900570aa3aa1b949ea9556e72bbf87c43c70939e55dffe4c09f89d3",
+   "shard": "model-00013-of-00018.safetensors"
+  },
+  "model.language_model.layers.51.self_attn.q_norm.weight": {
+   "sha256_bf16_bytes": "f6805a093cdd228fde37ebd61fdd5e5cda83ea1a5d142e58e0cce26260c09a41",
+   "shard": "model-00014-of-00018.safetensors"
+  },
+  "model.language_model.layers.51.self_attn.k_norm.weight": {
+   "sha256_bf16_bytes": "56ed90a9fe1afa8a1a28d2039ba35718a0c20e4d17c70a59442e280909b99933",
+   "shard": "model-00014-of-00018.safetensors"
+  },
+  "model.language_model.layers.55.self_attn.q_norm.weight": {
+   "sha256_bf16_bytes": "df675bc25f5f933e3f74912682917483f2b2c03e0ac9e93365a0bca604c5c753",
+   "shard": "model-00015-of-00018.safetensors"
+  },
+  "model.language_model.layers.55.self_attn.k_norm.weight": {
+   "sha256_bf16_bytes": "1df9114ee7c1cdd2870fb9edfda2b146434ab8989c6dacf05edf82830305e3f9",
+   "shard": "model-00015-of-00018.safetensors"
+  },
+  "model.language_model.layers.59.self_attn.q_norm.weight": {
+   "sha256_bf16_bytes": "b6c8e9668cbe09d342d32063630df2a7cd2f981574a26b7a2c70759bdf850d08",
+   "shard": "model-00016-of-00018.safetensors"
+  },
+  "model.language_model.layers.59.self_attn.k_norm.weight": {
+   "sha256_bf16_bytes": "48ec9a59936e5f7501a74b3268b4c492612244f0291f5854efdb534958877e98",
+   "shard": "model-00016-of-00018.safetensors"
+  },
+  "model.language_model.layers.63.self_attn.q_norm.weight": {
+   "sha256_bf16_bytes": "a724704567558321f52e7057362a98c185857f6255bc507e3452275dc31f29f1",
+   "shard": "model-00017-of-00018.safetensors"
+  },
+  "model.language_model.layers.63.self_attn.k_norm.weight": {
+   "sha256_bf16_bytes": "956090c277d9eefa1d7fcaa55ebfa03ae0c0f3eed08a7cd667d28e6e3e5160a1",
+   "shard": "model-00017-of-00018.safetensors"
+  }
+ },
+ "summary": {
+  "rotary_planes": 512,
+  "circle": 0,
+  "sign": 512,
+  "within_1pct": 3,
+  "within_5pct": 49,
+  "position_free_continuous_dimension": 6066
+ },
+ "status": {
+  "rotary_criterion": "Qwen3 criterion (qknorm_gauge_iff); partial-rotary extension not proved",
+  "position_free_criterion": "derived (docs/qwen4.md), not proved in Lean"
+ },
+ "layers": [
+  {
+   "layer": 3,
+   "rotary_planes": 32,
+   "circle": 0,
+   "sign": 32,
+   "within_1pct": 0,
+   "within_5pct": 3,
+   "circle_planes": [],
+   "position_free": {
+    "coordinates": 192,
+    "distinct_products": 66,
+    "repeated_groups": [
+     16,
+     11,
+     8,
+     7,
+     7,
+     7,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "continuous_dimension": 411,
+    "min_abs_product": 1.2426588535308838,
+    "max_abs_product": 2.122936248779297
+   },
+   "planes": [
+    {
+     "plane": 0,
+     "q_pair": [
+      1.2021484375,
+      1.16796875
+     ],
+     "k_pair": [
+      1.28125,
+      0.965576171875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2463795691728592
+    },
+    {
+     "plane": 1,
+     "q_pair": [
+      1.25390625,
+      1.1025390625
+     ],
+     "k_pair": [
+      1.248046875,
+      1.07373046875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.13967135548591614
+    },
+    {
+     "plane": 2,
+     "q_pair": [
+      1.2578125,
+      0.9918212890625
+     ],
+     "k_pair": [
+      1.298828125,
+      0.42578125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.6721804738044739
+    },
+    {
+     "plane": 3,
+     "q_pair": [
+      1.2265625,
+      1.034912109375
+     ],
+     "k_pair": [
+      1.251953125,
+      0.92529296875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2609204351902008
+    },
+    {
+     "plane": 4,
+     "q_pair": [
+      0.968994140625,
+      1.275390625
+     ],
+     "k_pair": [
+      0.90234375,
+      1.2890625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.30000001192092896
+    },
+    {
+     "plane": 5,
+     "q_pair": [
+      1.0791015625,
+      1.24609375
+     ],
+     "k_pair": [
+      1.052734375,
+      1.25390625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.16043613851070404
+    },
+    {
+     "plane": 6,
+     "q_pair": [
+      1.064453125,
+      1.2470703125
+     ],
+     "k_pair": [
+      0.93603515625,
+      1.27734375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.26720184087753296
+    },
+    {
+     "plane": 7,
+     "q_pair": [
+      1.140625,
+      1.21875
+     ],
+     "k_pair": [
+      1.0703125,
+      1.2470703125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.14173844456672668
+    },
+    {
+     "plane": 8,
+     "q_pair": [
+      1.26953125,
+      1.046875
+     ],
+     "k_pair": [
+      1.294921875,
+      0.8916015625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.31146305799484253
+    },
+    {
+     "plane": 9,
+     "q_pair": [
+      1.2373046875,
+      1.10107421875
+     ],
+     "k_pair": [
+      1.296875,
+      0.9169921875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.29292169213294983
+    },
+    {
+     "plane": 10,
+     "q_pair": [
+      1.1640625,
+      1.2333984375
+     ],
+     "k_pair": [
+      1.09375,
+      1.271484375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.13978494703769684
+    },
+    {
+     "plane": 11,
+     "q_pair": [
+      1.1279296875,
+      1.2431640625
+     ],
+     "k_pair": [
+      1.02685546875,
+      1.296875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.20820783078670502
+    },
+    {
+     "plane": 12,
+     "q_pair": [
+      1.259765625,
+      1.091796875
+     ],
+     "k_pair": [
+      1.33984375,
+      0.7724609375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.4234693944454193
+    },
+    {
+     "plane": 13,
+     "q_pair": [
+      1.287109375,
+      1.08447265625
+     ],
+     "k_pair": [
+      1.3203125,
+      0.97216796875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2636834383010864
+    },
+    {
+     "plane": 14,
+     "q_pair": [
+      1.2431640625,
+      1.2138671875
+     ],
+     "k_pair": [
+      1.22265625,
+      1.2099609375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.02356637828052044
+    },
+    {
+     "plane": 15,
+     "q_pair": [
+      1.21484375,
+      1.1435546875
+     ],
+     "k_pair": [
+      1.388671875,
+      0.591796875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5738396644592285
+    },
+    {
+     "plane": 16,
+     "q_pair": [
+      1.12890625,
+      1.3203125
+     ],
+     "k_pair": [
+      1.150390625,
+      1.306640625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.14497041702270508
+    },
+    {
+     "plane": 17,
+     "q_pair": [
+      1.2109375,
+      1.1982421875
+     ],
+     "k_pair": [
+      0.8681640625,
+      1.388671875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.374824196100235
+    },
+    {
+     "plane": 18,
+     "q_pair": [
+      0.8349609375,
+      1.1416015625
+     ],
+     "k_pair": [
+      0.521484375,
+      1.279296875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5923663973808289
+    },
+    {
+     "plane": 19,
+     "q_pair": [
+      1.34375,
+      1.1259765625
+     ],
+     "k_pair": [
+      0.744140625,
+      1.51953125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5102827548980713
+    },
+    {
+     "plane": 20,
+     "q_pair": [
+      1.1904296875,
+      1.359375
+     ],
+     "k_pair": [
+      1.423828125,
+      1.0155029296875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.28677982091903687
+    },
+    {
+     "plane": 21,
+     "q_pair": [
+      1.1611328125,
+      1.3203125
+     ],
+     "k_pair": [
+      1.71875,
+      0.8115234375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5278409123420715
+    },
+    {
+     "plane": 22,
+     "q_pair": [
+      1.0771484375,
+      1.431640625
+     ],
+     "k_pair": [
+      1.416015625,
+      1.0087890625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2875862121582031
+    },
+    {
+     "plane": 23,
+     "q_pair": [
+      1.34375,
+      1.0240478515625
+     ],
+     "k_pair": [
+      0.938720703125,
+      1.275390625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.26397398114204407
+    },
+    {
+     "plane": 24,
+     "q_pair": [
+      0.973876953125,
+      1.48046875
+     ],
+     "k_pair": [
+      1.75390625,
+      0.7822265625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5540089011192322
+    },
+    {
+     "plane": 25,
+     "q_pair": [
+      1.34765625,
+      0.82421875
+     ],
+     "k_pair": [
+      0.9443359375,
+      1.482421875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.38840579986572266
+    },
+    {
+     "plane": 26,
+     "q_pair": [
+      1.036865234375,
+      1.2275390625
+     ],
+     "k_pair": [
+      0.9715576171875,
+      1.328125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2684742510318756
+    },
+    {
+     "plane": 27,
+     "q_pair": [
+      1.2734375,
+      1.07861328125
+     ],
+     "k_pair": [
+      1.076171875,
+      1.22265625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.15299080312252045
+    },
+    {
+     "plane": 28,
+     "q_pair": [
+      1.10400390625,
+      1.322265625
+     ],
+     "k_pair": [
+      1.26171875,
+      1.119140625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.16506646573543549
+    },
+    {
+     "plane": 29,
+     "q_pair": [
+      1.30078125,
+      1.244140625
+     ],
+     "k_pair": [
+      1.2578125,
+      1.27734375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.04354354366660118
+    },
+    {
+     "plane": 30,
+     "q_pair": [
+      1.255859375,
+      1.263671875
+     ],
+     "k_pair": [
+      1.248046875,
+      1.271484375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.018433179706335068
+    },
+    {
+     "plane": 31,
+     "q_pair": [
+      1.2431640625,
+      1.22265625
+     ],
+     "k_pair": [
+      1.1982421875,
+      1.26171875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.050309598445892334
+    }
+   ]
+  },
+  {
+   "layer": 7,
+   "rotary_planes": 32,
+   "circle": 0,
+   "sign": 32,
+   "within_1pct": 0,
+   "within_5pct": 3,
+   "circle_planes": [],
+   "position_free": {
+    "coordinates": 192,
+    "distinct_products": 52,
+    "repeated_groups": [
+     17,
+     16,
+     12,
+     11,
+     10,
+     9,
+     9,
+     8,
+     7,
+     6,
+     6,
+     5,
+     5,
+     4,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "continuous_dimension": 642,
+    "min_abs_product": 1.2524757385253906,
+    "max_abs_product": 1.9501686096191406
+   },
+   "planes": [
+    {
+     "plane": 0,
+     "q_pair": [
+      1.251953125,
+      1.1591796875
+     ],
+     "k_pair": [
+      1.365234375,
+      0.8408203125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.3841201663017273
+    },
+    {
+     "plane": 1,
+     "q_pair": [
+      1.271484375,
+      1.07373046875
+     ],
+     "k_pair": [
+      1.376953125,
+      0.47265625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.6567375659942627
+    },
+    {
+     "plane": 2,
+     "q_pair": [
+      1.279296875,
+      1.1904296875
+     ],
+     "k_pair": [
+      1.294921875,
+      1.1962890625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.07616893202066422
+    },
+    {
+     "plane": 3,
+     "q_pair": [
+      1.21484375,
+      1.2109375
+     ],
+     "k_pair": [
+      0.767578125,
+      1.34765625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.43043479323387146
+    },
+    {
+     "plane": 4,
+     "q_pair": [
+      1.265625,
+      1.2392578125
+     ],
+     "k_pair": [
+      1.337890625,
+      1.0947265625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.1817518174648285
+    },
+    {
+     "plane": 5,
+     "q_pair": [
+      1.23828125,
+      1.251953125
+     ],
+     "k_pair": [
+      1.042236328125,
+      1.341796875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2232532799243927
+    },
+    {
+     "plane": 6,
+     "q_pair": [
+      1.263671875,
+      1.244140625
+     ],
+     "k_pair": [
+      1.15234375,
+      1.3359375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.13742689788341522
+    },
+    {
+     "plane": 7,
+     "q_pair": [
+      1.2138671875,
+      1.265625
+     ],
+     "k_pair": [
+      1.349609375,
+      1.173828125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.13024601340293884
+    },
+    {
+     "plane": 8,
+     "q_pair": [
+      1.2158203125,
+      1.2080078125
+     ],
+     "k_pair": [
+      1.15625,
+      1.361328125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.15064562857151031
+    },
+    {
+     "plane": 9,
+     "q_pair": [
+      1.265625,
+      1.1611328125
+     ],
+     "k_pair": [
+      1.1689453125,
+      1.37109375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.14743590354919434
+    },
+    {
+     "plane": 10,
+     "q_pair": [
+      1.21484375,
+      1.2578125
+     ],
+     "k_pair": [
+      1.33203125,
+      1.162109375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.12756597995758057
+    },
+    {
+     "plane": 11,
+     "q_pair": [
+      1.298828125,
+      1.2275390625
+     ],
+     "k_pair": [
+      1.197265625,
+      1.3125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.0877976194024086
+    },
+    {
+     "plane": 12,
+     "q_pair": [
+      1.25390625,
+      1.29296875
+     ],
+     "k_pair": [
+      1.26171875,
+      1.314453125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.04011886939406395
+    },
+    {
+     "plane": 13,
+     "q_pair": [
+      1.2158203125,
+      1.322265625
+     ],
+     "k_pair": [
+      1.435546875,
+      1.1142578125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.22380952537059784
+    },
+    {
+     "plane": 14,
+     "q_pair": [
+      1.3359375,
+      1.2060546875
+     ],
+     "k_pair": [
+      1.1865234375,
+      1.3203125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.10133136063814163
+    },
+    {
+     "plane": 15,
+     "q_pair": [
+      1.234375,
+      1.28515625
+     ],
+     "k_pair": [
+      0.92041015625,
+      1.44921875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.3648921847343445
+    },
+    {
+     "plane": 16,
+     "q_pair": [
+      1.287109375,
+      1.408203125
+     ],
+     "k_pair": [
+      1.330078125,
+      1.22265625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.08599168062210083
+    },
+    {
+     "plane": 17,
+     "q_pair": [
+      1.279296875,
+      1.328125
+     ],
+     "k_pair": [
+      1.375,
+      1.1748046875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.14559659361839294
+    },
+    {
+     "plane": 18,
+     "q_pair": [
+      1.1962890625,
+      1.26171875
+     ],
+     "k_pair": [
+      0.634765625,
+      1.5625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.59375
+    },
+    {
+     "plane": 19,
+     "q_pair": [
+      1.384765625,
+      1.1474609375
+     ],
+     "k_pair": [
+      1.0014190673828125,
+      1.44921875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.3089938461780548
+    },
+    {
+     "plane": 20,
+     "q_pair": [
+      1.515625,
+      1.185546875
+     ],
+     "k_pair": [
+      1.0654296875,
+      1.5
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2897135317325592
+    },
+    {
+     "plane": 21,
+     "q_pair": [
+      1.189453125,
+      1.3984375
+     ],
+     "k_pair": [
+      1.84375,
+      0.751953125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5921609997749329
+    },
+    {
+     "plane": 22,
+     "q_pair": [
+      1.515625,
+      1.15625
+     ],
+     "k_pair": [
+      1.052978515625,
+      1.5234375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.3088141083717346
+    },
+    {
+     "plane": 23,
+     "q_pair": [
+      0.7841796875,
+      0.8271484375
+     ],
+     "k_pair": [
+      0.853515625,
+      0.798828125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.06407322734594345
+    },
+    {
+     "plane": 24,
+     "q_pair": [
+      1.34765625,
+      1.10546875
+     ],
+     "k_pair": [
+      1.0196533203125,
+      1.357421875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.24883092939853668
+    },
+    {
+     "plane": 25,
+     "q_pair": [
+      1.333984375,
+      0.9326171875
+     ],
+     "k_pair": [
+      0.783203125,
+      1.515625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.48324742913246155
+    },
+    {
+     "plane": 26,
+     "q_pair": [
+      1.126953125,
+      1.07373046875
+     ],
+     "k_pair": [
+      1.10693359375,
+      1.29296875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.1438821703195572
+    },
+    {
+     "plane": 27,
+     "q_pair": [
+      1.37890625,
+      1.181640625
+     ],
+     "k_pair": [
+      1.224609375,
+      1.328125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.14305949211120605
+    },
+    {
+     "plane": 28,
+     "q_pair": [
+      1.369140625,
+      1.201171875
+     ],
+     "k_pair": [
+      1.2216796875,
+      1.296875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.1226818859577179
+    },
+    {
+     "plane": 29,
+     "q_pair": [
+      1.376953125,
+      1.349609375
+     ],
+     "k_pair": [
+      1.36328125,
+      1.365234375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.01985815539956093
+    },
+    {
+     "plane": 30,
+     "q_pair": [
+      1.388671875,
+      1.302734375
+     ],
+     "k_pair": [
+      1.349609375,
+      1.322265625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.061884667724370956
+    },
+    {
+     "plane": 31,
+     "q_pair": [
+      1.3828125,
+      1.36328125
+     ],
+     "k_pair": [
+      1.3828125,
+      1.361328125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.015536722727119923
+    }
+   ]
+  },
+  {
+   "layer": 11,
+   "rotary_planes": 32,
+   "circle": 0,
+   "sign": 32,
+   "within_1pct": 1,
+   "within_5pct": 5,
+   "circle_planes": [],
+   "position_free": {
+    "coordinates": 192,
+    "distinct_products": 51,
+    "repeated_groups": [
+     16,
+     14,
+     13,
+     13,
+     11,
+     11,
+     10,
+     10,
+     8,
+     7,
+     5,
+     5,
+     5,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "continuous_dimension": 684,
+    "min_abs_product": 1.3504981994628906,
+    "max_abs_product": 2.0412139892578125
+   },
+   "planes": [
+    {
+     "plane": 0,
+     "q_pair": [
+      1.2099609375,
+      1.171875
+     ],
+     "k_pair": [
+      1.330078125,
+      0.93408203125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2977239489555359
+    },
+    {
+     "plane": 1,
+     "q_pair": [
+      1.255859375,
+      1.2001953125
+     ],
+     "k_pair": [
+      1.328125,
+      0.99090576171875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.25390625
+    },
+    {
+     "plane": 2,
+     "q_pair": [
+      1.28515625,
+      1.21875
+     ],
+     "k_pair": [
+      1.37890625,
+      0.949951171875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.3110835552215576
+    },
+    {
+     "plane": 3,
+     "q_pair": [
+      1.2333984375,
+      1.2451171875
+     ],
+     "k_pair": [
+      1.349609375,
+      1.01318359375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.24927641451358795
+    },
+    {
+     "plane": 4,
+     "q_pair": [
+      1.2421875,
+      1.228515625
+     ],
+     "k_pair": [
+      1.36328125,
+      0.88037109375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.35422635078430176
+    },
+    {
+     "plane": 5,
+     "q_pair": [
+      1.27734375,
+      1.24609375
+     ],
+     "k_pair": [
+      1.12060546875,
+      1.341796875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.16484716534614563
+    },
+    {
+     "plane": 6,
+     "q_pair": [
+      1.27734375,
+      1.224609375
+     ],
+     "k_pair": [
+      0.995819091796875,
+      1.365234375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2705874443054199
+    },
+    {
+     "plane": 7,
+     "q_pair": [
+      1.2734375,
+      1.27734375
+     ],
+     "k_pair": [
+      1.006317138671875,
+      1.39453125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2783832252025604
+    },
+    {
+     "plane": 8,
+     "q_pair": [
+      1.298828125,
+      1.25390625
+     ],
+     "k_pair": [
+      1.25,
+      1.25390625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.03458646684885025
+    },
+    {
+     "plane": 9,
+     "q_pair": [
+      1.35546875,
+      1.3046875
+     ],
+     "k_pair": [
+      1.462890625,
+      1.0927734375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2530040144920349
+    },
+    {
+     "plane": 10,
+     "q_pair": [
+      1.3359375,
+      1.3125
+     ],
+     "k_pair": [
+      1.41796875,
+      1.11328125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.21487602591514587
+    },
+    {
+     "plane": 11,
+     "q_pair": [
+      1.330078125,
+      1.33203125
+     ],
+     "k_pair": [
+      1.41015625,
+      1.177734375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.16481994092464447
+    },
+    {
+     "plane": 12,
+     "q_pair": [
+      1.345703125,
+      1.337890625
+     ],
+     "k_pair": [
+      1.458984375,
+      1.1591796875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.20548862218856812
+    },
+    {
+     "plane": 13,
+     "q_pair": [
+      1.33984375,
+      1.359375
+     ],
+     "k_pair": [
+      1.330078125,
+      1.29296875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.027900146320462227
+    },
+    {
+     "plane": 14,
+     "q_pair": [
+      1.359375,
+      1.396484375
+     ],
+     "k_pair": [
+      1.212890625,
+      1.490234375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.18610747158527374
+    },
+    {
+     "plane": 15,
+     "q_pair": [
+      1.32421875,
+      1.412109375
+     ],
+     "k_pair": [
+      1.49609375,
+      1.193359375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.20234987139701843
+    },
+    {
+     "plane": 16,
+     "q_pair": [
+      1.294921875,
+      1.314453125
+     ],
+     "k_pair": [
+      0.9810791015625,
+      1.47265625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.33380305767059326
+    },
+    {
+     "plane": 17,
+     "q_pair": [
+      1.27734375,
+      1.306640625
+     ],
+     "k_pair": [
+      0.91455078125,
+      1.50390625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.39188310503959656
+    },
+    {
+     "plane": 18,
+     "q_pair": [
+      1.265625,
+      1.44921875
+     ],
+     "k_pair": [
+      1.3046875,
+      1.451171875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.12668463587760925
+    },
+    {
+     "plane": 19,
+     "q_pair": [
+      1.2734375,
+      1.318359375
+     ],
+     "k_pair": [
+      0.740234375,
+      1.56640625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5274314284324646
+    },
+    {
+     "plane": 20,
+     "q_pair": [
+      1.31640625,
+      1.2421875
+     ],
+     "k_pair": [
+      0.806640625,
+      1.51953125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.46915167570114136
+    },
+    {
+     "plane": 21,
+     "q_pair": [
+      1.52734375,
+      1.30078125
+     ],
+     "k_pair": [
+      0.9913330078125,
+      1.66015625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.4028676450252533
+    },
+    {
+     "plane": 22,
+     "q_pair": [
+      1.40234375,
+      1.275390625
+     ],
+     "k_pair": [
+      1.107421875,
+      1.46875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.24601063132286072
+    },
+    {
+     "plane": 23,
+     "q_pair": [
+      1.32421875,
+      1.1279296875
+     ],
+     "k_pair": [
+      1.05224609375,
+      1.3515625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2214595377445221
+    },
+    {
+     "plane": 24,
+     "q_pair": [
+      1.3203125,
+      1.042724609375
+     ],
+     "k_pair": [
+      0.73828125,
+      1.7109375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.568493127822876
+    },
+    {
+     "plane": 25,
+     "q_pair": [
+      1.255859375,
+      0.865234375
+     ],
+     "k_pair": [
+      1.349609375,
+      0.810546875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.3994211256504059
+    },
+    {
+     "plane": 26,
+     "q_pair": [
+      1.16796875,
+      1.24609375
+     ],
+     "k_pair": [
+      1.447265625,
+      0.93115234375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.3566126823425293
+    },
+    {
+     "plane": 27,
+     "q_pair": [
+      1.376953125,
+      1.373046875
+     ],
+     "k_pair": [
+      1.3828125,
+      1.361328125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.015536722727119923
+    },
+    {
+     "plane": 28,
+     "q_pair": [
+      1.408203125,
+      1.341796875
+     ],
+     "k_pair": [
+      1.3671875,
+      1.375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.04715672507882118
+    },
+    {
+     "plane": 29,
+     "q_pair": [
+      1.3125,
+      1.388671875
+     ],
+     "k_pair": [
+      1.32421875,
+      1.373046875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.05485232174396515
+    },
+    {
+     "plane": 30,
+     "q_pair": [
+      1.412109375,
+      1.322265625
+     ],
+     "k_pair": [
+      1.3984375,
+      1.330078125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.06362379342317581
+    },
+    {
+     "plane": 31,
+     "q_pair": [
+      1.392578125,
+      1.38671875
+     ],
+     "k_pair": [
+      1.392578125,
+      1.388671875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.00420757383108139
+    }
+   ]
+  },
+  {
+   "layer": 15,
+   "rotary_planes": 32,
+   "circle": 0,
+   "sign": 32,
+   "within_1pct": 1,
+   "within_5pct": 4,
+   "circle_planes": [],
+   "position_free": {
+    "coordinates": 192,
+    "distinct_products": 55,
+    "repeated_groups": [
+     16,
+     10,
+     10,
+     10,
+     10,
+     9,
+     9,
+     8,
+     7,
+     7,
+     7,
+     7,
+     6,
+     5,
+     5,
+     5,
+     4,
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "continuous_dimension": 558,
+    "min_abs_product": 1.6266212463378906,
+    "max_abs_product": 2.0720252990722656
+   },
+   "planes": [
+    {
+     "plane": 0,
+     "q_pair": [
+      0.23046875,
+      1.3203125
+     ],
+     "k_pair": [
+      0.359375,
+      1.25390625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.8254438042640686
+    },
+    {
+     "plane": 1,
+     "q_pair": [
+      1.2431640625,
+      0.30078125
+     ],
+     "k_pair": [
+      1.1845703125,
+      0.80078125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.758051872253418
+    },
+    {
+     "plane": 2,
+     "q_pair": [
+      0.1953125,
+      1.26953125
+     ],
+     "k_pair": [
+      0.87890625,
+      1.228515625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.8461538553237915
+    },
+    {
+     "plane": 3,
+     "q_pair": [
+      1.2255859375,
+      1.0869140625
+     ],
+     "k_pair": [
+      1.2470703125,
+      0.9779052734375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.21583789587020874
+    },
+    {
+     "plane": 4,
+     "q_pair": [
+      1.251953125,
+      1.134765625
+     ],
+     "k_pair": [
+      1.271484375,
+      1.0927734375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.14055299758911133
+    },
+    {
+     "plane": 5,
+     "q_pair": [
+      1.2578125,
+      1.125
+     ],
+     "k_pair": [
+      1.34765625,
+      0.755859375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.43913042545318604
+    },
+    {
+     "plane": 6,
+     "q_pair": [
+      1.2470703125,
+      1.33984375
+     ],
+     "k_pair": [
+      1.2158203125,
+      1.33203125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.08724340051412582
+    },
+    {
+     "plane": 7,
+     "q_pair": [
+      1.2294921875,
+      1.3203125
+     ],
+     "k_pair": [
+      1.14453125,
+      1.310546875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.12667660415172577
+    },
+    {
+     "plane": 8,
+     "q_pair": [
+      1.23828125,
+      1.3984375
+     ],
+     "k_pair": [
+      1.1357421875,
+      1.3984375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.18784916400909424
+    },
+    {
+     "plane": 9,
+     "q_pair": [
+      1.40234375,
+      1.228515625
+     ],
+     "k_pair": [
+      1.345703125,
+      1.240234375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.12395542860031128
+    },
+    {
+     "plane": 10,
+     "q_pair": [
+      1.2373046875,
+      1.431640625
+     ],
+     "k_pair": [
+      1.1953125,
+      1.416015625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.15586206316947937
+    },
+    {
+     "plane": 11,
+     "q_pair": [
+      1.2236328125,
+      1.390625
+     ],
+     "k_pair": [
+      1.255859375,
+      1.298828125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.12008427083492279
+    },
+    {
+     "plane": 12,
+     "q_pair": [
+      1.44140625,
+      1.265625
+     ],
+     "k_pair": [
+      1.33203125,
+      1.314453125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.12195122241973877
+    },
+    {
+     "plane": 13,
+     "q_pair": [
+      1.251953125,
+      1.408203125
+     ],
+     "k_pair": [
+      1.189453125,
+      1.431640625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.16916780173778534
+    },
+    {
+     "plane": 14,
+     "q_pair": [
+      1.353515625,
+      1.224609375
+     ],
+     "k_pair": [
+      1.310546875,
+      1.287109375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.095238097012043
+    },
+    {
+     "plane": 15,
+     "q_pair": [
+      1.51171875,
+      1.482421875
+     ],
+     "k_pair": [
+      1.62109375,
+      1.3125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.19036144018173218
+    },
+    {
+     "plane": 16,
+     "q_pair": [
+      1.31640625,
+      1.326171875
+     ],
+     "k_pair": [
+      1.2314453125,
+      1.400390625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.1206415593624115
+    },
+    {
+     "plane": 17,
+     "q_pair": [
+      1.26953125,
+      1.37890625
+     ],
+     "k_pair": [
+      1.33984375,
+      1.302734375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.07932011038064957
+    },
+    {
+     "plane": 18,
+     "q_pair": [
+      1.30078125,
+      1.25
+     ],
+     "k_pair": [
+      1.177734375,
+      1.357421875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.132374107837677
+    },
+    {
+     "plane": 19,
+     "q_pair": [
+      1.40234375,
+      1.447265625
+     ],
+     "k_pair": [
+      1.7265625,
+      0.7421875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.570135772228241
+    },
+    {
+     "plane": 20,
+     "q_pair": [
+      1.41015625,
+      1.19921875
+     ],
+     "k_pair": [
+      1.06982421875,
+      1.4375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.25577446818351746
+    },
+    {
+     "plane": 21,
+     "q_pair": [
+      1.51953125,
+      1.287109375
+     ],
+     "k_pair": [
+      0.94384765625,
+      1.71875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.45085227489471436
+    },
+    {
+     "plane": 22,
+     "q_pair": [
+      1.3046875,
+      1.208984375
+     ],
+     "k_pair": [
+      1.162109375,
+      1.349609375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.138929083943367
+    },
+    {
+     "plane": 23,
+     "q_pair": [
+      1.404296875,
+      1.142578125
+     ],
+     "k_pair": [
+      1.050537109375,
+      1.384765625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.24136106669902802
+    },
+    {
+     "plane": 24,
+     "q_pair": [
+      1.10986328125,
+      1.486328125
+     ],
+     "k_pair": [
+      1.84765625,
+      0.69921875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.621564507484436
+    },
+    {
+     "plane": 25,
+     "q_pair": [
+      1.1865234375,
+      1.267578125
+     ],
+     "k_pair": [
+      1.486328125,
+      0.9296875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.37450721859931946
+    },
+    {
+     "plane": 26,
+     "q_pair": [
+      1.22265625,
+      1.337890625
+     ],
+     "k_pair": [
+      1.44140625,
+      1.1103515625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2296748012304306
+    },
+    {
+     "plane": 27,
+     "q_pair": [
+      1.359375,
+      1.337890625
+     ],
+     "k_pair": [
+      1.322265625,
+      1.373046875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.03698435425758362
+    },
+    {
+     "plane": 28,
+     "q_pair": [
+      1.38671875,
+      1.353515625
+     ],
+     "k_pair": [
+      1.3515625,
+      1.384765625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.023977432399988174
+    },
+    {
+     "plane": 29,
+     "q_pair": [
+      1.3125,
+      1.390625
+     ],
+     "k_pair": [
+      1.326171875,
+      1.36328125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.056179776787757874
+    },
+    {
+     "plane": 30,
+     "q_pair": [
+      1.375,
+      1.3671875
+     ],
+     "k_pair": [
+      1.37109375,
+      1.369140625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.005681818351149559
+    },
+    {
+     "plane": 31,
+     "q_pair": [
+      1.384765625,
+      1.400390625
+     ],
+     "k_pair": [
+      1.388671875,
+      1.39453125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.01115760114043951
+    }
+   ]
+  },
+  {
+   "layer": 19,
+   "rotary_planes": 32,
+   "circle": 0,
+   "sign": 32,
+   "within_1pct": 0,
+   "within_5pct": 5,
+   "circle_planes": [],
+   "position_free": {
+    "coordinates": 192,
+    "distinct_products": 55,
+    "repeated_groups": [
+     17,
+     17,
+     15,
+     12,
+     12,
+     10,
+     9,
+     9,
+     8,
+     6,
+     6,
+     6,
+     4,
+     4,
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "continuous_dimension": 730,
+    "min_abs_product": 1.5919342041015625,
+    "max_abs_product": 2.13433837890625
+   },
+   "planes": [
+    {
+     "plane": 0,
+     "q_pair": [
+      0.37109375,
+      0.28515625
+     ],
+     "k_pair": [
+      0.33984375,
+      0.421875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.23157894611358643
+    },
+    {
+     "plane": 1,
+     "q_pair": [
+      1.19921875,
+      1.365234375
+     ],
+     "k_pair": [
+      1.11376953125,
+      1.36328125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.18302291631698608
+    },
+    {
+     "plane": 2,
+     "q_pair": [
+      1.384765625,
+      1.1376953125
+     ],
+     "k_pair": [
+      1.39453125,
+      1.10107421875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2104341685771942
+    },
+    {
+     "plane": 3,
+     "q_pair": [
+      1.09521484375,
+      1.302734375
+     ],
+     "k_pair": [
+      0.650390625,
+      1.353515625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5194805264472961
+    },
+    {
+     "plane": 4,
+     "q_pair": [
+      1.224609375,
+      1.333984375
+     ],
+     "k_pair": [
+      1.18359375,
+      1.3828125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.14406779408454895
+    },
+    {
+     "plane": 5,
+     "q_pair": [
+      1.162109375,
+      1.3359375
+     ],
+     "k_pair": [
+      1.0247802734375,
+      1.376953125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.25576239824295044
+    },
+    {
+     "plane": 6,
+     "q_pair": [
+      1.228515625,
+      1.3359375
+     ],
+     "k_pair": [
+      1.1435546875,
+      1.3515625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.15390174090862274
+    },
+    {
+     "plane": 7,
+     "q_pair": [
+      1.25,
+      1.400390625
+     ],
+     "k_pair": [
+      1.23828125,
+      1.390625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.10955056548118591
+    },
+    {
+     "plane": 8,
+     "q_pair": [
+      1.37890625,
+      1.201171875
+     ],
+     "k_pair": [
+      1.408203125,
+      1.078125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.23439666628837585
+    },
+    {
+     "plane": 9,
+     "q_pair": [
+      1.349609375,
+      1.2734375
+     ],
+     "k_pair": [
+      1.3046875,
+      1.314453125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.05643994361162186
+    },
+    {
+     "plane": 10,
+     "q_pair": [
+      1.26171875,
+      1.376953125
+     ],
+     "k_pair": [
+      1.1748046875,
+      1.43359375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.18051771819591522
+    },
+    {
+     "plane": 11,
+     "q_pair": [
+      1.2734375,
+      1.330078125
+     ],
+     "k_pair": [
+      1.1943359375,
+      1.38671875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.13873238861560822
+    },
+    {
+     "plane": 12,
+     "q_pair": [
+      1.27734375,
+      1.359375
+     ],
+     "k_pair": [
+      1.12890625,
+      1.44921875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2210242599248886
+    },
+    {
+     "plane": 13,
+     "q_pair": [
+      1.296875,
+      1.314453125
+     ],
+     "k_pair": [
+      1.2353515625,
+      1.384765625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.10789845138788223
+    },
+    {
+     "plane": 14,
+     "q_pair": [
+      1.279296875,
+      1.32421875
+     ],
+     "k_pair": [
+      1.404296875,
+      1.1728515625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.16481223702430725
+    },
+    {
+     "plane": 15,
+     "q_pair": [
+      1.490234375,
+      1.439453125
+     ],
+     "k_pair": [
+      1.21875,
+      1.63671875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2553699314594269
+    },
+    {
+     "plane": 16,
+     "q_pair": [
+      1.267578125,
+      1.33203125
+     ],
+     "k_pair": [
+      1.318359375,
+      1.283203125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.04838709533214569
+    },
+    {
+     "plane": 17,
+     "q_pair": [
+      1.330078125,
+      1.267578125
+     ],
+     "k_pair": [
+      0.98529052734375,
+      1.52734375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.3548992872238159
+    },
+    {
+     "plane": 18,
+     "q_pair": [
+      1.31640625,
+      1.349609375
+     ],
+     "k_pair": [
+      1.51171875,
+      0.9986572265625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.33938953280448914
+    },
+    {
+     "plane": 19,
+     "q_pair": [
+      1.2197265625,
+      1.416015625
+     ],
+     "k_pair": [
+      1.43359375,
+      1.1845703125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.17370572686195374
+    },
+    {
+     "plane": 20,
+     "q_pair": [
+      1.4453125,
+      1.2421875
+     ],
+     "k_pair": [
+      1.1298828125,
+      1.55078125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.27141058444976807
+    },
+    {
+     "plane": 21,
+     "q_pair": [
+      1.6171875,
+      1.251953125
+     ],
+     "k_pair": [
+      0.87939453125,
+      1.76171875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5008314847946167
+    },
+    {
+     "plane": 22,
+     "q_pair": [
+      1.54296875,
+      1.20703125
+     ],
+     "k_pair": [
+      1.0498046875,
+      1.69140625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.37933024764060974
+    },
+    {
+     "plane": 23,
+     "q_pair": [
+      1.203125,
+      1.46875
+     ],
+     "k_pair": [
+      1.4609375,
+      1.042236328125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2865975797176361
+    },
+    {
+     "plane": 24,
+     "q_pair": [
+      1.09765625,
+      1.34375
+     ],
+     "k_pair": [
+      1.51171875,
+      1.044189453125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.3092700242996216
+    },
+    {
+     "plane": 25,
+     "q_pair": [
+      1.10595703125,
+      1.345703125
+     ],
+     "k_pair": [
+      1.6875,
+      0.941650390625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.44198495149612427
+    },
+    {
+     "plane": 26,
+     "q_pair": [
+      1.458984375,
+      1.234375
+     ],
+     "k_pair": [
+      1.12255859375,
+      1.50390625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.25357142090797424
+    },
+    {
+     "plane": 27,
+     "q_pair": [
+      1.384765625,
+      1.4296875
+     ],
+     "k_pair": [
+      1.439453125,
+      1.369140625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.04884667694568634
+    },
+    {
+     "plane": 28,
+     "q_pair": [
+      1.470703125,
+      1.39453125
+     ],
+     "k_pair": [
+      1.404296875,
+      1.447265625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.05179283022880554
+    },
+    {
+     "plane": 29,
+     "q_pair": [
+      1.47265625,
+      1.4296875
+     ],
+     "k_pair": [
+      1.41796875,
+      1.48046875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.042216360569000244
+    },
+    {
+     "plane": 30,
+     "q_pair": [
+      1.416015625,
+      1.4296875
+     ],
+     "k_pair": [
+      1.412109375,
+      1.43359375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.014986376278102398
+    },
+    {
+     "plane": 31,
+     "q_pair": [
+      1.423828125,
+      1.4140625
+     ],
+     "k_pair": [
+      1.4296875,
+      1.41015625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.013661202043294907
+    }
+   ]
+  },
+  {
+   "layer": 23,
+   "rotary_planes": 32,
+   "circle": 0,
+   "sign": 32,
+   "within_1pct": 0,
+   "within_5pct": 4,
+   "circle_planes": [],
+   "position_free": {
+    "coordinates": 192,
+    "distinct_products": 70,
+    "repeated_groups": [
+     19,
+     16,
+     14,
+     13,
+     10,
+     9,
+     6,
+     6,
+     5,
+     5,
+     4,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "continuous_dimension": 632,
+    "min_abs_product": 1.393967628479004,
+    "max_abs_product": 2.326812744140625
+   },
+   "planes": [
+    {
+     "plane": 0,
+     "q_pair": [
+      0.12890625,
+      1.498046875
+     ],
+     "k_pair": [
+      0.03515625,
+      1.296875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.9728915691375732
+    },
+    {
+     "plane": 1,
+     "q_pair": [
+      1.3203125,
+      0.296875
+     ],
+     "k_pair": [
+      1.1826171875,
+      1.08349609375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.7751479148864746
+    },
+    {
+     "plane": 2,
+     "q_pair": [
+      1.232421875,
+      1.255859375
+     ],
+     "k_pair": [
+      1.2373046875,
+      1.251953125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.01866251975297928
+    },
+    {
+     "plane": 3,
+     "q_pair": [
+      1.2578125,
+      1.1318359375
+     ],
+     "k_pair": [
+      1.3125,
+      0.91796875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.300595223903656
+    },
+    {
+     "plane": 4,
+     "q_pair": [
+      1.1259765625,
+      1.287109375
+     ],
+     "k_pair": [
+      0.72265625,
+      1.34375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.4622093141078949
+    },
+    {
+     "plane": 5,
+     "q_pair": [
+      1.328125,
+      1.220703125
+     ],
+     "k_pair": [
+      1.30859375,
+      1.181640625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.09701492637395859
+    },
+    {
+     "plane": 6,
+     "q_pair": [
+      1.384765625,
+      1.2138671875
+     ],
+     "k_pair": [
+      1.390625,
+      1.126953125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.18960674107074738
+    },
+    {
+     "plane": 7,
+     "q_pair": [
+      1.2021484375,
+      1.341796875
+     ],
+     "k_pair": [
+      1.1064453125,
+      1.34375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.17659883201122284
+    },
+    {
+     "plane": 8,
+     "q_pair": [
+      1.267578125,
+      1.37890625
+     ],
+     "k_pair": [
+      1.259765625,
+      1.35546875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.08073654025793076
+    },
+    {
+     "plane": 9,
+     "q_pair": [
+      1.205078125,
+      1.373046875
+     ],
+     "k_pair": [
+      0.9854736328125,
+      1.443359375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.31723612546920776
+    },
+    {
+     "plane": 10,
+     "q_pair": [
+      1.349609375,
+      1.26171875
+     ],
+     "k_pair": [
+      1.37890625,
+      1.25390625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.09065155684947968
+    },
+    {
+     "plane": 11,
+     "q_pair": [
+      1.27734375,
+      1.416015625
+     ],
+     "k_pair": [
+      1.28515625,
+      1.404296875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.09793103486299515
+    },
+    {
+     "plane": 12,
+     "q_pair": [
+      1.251953125,
+      1.373046875
+     ],
+     "k_pair": [
+      1.1328125,
+      1.458984375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.22356091439723969
+    },
+    {
+     "plane": 13,
+     "q_pair": [
+      1.27734375,
+      1.302734375
+     ],
+     "k_pair": [
+      1.119140625,
+      1.421875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.21291208267211914
+    },
+    {
+     "plane": 14,
+     "q_pair": [
+      1.328125,
+      1.3359375
+     ],
+     "k_pair": [
+      1.42578125,
+      1.2109375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.15068493783473969
+    },
+    {
+     "plane": 15,
+     "q_pair": [
+      1.455078125,
+      1.462890625
+     ],
+     "k_pair": [
+      1.60546875,
+      1.23828125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.22871045768260956
+    },
+    {
+     "plane": 16,
+     "q_pair": [
+      1.255859375,
+      1.333984375
+     ],
+     "k_pair": [
+      1.48046875,
+      0.995697021484375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.32744476199150085
+    },
+    {
+     "plane": 17,
+     "q_pair": [
+      1.2890625,
+      1.400390625
+     ],
+     "k_pair": [
+      1.4921875,
+      1.1220703125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.24803665280342102
+    },
+    {
+     "plane": 18,
+     "q_pair": [
+      1.36328125,
+      1.427734375
+     ],
+     "k_pair": [
+      1.486328125,
+      1.267578125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.14717477560043335
+    },
+    {
+     "plane": 19,
+     "q_pair": [
+      1.67578125,
+      1.16796875
+     ],
+     "k_pair": [
+      0.73828125,
+      1.8125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5926724076271057
+    },
+    {
+     "plane": 20,
+     "q_pair": [
+      1.298828125,
+      1.52734375
+     ],
+     "k_pair": [
+      1.56640625,
+      1.17578125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2493765652179718
+    },
+    {
+     "plane": 21,
+     "q_pair": [
+      1.796875,
+      1.06201171875
+     ],
+     "k_pair": [
+      0.8798828125,
+      2.015625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5634689927101135
+    },
+    {
+     "plane": 22,
+     "q_pair": [
+      1.19921875,
+      1.77734375
+     ],
+     "k_pair": [
+      1.8359375,
+      1.020751953125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.4440159499645233
+    },
+    {
+     "plane": 23,
+     "q_pair": [
+      1.279296875,
+      1.6484375
+     ],
+     "k_pair": [
+      1.5859375,
+      1.208984375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2376847267150879
+    },
+    {
+     "plane": 24,
+     "q_pair": [
+      1.64453125,
+      1.2490234375
+     ],
+     "k_pair": [
+      1.169921875,
+      1.53125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.24049881100654602
+    },
+    {
+     "plane": 25,
+     "q_pair": [
+      0.708984375,
+      1.80078125
+     ],
+     "k_pair": [
+      2.203125,
+      0.658203125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.701241135597229
+    },
+    {
+     "plane": 26,
+     "q_pair": [
+      1.357421875,
+      1.322265625
+     ],
+     "k_pair": [
+      1.2060546875,
+      1.498046875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.19491524994373322
+    },
+    {
+     "plane": 27,
+     "q_pair": [
+      1.37890625,
+      1.5625
+     ],
+     "k_pair": [
+      1.482421875,
+      1.400390625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.11749999970197678
+    },
+    {
+     "plane": 28,
+     "q_pair": [
+      1.5078125,
+      1.46875
+     ],
+     "k_pair": [
+      1.44921875,
+      1.5078125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.038860104978084564
+    },
+    {
+     "plane": 29,
+     "q_pair": [
+      1.34765625,
+      1.443359375
+     ],
+     "k_pair": [
+      1.345703125,
+      1.50390625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.1051948070526123
+    },
+    {
+     "plane": 30,
+     "q_pair": [
+      1.466796875,
+      1.52734375
+     ],
+     "k_pair": [
+      1.48828125,
+      1.494140625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.03964194282889366
+    },
+    {
+     "plane": 31,
+     "q_pair": [
+      1.447265625,
+      1.51953125
+     ],
+     "k_pair": [
+      1.451171875,
+      1.5078125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.04755784198641777
+    }
+   ]
+  },
+  {
+   "layer": 27,
+   "rotary_planes": 32,
+   "circle": 0,
+   "sign": 32,
+   "within_1pct": 1,
+   "within_5pct": 3,
+   "circle_planes": [],
+   "position_free": {
+    "coordinates": 192,
+    "distinct_products": 55,
+    "repeated_groups": [
+     17,
+     16,
+     13,
+     13,
+     13,
+     10,
+     8,
+     7,
+     6,
+     6,
+     5,
+     4,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "continuous_dimension": 675,
+    "min_abs_product": 1.9175758361816406,
+    "max_abs_product": 2.7821197509765625
+   },
+   "planes": [
+    {
+     "plane": 0,
+     "q_pair": [
+      0.9462890625,
+      0.70703125
+     ],
+     "k_pair": [
+      0.93017578125,
+      0.09765625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.8950130939483643
+    },
+    {
+     "plane": 1,
+     "q_pair": [
+      1.392578125,
+      1.443359375
+     ],
+     "k_pair": [
+      1.423828125,
+      1.19921875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.15775033831596375
+    },
+    {
+     "plane": 2,
+     "q_pair": [
+      1.5,
+      1.1689453125
+     ],
+     "k_pair": [
+      1.50390625,
+      1.1748046875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.220703125
+    },
+    {
+     "plane": 3,
+     "q_pair": [
+      1.42578125,
+      1.34765625
+     ],
+     "k_pair": [
+      1.53515625,
+      1.140625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2569974660873413
+    },
+    {
+     "plane": 4,
+     "q_pair": [
+      1.349609375,
+      1.34375
+     ],
+     "k_pair": [
+      1.57421875,
+      0.705078125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5521091818809509
+    },
+    {
+     "plane": 5,
+     "q_pair": [
+      1.318359375,
+      1.400390625
+     ],
+     "k_pair": [
+      1.2294921875,
+      1.4609375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.15842245519161224
+    },
+    {
+     "plane": 6,
+     "q_pair": [
+      1.41796875,
+      1.3203125
+     ],
+     "k_pair": [
+      0.607421875,
+      1.640625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.6297619342803955
+    },
+    {
+     "plane": 7,
+     "q_pair": [
+      1.390625,
+      1.47265625
+     ],
+     "k_pair": [
+      1.2275390625,
+      1.59765625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2316625863313675
+    },
+    {
+     "plane": 8,
+     "q_pair": [
+      1.408203125,
+      1.396484375
+     ],
+     "k_pair": [
+      1.55078125,
+      1.2294921875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.20717884600162506
+    },
+    {
+     "plane": 9,
+     "q_pair": [
+      1.44140625,
+      1.45703125
+     ],
+     "k_pair": [
+      1.6171875,
+      1.193359375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.26207730174064636
+    },
+    {
+     "plane": 10,
+     "q_pair": [
+      1.44140625,
+      1.421875
+     ],
+     "k_pair": [
+      1.60546875,
+      1.1650390625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.27433091402053833
+    },
+    {
+     "plane": 11,
+     "q_pair": [
+      1.41015625,
+      1.443359375
+     ],
+     "k_pair": [
+      1.60546875,
+      1.1748046875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.26824817061424255
+    },
+    {
+     "plane": 12,
+     "q_pair": [
+      1.451171875,
+      1.453125
+     ],
+     "k_pair": [
+      1.59765625,
+      1.236328125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.22616137564182281
+    },
+    {
+     "plane": 13,
+     "q_pair": [
+      1.439453125,
+      1.50390625
+     ],
+     "k_pair": [
+      1.6796875,
+      1.205078125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2825581431388855
+    },
+    {
+     "plane": 14,
+     "q_pair": [
+      1.48828125,
+      1.3359375
+     ],
+     "k_pair": [
+      0.99688720703125,
+      1.6875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.40925201773643494
+    },
+    {
+     "plane": 15,
+     "q_pair": [
+      1.474609375,
+      1.53125
+     ],
+     "k_pair": [
+      1.67578125,
+      1.3046875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2214452177286148
+    },
+    {
+     "plane": 16,
+     "q_pair": [
+      1.59765625,
+      1.29296875
+     ],
+     "k_pair": [
+      1.0654296875,
+      1.75
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.3911830484867096
+    },
+    {
+     "plane": 17,
+     "q_pair": [
+      1.62109375,
+      1.2734375
+     ],
+     "k_pair": [
+      0.88525390625,
+      1.83984375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.518842875957489
+    },
+    {
+     "plane": 18,
+     "q_pair": [
+      1.57421875,
+      1.3203125
+     ],
+     "k_pair": [
+      1.10986328125,
+      1.74609375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.3643735945224762
+    },
+    {
+     "plane": 19,
+     "q_pair": [
+      1.6484375,
+      1.216796875
+     ],
+     "k_pair": [
+      0.89306640625,
+      1.85546875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5186842083930969
+    },
+    {
+     "plane": 20,
+     "q_pair": [
+      1.63671875,
+      1.33984375
+     ],
+     "k_pair": [
+      1.1552734375,
+      1.71484375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.32630980014801025
+    },
+    {
+     "plane": 21,
+     "q_pair": [
+      1.921875,
+      1.263671875
+     ],
+     "k_pair": [
+      1.1484375,
+      1.98046875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.4201183319091797
+    },
+    {
+     "plane": 22,
+     "q_pair": [
+      1.7578125,
+      1.392578125
+     ],
+     "k_pair": [
+      1.2890625,
+      1.77734375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2747252881526947
+    },
+    {
+     "plane": 23,
+     "q_pair": [
+      1.74609375,
+      1.24609375
+     ],
+     "k_pair": [
+      1.255859375,
+      1.8359375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.3159574568271637
+    },
+    {
+     "plane": 24,
+     "q_pair": [
+      2.3671875,
+      0.837890625
+     ],
+     "k_pair": [
+      0.826171875,
+      2.5859375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.6805136203765869
+    },
+    {
+     "plane": 25,
+     "q_pair": [
+      1.6015625,
+      0.75
+     ],
+     "k_pair": [
+      1.51171875,
+      0.77734375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5317073464393616
+    },
+    {
+     "plane": 26,
+     "q_pair": [
+      1.306640625,
+      1.515625
+     ],
+     "k_pair": [
+      1.62890625,
+      1.1826171875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2739808261394501
+    },
+    {
+     "plane": 27,
+     "q_pair": [
+      1.5859375,
+      1.5859375
+     ],
+     "k_pair": [
+      1.5859375,
+      1.58203125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.002463054144755006
+    },
+    {
+     "plane": 28,
+     "q_pair": [
+      1.66796875,
+      1.51953125
+     ],
+     "k_pair": [
+      1.58984375,
+      1.56640625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.08899297565221786
+    },
+    {
+     "plane": 29,
+     "q_pair": [
+      1.494140625,
+      1.578125
+     ],
+     "k_pair": [
+      1.51171875,
+      1.57421875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.053217820823192596
+    },
+    {
+     "plane": 30,
+     "q_pair": [
+      1.65234375,
+      1.6015625
+     ],
+     "k_pair": [
+      1.58984375,
+      1.64453125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.03325415775179863
+    },
+    {
+     "plane": 31,
+     "q_pair": [
+      1.640625,
+      1.58984375
+     ],
+     "k_pair": [
+      1.6328125,
+      1.59765625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.03095238097012043
+    }
+   ]
+  },
+  {
+   "layer": 31,
+   "rotary_planes": 32,
+   "circle": 0,
+   "sign": 32,
+   "within_1pct": 0,
+   "within_5pct": 3,
+   "circle_planes": [],
+   "position_free": {
+    "coordinates": 192,
+    "distinct_products": 67,
+    "repeated_groups": [
+     13,
+     10,
+     8,
+     8,
+     7,
+     6,
+     6,
+     6,
+     6,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "continuous_dimension": 380,
+    "min_abs_product": 1.9665679931640625,
+    "max_abs_product": 2.8344879150390625
+   },
+   "planes": [
+    {
+     "plane": 0,
+     "q_pair": [
+      0.0234375,
+      1.62890625
+     ],
+     "k_pair": [
+      -0.1484375,
+      1.333984375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.9856114983558655
+    },
+    {
+     "plane": 1,
+     "q_pair": [
+      1.43359375,
+      0.01953125
+     ],
+     "k_pair": [
+      1.462890625,
+      0.7900390625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.9863760471343994
+    },
+    {
+     "plane": 2,
+     "q_pair": [
+      0.015625,
+      1.435546875
+     ],
+     "k_pair": [
+      0.5625,
+      1.5078125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.9891156554222107
+    },
+    {
+     "plane": 3,
+     "q_pair": [
+      1.35546875,
+      1.1787109375
+     ],
+     "k_pair": [
+      1.453125,
+      0.948974609375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.3469422161579132
+    },
+    {
+     "plane": 4,
+     "q_pair": [
+      1.365234375,
+      1.19921875
+     ],
+     "k_pair": [
+      1.3515625,
+      1.1875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.12160228937864304
+    },
+    {
+     "plane": 5,
+     "q_pair": [
+      1.283203125,
+      1.13671875
+     ],
+     "k_pair": [
+      1.470703125,
+      0.21484375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.85391765832901
+    },
+    {
+     "plane": 6,
+     "q_pair": [
+      1.353515625,
+      1.51171875
+     ],
+     "k_pair": [
+      1.392578125,
+      1.43359375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.10465116053819656
+    },
+    {
+     "plane": 7,
+     "q_pair": [
+      1.271484375,
+      1.47265625
+     ],
+     "k_pair": [
+      1.267578125,
+      1.439453125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.13660477101802826
+    },
+    {
+     "plane": 8,
+     "q_pair": [
+      1.31640625,
+      1.486328125
+     ],
+     "k_pair": [
+      1.43359375,
+      1.376953125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.11432325839996338
+    },
+    {
+     "plane": 9,
+     "q_pair": [
+      1.4921875,
+      1.3359375
+     ],
+     "k_pair": [
+      1.439453125,
+      1.361328125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.10471203923225403
+    },
+    {
+     "plane": 10,
+     "q_pair": [
+      1.388671875,
+      1.498046875
+     ],
+     "k_pair": [
+      1.47265625,
+      1.40234375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.07301173359155655
+    },
+    {
+     "plane": 11,
+     "q_pair": [
+      1.38671875,
+      1.51171875
+     ],
+     "k_pair": [
+      1.49609375,
+      1.375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.08268734067678452
+    },
+    {
+     "plane": 12,
+     "q_pair": [
+      1.462890625,
+      1.43359375
+     ],
+     "k_pair": [
+      1.56640625,
+      1.283203125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.1807980090379715
+    },
+    {
+     "plane": 13,
+     "q_pair": [
+      1.39453125,
+      1.53125
+     ],
+     "k_pair": [
+      1.3828125,
+      1.54296875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.10379746556282043
+    },
+    {
+     "plane": 14,
+     "q_pair": [
+      1.50390625,
+      1.48828125
+     ],
+     "k_pair": [
+      1.55859375,
+      1.404296875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.09899749606847763
+    },
+    {
+     "plane": 15,
+     "q_pair": [
+      1.66796875,
+      1.61328125
+     ],
+     "k_pair": [
+      1.71484375,
+      1.51953125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.11389521509408951
+    },
+    {
+     "plane": 16,
+     "q_pair": [
+      1.470703125,
+      1.4609375
+     ],
+     "k_pair": [
+      1.455078125,
+      1.48828125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.022309711202979088
+    },
+    {
+     "plane": 17,
+     "q_pair": [
+      1.44921875,
+      1.5234375
+     ],
+     "k_pair": [
+      1.5859375,
+      1.41796875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.10591132938861847
+    },
+    {
+     "plane": 18,
+     "q_pair": [
+      1.58203125,
+      1.58203125
+     ],
+     "k_pair": [
+      1.5234375,
+      1.65625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.08018867671489716
+    },
+    {
+     "plane": 19,
+     "q_pair": [
+      1.486328125,
+      1.734375
+     ],
+     "k_pair": [
+      1.84765625,
+      1.287109375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.30338266491889954
+    },
+    {
+     "plane": 20,
+     "q_pair": [
+      1.796875,
+      1.337890625
+     ],
+     "k_pair": [
+      1.271484375,
+      1.87109375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.3204592764377594
+    },
+    {
+     "plane": 21,
+     "q_pair": [
+      1.84375,
+      1.55859375
+     ],
+     "k_pair": [
+      1.5078125,
+      1.88671875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.20082814991474152
+    },
+    {
+     "plane": 22,
+     "q_pair": [
+      1.65625,
+      1.5625
+     ],
+     "k_pair": [
+      1.578125,
+      1.63671875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.056603774428367615
+    },
+    {
+     "plane": 23,
+     "q_pair": [
+      1.74609375,
+      1.408203125
+     ],
+     "k_pair": [
+      1.4296875,
+      1.71875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.19351230561733246
+    },
+    {
+     "plane": 24,
+     "q_pair": [
+      0.964599609375,
+      2.4765625
+     ],
+     "k_pair": [
+      2.890625,
+      0.869140625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.6993243098258972
+    },
+    {
+     "plane": 25,
+     "q_pair": [
+      1.310546875,
+      1.57421875
+     ],
+     "k_pair": [
+      1.79296875,
+      1.09423828125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.3897058963775635
+    },
+    {
+     "plane": 26,
+     "q_pair": [
+      1.384765625,
+      1.75
+     ],
+     "k_pair": [
+      1.73046875,
+      1.392578125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2087053507566452
+    },
+    {
+     "plane": 27,
+     "q_pair": [
+      1.66015625,
+      1.5703125
+     ],
+     "k_pair": [
+      1.58984375,
+      1.6328125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.05411764606833458
+    },
+    {
+     "plane": 28,
+     "q_pair": [
+      1.6796875,
+      1.58984375
+     ],
+     "k_pair": [
+      1.59765625,
+      1.671875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.05348837375640869
+    },
+    {
+     "plane": 29,
+     "q_pair": [
+      1.578125,
+      1.6953125
+     ],
+     "k_pair": [
+      1.609375,
+      1.609375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.06912442296743393
+    },
+    {
+     "plane": 30,
+     "q_pair": [
+      1.69140625,
+      1.63671875
+     ],
+     "k_pair": [
+      1.60546875,
+      1.6796875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.044186048209667206
+    },
+    {
+     "plane": 31,
+     "q_pair": [
+      1.6640625,
+      1.6640625
+     ],
+     "k_pair": [
+      1.6796875,
+      1.6484375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.01860465109348297
+    }
+   ]
+  },
+  {
+   "layer": 35,
+   "rotary_planes": 32,
+   "circle": 0,
+   "sign": 32,
+   "within_1pct": 0,
+   "within_5pct": 4,
+   "circle_planes": [],
+   "position_free": {
+    "coordinates": 192,
+    "distinct_products": 84,
+    "repeated_groups": [
+     7,
+     6,
+     6,
+     6,
+     6,
+     5,
+     5,
+     5,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "continuous_dimension": 232,
+    "min_abs_product": 1.9610939025878906,
+    "max_abs_product": 3.20074462890625
+   },
+   "planes": [
+    {
+     "plane": 0,
+     "q_pair": [
+      0.140625,
+      0.03125
+     ],
+     "k_pair": [
+      0.08203125,
+      0.01171875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.8571428656578064
+    },
+    {
+     "plane": 1,
+     "q_pair": [
+      1.349609375,
+      1.322265625
+     ],
+     "k_pair": [
+      1.1611328125,
+      1.349609375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.13965268433094025
+    },
+    {
+     "plane": 2,
+     "q_pair": [
+      1.5078125,
+      1.1337890625
+     ],
+     "k_pair": [
+      1.66015625,
+      0.61328125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.6305882334709167
+    },
+    {
+     "plane": 3,
+     "q_pair": [
+      1.2041015625,
+      1.5234375
+     ],
+     "k_pair": [
+      0.07421875,
+      1.6015625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.9536585211753845
+    },
+    {
+     "plane": 4,
+     "q_pair": [
+      1.404296875,
+      1.5
+     ],
+     "k_pair": [
+      1.455078125,
+      1.431640625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.0638020858168602
+    },
+    {
+     "plane": 5,
+     "q_pair": [
+      1.287109375,
+      1.46875
+     ],
+     "k_pair": [
+      1.28125,
+      1.4375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.12367021292448044
+    },
+    {
+     "plane": 6,
+     "q_pair": [
+      1.470703125,
+      1.6171875
+     ],
+     "k_pair": [
+      1.5078125,
+      1.56640625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.09057971090078354
+    },
+    {
+     "plane": 7,
+     "q_pair": [
+      1.47265625,
+      1.55078125
+     ],
+     "k_pair": [
+      1.404296875,
+      1.4453125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.05037783458828926
+    },
+    {
+     "plane": 8,
+     "q_pair": [
+      1.435546875,
+      1.369140625
+     ],
+     "k_pair": [
+      1.427734375,
+      1.3984375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.04625850170850754
+    },
+    {
+     "plane": 9,
+     "q_pair": [
+      1.58984375,
+      1.5234375
+     ],
+     "k_pair": [
+      1.50390625,
+      1.5625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.04176904261112213
+    },
+    {
+     "plane": 10,
+     "q_pair": [
+      1.55078125,
+      1.59375
+     ],
+     "k_pair": [
+      1.5234375,
+      1.6171875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.05797101557254791
+    },
+    {
+     "plane": 11,
+     "q_pair": [
+      1.4765625,
+      1.58203125
+     ],
+     "k_pair": [
+      1.5703125,
+      1.515625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.06666667014360428
+    },
+    {
+     "plane": 12,
+     "q_pair": [
+      1.52734375,
+      1.58984375
+     ],
+     "k_pair": [
+      1.59375,
+      1.470703125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.07720588147640228
+    },
+    {
+     "plane": 13,
+     "q_pair": [
+      1.443359375,
+      1.671875
+     ],
+     "k_pair": [
+      1.51171875,
+      1.5625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.13668224215507507
+    },
+    {
+     "plane": 14,
+     "q_pair": [
+      1.52734375,
+      1.640625
+     ],
+     "k_pair": [
+      1.69921875,
+      1.37890625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.18850575387477875
+    },
+    {
+     "plane": 15,
+     "q_pair": [
+      1.61328125,
+      1.64453125
+     ],
+     "k_pair": [
+      1.42578125,
+      1.7734375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.196035236120224
+    },
+    {
+     "plane": 16,
+     "q_pair": [
+      1.58984375,
+      1.546875
+     ],
+     "k_pair": [
+      1.55078125,
+      1.56640625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.027027027681469917
+    },
+    {
+     "plane": 17,
+     "q_pair": [
+      1.7109375,
+      1.404296875
+     ],
+     "k_pair": [
+      1.10791015625,
+      1.921875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.42352643609046936
+    },
+    {
+     "plane": 18,
+     "q_pair": [
+      1.392578125,
+      1.8984375
+     ],
+     "k_pair": [
+      1.9609375,
+      1.123046875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.42729082703590393
+    },
+    {
+     "plane": 19,
+     "q_pair": [
+      1.58203125,
+      1.73046875
+     ],
+     "k_pair": [
+      1.734375,
+      1.55859375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.10135135054588318
+    },
+    {
+     "plane": 20,
+     "q_pair": [
+      1.96875,
+      1.494140625
+     ],
+     "k_pair": [
+      1.271484375,
+      2.03125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.3740384578704834
+    },
+    {
+     "plane": 21,
+     "q_pair": [
+      2.0546875,
+      1.466796875
+     ],
+     "k_pair": [
+      1.291015625,
+      1.94140625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.3350100517272949
+    },
+    {
+     "plane": 22,
+     "q_pair": [
+      1.984375,
+      1.51171875
+     ],
+     "k_pair": [
+      1.427734375,
+      2.046875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.30248090624809265
+    },
+    {
+     "plane": 23,
+     "q_pair": [
+      1.6015625,
+      1.8515625
+     ],
+     "k_pair": [
+      1.84375,
+      1.5390625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.16525423526763916
+    },
+    {
+     "plane": 24,
+     "q_pair": [
+      1.169921875,
+      2.1015625
+     ],
+     "k_pair": [
+      2.421875,
+      1.01202392578125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5821320414543152
+    },
+    {
+     "plane": 25,
+     "q_pair": [
+      1.09228515625,
+      2.15625
+     ],
+     "k_pair": [
+      2.6953125,
+      1.11279296875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5871376991271973
+    },
+    {
+     "plane": 26,
+     "q_pair": [
+      2.0234375,
+      1.24609375
+     ],
+     "k_pair": [
+      1.2255859375,
+      2.40625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.49066558480262756
+    },
+    {
+     "plane": 27,
+     "q_pair": [
+      1.66015625,
+      1.75
+     ],
+     "k_pair": [
+      1.765625,
+      1.62890625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.07743363082408905
+    },
+    {
+     "plane": 28,
+     "q_pair": [
+      1.7265625,
+      1.6640625
+     ],
+     "k_pair": [
+      1.6171875,
+      1.78125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.09210526198148727
+    },
+    {
+     "plane": 29,
+     "q_pair": [
+      1.76171875,
+      1.703125
+     ],
+     "k_pair": [
+      1.671875,
+      1.78515625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.06345733255147934
+    },
+    {
+     "plane": 30,
+     "q_pair": [
+      1.60546875,
+      1.73828125
+     ],
+     "k_pair": [
+      1.59375,
+      1.76953125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.09933774918317795
+    },
+    {
+     "plane": 31,
+     "q_pair": [
+      1.66796875,
+      1.73046875
+     ],
+     "k_pair": [
+      1.70703125,
+      1.703125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.03611738234758377
+    }
+   ]
+  },
+  {
+   "layer": 39,
+   "rotary_planes": 32,
+   "circle": 0,
+   "sign": 32,
+   "within_1pct": 0,
+   "within_5pct": 1,
+   "circle_planes": [],
+   "position_free": {
+    "coordinates": 192,
+    "distinct_products": 64,
+    "repeated_groups": [
+     10,
+     10,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "continuous_dimension": 335,
+    "min_abs_product": 1.7821197509765625,
+    "max_abs_product": 2.9139556884765625
+   },
+   "planes": [
+    {
+     "plane": 0,
+     "q_pair": [
+      0.00390625,
+      1.244140625
+     ],
+     "k_pair": [
+      0.00390625,
+      1.2392578125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.9968602657318115
+    },
+    {
+     "plane": 1,
+     "q_pair": [
+      0.1015625,
+      0.16015625
+     ],
+     "k_pair": [
+      0.109375,
+      0.07421875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.3658536672592163
+    },
+    {
+     "plane": 2,
+     "q_pair": [
+      1.158203125,
+      1.134765625
+     ],
+     "k_pair": [
+      1.2890625,
+      1.33203125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.032258063554763794
+    },
+    {
+     "plane": 3,
+     "q_pair": [
+      1.54296875,
+      1.08984375
+     ],
+     "k_pair": [
+      1.62109375,
+      0.171875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.8939759135246277
+    },
+    {
+     "plane": 4,
+     "q_pair": [
+      1.130859375,
+      1.2578125
+     ],
+     "k_pair": [
+      0.546875,
+      1.427734375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.6169630885124207
+    },
+    {
+     "plane": 5,
+     "q_pair": [
+      1.37890625,
+      1.2353515625
+     ],
+     "k_pair": [
+      1.421875,
+      1.275390625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.10410764813423157
+    },
+    {
+     "plane": 6,
+     "q_pair": [
+      1.59375,
+      1.42578125
+     ],
+     "k_pair": [
+      1.55078125,
+      1.462890625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.10539215803146362
+    },
+    {
+     "plane": 7,
+     "q_pair": [
+      1.3828125,
+      1.56640625
+     ],
+     "k_pair": [
+      1.369140625,
+      1.45703125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.11720698326826096
+    },
+    {
+     "plane": 8,
+     "q_pair": [
+      1.384765625,
+      1.57421875
+     ],
+     "k_pair": [
+      1.41796875,
+      1.5546875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.12034739553928375
+    },
+    {
+     "plane": 9,
+     "q_pair": [
+      1.373046875,
+      1.609375
+     ],
+     "k_pair": [
+      1.48046875,
+      1.53515625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.14684465527534485
+    },
+    {
+     "plane": 10,
+     "q_pair": [
+      1.61328125,
+      1.40625
+     ],
+     "k_pair": [
+      1.54296875,
+      1.5078125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.1283292919397354
+    },
+    {
+     "plane": 11,
+     "q_pair": [
+      1.44921875,
+      1.60546875
+     ],
+     "k_pair": [
+      1.54296875,
+      1.47265625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.09732360392808914
+    },
+    {
+     "plane": 12,
+     "q_pair": [
+      1.4140625,
+      1.61328125
+     ],
+     "k_pair": [
+      1.5859375,
+      1.53515625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.12348668277263641
+    },
+    {
+     "plane": 13,
+     "q_pair": [
+      1.57421875,
+      1.466796875
+     ],
+     "k_pair": [
+      1.23828125,
+      1.6484375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2488151639699936
+    },
+    {
+     "plane": 14,
+     "q_pair": [
+      1.62890625,
+      1.431640625
+     ],
+     "k_pair": [
+      1.625,
+      1.4609375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.12110311537981033
+    },
+    {
+     "plane": 15,
+     "q_pair": [
+      1.5390625,
+      1.56640625
+     ],
+     "k_pair": [
+      1.66796875,
+      1.353515625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.18852458894252777
+    },
+    {
+     "plane": 16,
+     "q_pair": [
+      1.349609375,
+      1.78515625
+     ],
+     "k_pair": [
+      1.84765625,
+      1.052978515625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.4301004111766815
+    },
+    {
+     "plane": 17,
+     "q_pair": [
+      1.380859375,
+      1.8203125
+     ],
+     "k_pair": [
+      1.9375,
+      1.07080078125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.4473286271095276
+    },
+    {
+     "plane": 18,
+     "q_pair": [
+      1.64453125,
+      1.65625
+     ],
+     "k_pair": [
+      1.6953125,
+      1.53125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.09677419066429138
+    },
+    {
+     "plane": 19,
+     "q_pair": [
+      1.859375,
+      1.310546875
+     ],
+     "k_pair": [
+      1.0235595703125,
+      2.078125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5074600577354431
+    },
+    {
+     "plane": 20,
+     "q_pair": [
+      1.458984375,
+      1.921875
+     ],
+     "k_pair": [
+      1.953125,
+      1.29296875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.33799999952316284
+    },
+    {
+     "plane": 21,
+     "q_pair": [
+      2.28125,
+      1.12158203125
+     ],
+     "k_pair": [
+      0.828125,
+      2.5078125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.6697819232940674
+    },
+    {
+     "plane": 22,
+     "q_pair": [
+      1.5625,
+      1.9140625
+     ],
+     "k_pair": [
+      1.87109375,
+      1.48046875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.20876826345920563
+    },
+    {
+     "plane": 23,
+     "q_pair": [
+      1.5,
+      1.93359375
+     ],
+     "k_pair": [
+      1.9140625,
+      1.453125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.24081632494926453
+    },
+    {
+     "plane": 24,
+     "q_pair": [
+      2.09375,
+      1.353515625
+     ],
+     "k_pair": [
+      1.2578125,
+      2.1015625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.40148699283599854
+    },
+    {
+     "plane": 25,
+     "q_pair": [
+      0.904296875,
+      2.3125
+     ],
+     "k_pair": [
+      2.84375,
+      0.91796875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.6771978139877319
+    },
+    {
+     "plane": 26,
+     "q_pair": [
+      1.671875,
+      1.482421875
+     ],
+     "k_pair": [
+      1.341796875,
+      1.87890625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2858627736568451
+    },
+    {
+     "plane": 27,
+     "q_pair": [
+      1.5703125,
+      1.91796875
+     ],
+     "k_pair": [
+      1.80859375,
+      1.55078125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.18126273155212402
+    },
+    {
+     "plane": 28,
+     "q_pair": [
+      1.78515625,
+      1.625
+     ],
+     "k_pair": [
+      1.6015625,
+      1.74609375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.08971553295850754
+    },
+    {
+     "plane": 29,
+     "q_pair": [
+      1.69140625,
+      1.7734375
+     ],
+     "k_pair": [
+      1.66796875,
+      1.80078125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.07375270873308182
+    },
+    {
+     "plane": 30,
+     "q_pair": [
+      1.62109375,
+      1.76953125
+     ],
+     "k_pair": [
+      1.65234375,
+      1.6875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.08388520777225494
+    },
+    {
+     "plane": 31,
+     "q_pair": [
+      1.62890625,
+      1.73828125
+     ],
+     "k_pair": [
+      1.65234375,
+      1.6875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.06292134523391724
+    }
+   ]
+  },
+  {
+   "layer": 43,
+   "rotary_planes": 32,
+   "circle": 0,
+   "sign": 32,
+   "within_1pct": 0,
+   "within_5pct": 5,
+   "circle_planes": [],
+   "position_free": {
+    "coordinates": 192,
+    "distinct_products": 88,
+    "repeated_groups": [
+     9,
+     7,
+     6,
+     6,
+     6,
+     6,
+     6,
+     5,
+     5,
+     5,
+     4,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "continuous_dimension": 239,
+    "min_abs_product": 1.8346481323242188,
+    "max_abs_product": 3.306427001953125
+   },
+   "planes": [
+    {
+     "plane": 0,
+     "q_pair": [
+      0.9072265625,
+      0.03515625
+     ],
+     "k_pair": [
+      0.86328125,
+      0.0
+     ],
+     "class": "sign",
+     "max_rel_gap": 1.0
+    },
+    {
+     "plane": 1,
+     "q_pair": [
+      1.291015625,
+      1.26171875
+     ],
+     "k_pair": [
+      1.298828125,
+      1.11474609375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.14172932505607605
+    },
+    {
+     "plane": 2,
+     "q_pair": [
+      1.265625,
+      1.0927734375
+     ],
+     "k_pair": [
+      1.40234375,
+      1.08447265625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.22667130827903748
+    },
+    {
+     "plane": 3,
+     "q_pair": [
+      1.5546875,
+      1.357421875
+     ],
+     "k_pair": [
+      1.61328125,
+      1.234375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.23486682772636414
+    },
+    {
+     "plane": 4,
+     "q_pair": [
+      1.34765625,
+      1.1494140625
+     ],
+     "k_pair": [
+      1.404296875,
+      0.49609375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.6467315554618835
+    },
+    {
+     "plane": 5,
+     "q_pair": [
+      1.2373046875,
+      1.369140625
+     ],
+     "k_pair": [
+      1.259765625,
+      1.384765625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.09629101306200027
+    },
+    {
+     "plane": 6,
+     "q_pair": [
+      1.412109375,
+      1.44140625
+     ],
+     "k_pair": [
+      0.265625,
+      1.78515625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.8512035012245178
+    },
+    {
+     "plane": 7,
+     "q_pair": [
+      1.37109375,
+      1.54296875
+     ],
+     "k_pair": [
+      1.443359375,
+      1.58984375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.11139240860939026
+    },
+    {
+     "plane": 8,
+     "q_pair": [
+      1.5546875,
+      1.33984375
+     ],
+     "k_pair": [
+      1.49609375,
+      1.421875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.13819095492362976
+    },
+    {
+     "plane": 9,
+     "q_pair": [
+      1.59765625,
+      1.447265625
+     ],
+     "k_pair": [
+      1.6171875,
+      1.390625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.14009661972522736
+    },
+    {
+     "plane": 10,
+     "q_pair": [
+      1.5625,
+      1.51953125
+     ],
+     "k_pair": [
+      1.6015625,
+      1.42578125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.10975609719753265
+    },
+    {
+     "plane": 11,
+     "q_pair": [
+      1.60546875,
+      1.43359375
+     ],
+     "k_pair": [
+      1.5625,
+      1.40234375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.10705596208572388
+    },
+    {
+     "plane": 12,
+     "q_pair": [
+      1.5390625,
+      1.53515625
+     ],
+     "k_pair": [
+      1.5859375,
+      1.51171875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.04679802805185318
+    },
+    {
+     "plane": 13,
+     "q_pair": [
+      1.6953125,
+      1.482421875
+     ],
+     "k_pair": [
+      1.53125,
+      1.51953125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.12557603418827057
+    },
+    {
+     "plane": 14,
+     "q_pair": [
+      1.65625,
+      1.337890625
+     ],
+     "k_pair": [
+      1.197265625,
+      1.6328125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2667464017868042
+    },
+    {
+     "plane": 15,
+     "q_pair": [
+      1.734375,
+      1.76953125
+     ],
+     "k_pair": [
+      2.0078125,
+      1.474609375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2655642032623291
+    },
+    {
+     "plane": 16,
+     "q_pair": [
+      1.5390625,
+      1.41015625
+     ],
+     "k_pair": [
+      1.2109375,
+      1.69921875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.28735631704330444
+    },
+    {
+     "plane": 17,
+     "q_pair": [
+      1.828125,
+      1.384765625
+     ],
+     "k_pair": [
+      1.298828125,
+      1.8359375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.292553186416626
+    },
+    {
+     "plane": 18,
+     "q_pair": [
+      1.71875,
+      1.48046875
+     ],
+     "k_pair": [
+      1.41796875,
+      1.8125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2176724076271057
+    },
+    {
+     "plane": 19,
+     "q_pair": [
+      1.89453125,
+      1.333984375
+     ],
+     "k_pair": [
+      0.977783203125,
+      2.09375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5329990386962891
+    },
+    {
+     "plane": 20,
+     "q_pair": [
+      1.921875,
+      1.484375
+     ],
+     "k_pair": [
+      1.310546875,
+      1.921875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.31808942556381226
+    },
+    {
+     "plane": 21,
+     "q_pair": [
+      2.125,
+      1.515625
+     ],
+     "k_pair": [
+      1.337890625,
+      2.1015625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.36338290572166443
+    },
+    {
+     "plane": 22,
+     "q_pair": [
+      1.98828125,
+      1.57421875
+     ],
+     "k_pair": [
+      1.55078125,
+      1.97265625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2138613909482956
+    },
+    {
+     "plane": 23,
+     "q_pair": [
+      1.91015625,
+      1.53515625
+     ],
+     "k_pair": [
+      1.58984375,
+      1.94921875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.19631901383399963
+    },
+    {
+     "plane": 24,
+     "q_pair": [
+      2.4140625,
+      0.9521484375
+     ],
+     "k_pair": [
+      1.0830078125,
+      3.140625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.6551616787910461
+    },
+    {
+     "plane": 25,
+     "q_pair": [
+      1.83984375,
+      0.873046875
+     ],
+     "k_pair": [
+      1.62890625,
+      0.9423828125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5254777073860168
+    },
+    {
+     "plane": 26,
+     "q_pair": [
+      1.466796875,
+      1.70703125
+     ],
+     "k_pair": [
+      1.87890625,
+      1.349609375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.28170478343963623
+    },
+    {
+     "plane": 27,
+     "q_pair": [
+      1.765625,
+      1.796875
+     ],
+     "k_pair": [
+      1.80859375,
+      1.76171875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.02591792680323124
+    },
+    {
+     "plane": 28,
+     "q_pair": [
+      1.859375,
+      1.72265625
+     ],
+     "k_pair": [
+      1.76171875,
+      1.79296875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.07352941483259201
+    },
+    {
+     "plane": 29,
+     "q_pair": [
+      1.68359375,
+      1.75390625
+     ],
+     "k_pair": [
+      1.69140625,
+      1.765625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.04203539714217186
+    },
+    {
+     "plane": 30,
+     "q_pair": [
+      1.87109375,
+      1.8203125
+     ],
+     "k_pair": [
+      1.8046875,
+      1.85546875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.027368420735001564
+    },
+    {
+     "plane": 31,
+     "q_pair": [
+      1.80859375,
+      1.75
+     ],
+     "k_pair": [
+      1.796875,
+      1.7578125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.03239740803837776
+    }
+   ]
+  },
+  {
+   "layer": 47,
+   "rotary_planes": 32,
+   "circle": 0,
+   "sign": 32,
+   "within_1pct": 0,
+   "within_5pct": 5,
+   "circle_planes": [],
+   "position_free": {
+    "coordinates": 192,
+    "distinct_products": 106,
+    "repeated_groups": [
+     8,
+     6,
+     5,
+     5,
+     4,
+     4,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "continuous_dimension": 158,
+    "min_abs_product": 1.78472900390625,
+    "max_abs_product": 3.320648193359375
+   },
+   "planes": [
+    {
+     "plane": 0,
+     "q_pair": [
+      0.00390625,
+      1.70703125
+     ],
+     "k_pair": [
+      -0.0390625,
+      1.546875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.9977116584777832
+    },
+    {
+     "plane": 1,
+     "q_pair": [
+      1.58984375,
+      0.01171875
+     ],
+     "k_pair": [
+      1.62109375,
+      0.0703125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.9926289916038513
+    },
+    {
+     "plane": 2,
+     "q_pair": [
+      0.00390625,
+      1.466796875
+     ],
+     "k_pair": [
+      0.078125,
+      1.498046875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.9973368644714355
+    },
+    {
+     "plane": 3,
+     "q_pair": [
+      1.5546875,
+      1.1552734375
+     ],
+     "k_pair": [
+      1.6328125,
+      0.0625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.9617224931716919
+    },
+    {
+     "plane": 4,
+     "q_pair": [
+      1.447265625,
+      1.388671875
+     ],
+     "k_pair": [
+      1.51171875,
+      1.404296875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.07105942815542221
+    },
+    {
+     "plane": 5,
+     "q_pair": [
+      1.408203125,
+      1.1396484375
+     ],
+     "k_pair": [
+      1.5234375,
+      0.0546875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.964102566242218
+    },
+    {
+     "plane": 6,
+     "q_pair": [
+      1.51171875,
+      1.5546875
+     ],
+     "k_pair": [
+      1.5078125,
+      1.50390625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.027638191357254982
+    },
+    {
+     "plane": 7,
+     "q_pair": [
+      1.51171875,
+      1.5703125
+     ],
+     "k_pair": [
+      1.443359375,
+      1.609375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.10315533727407455
+    },
+    {
+     "plane": 8,
+     "q_pair": [
+      1.439453125,
+      1.59375
+     ],
+     "k_pair": [
+      1.47265625,
+      1.47265625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.09681372344493866
+    },
+    {
+     "plane": 9,
+     "q_pair": [
+      1.59375,
+      1.50390625
+     ],
+     "k_pair": [
+      1.451171875,
+      1.59375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.08946078270673752
+    },
+    {
+     "plane": 10,
+     "q_pair": [
+      1.54296875,
+      1.5859375
+     ],
+     "k_pair": [
+      1.51953125,
+      1.51171875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.027093596756458282
+    },
+    {
+     "plane": 11,
+     "q_pair": [
+      1.46875,
+      1.53125
+     ],
+     "k_pair": [
+      1.65625,
+      1.330078125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.19693395495414734
+    },
+    {
+     "plane": 12,
+     "q_pair": [
+      1.68359375,
+      1.474609375
+     ],
+     "k_pair": [
+      1.5078125,
+      1.56640625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.12412992864847183
+    },
+    {
+     "plane": 13,
+     "q_pair": [
+      1.47265625,
+      1.51171875
+     ],
+     "k_pair": [
+      1.53515625,
+      1.65234375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.07092198729515076
+    },
+    {
+     "plane": 14,
+     "q_pair": [
+      1.54296875,
+      1.46484375
+     ],
+     "k_pair": [
+      1.458984375,
+      1.59765625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.0867970660328865
+    },
+    {
+     "plane": 15,
+     "q_pair": [
+      1.7734375,
+      1.8125
+     ],
+     "k_pair": [
+      1.91796875,
+      1.5703125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.18126273155212402
+    },
+    {
+     "plane": 16,
+     "q_pair": [
+      1.6875,
+      1.46484375
+     ],
+     "k_pair": [
+      1.5078125,
+      1.59765625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.1319444477558136
+    },
+    {
+     "plane": 17,
+     "q_pair": [
+      1.388671875,
+      1.7265625
+     ],
+     "k_pair": [
+      1.8515625,
+      1.146484375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.3808016777038574
+    },
+    {
+     "plane": 18,
+     "q_pair": [
+      1.96484375,
+      1.453125
+     ],
+     "k_pair": [
+      1.28125,
+      1.9375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.33870968222618103
+    },
+    {
+     "plane": 19,
+     "q_pair": [
+      1.380859375,
+      2.0234375
+     ],
+     "k_pair": [
+      2.0703125,
+      1.0322265625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5014150738716125
+    },
+    {
+     "plane": 20,
+     "q_pair": [
+      2.0234375,
+      1.46875
+     ],
+     "k_pair": [
+      1.25390625,
+      2.109375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.4055555462837219
+    },
+    {
+     "plane": 21,
+     "q_pair": [
+      2.234375,
+      1.52734375
+     ],
+     "k_pair": [
+      1.2373046875,
+      2.21875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.44234153628349304
+    },
+    {
+     "plane": 22,
+     "q_pair": [
+      1.85546875,
+      1.65625
+     ],
+     "k_pair": [
+      1.63671875,
+      1.8359375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.10851063579320908
+    },
+    {
+     "plane": 23,
+     "q_pair": [
+      1.8984375,
+      1.5859375
+     ],
+     "k_pair": [
+      1.51953125,
+      1.9375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.21572580933570862
+    },
+    {
+     "plane": 24,
+     "q_pair": [
+      0.9771728515625,
+      2.3984375
+     ],
+     "k_pair": [
+      3.21875,
+      0.98956298828125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.6925629377365112
+    },
+    {
+     "plane": 25,
+     "q_pair": [
+      1.396484375,
+      1.75
+     ],
+     "k_pair": [
+      2.0625,
+      1.2216796875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.4076704680919647
+    },
+    {
+     "plane": 26,
+     "q_pair": [
+      1.59375,
+      1.84375
+     ],
+     "k_pair": [
+      1.81640625,
+      1.62890625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.1355932205915451
+    },
+    {
+     "plane": 27,
+     "q_pair": [
+      1.7890625,
+      1.6953125
+     ],
+     "k_pair": [
+      1.70703125,
+      1.79296875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.052401747554540634
+    },
+    {
+     "plane": 28,
+     "q_pair": [
+      1.8125,
+      1.734375
+     ],
+     "k_pair": [
+      1.74609375,
+      1.80859375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.043103449046611786
+    },
+    {
+     "plane": 29,
+     "q_pair": [
+      1.73046875,
+      1.8359375
+     ],
+     "k_pair": [
+      1.78515625,
+      1.76171875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.057446807622909546
+    },
+    {
+     "plane": 30,
+     "q_pair": [
+      1.78515625,
+      1.765625
+     ],
+     "k_pair": [
+      1.72265625,
+      1.8125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.049568966031074524
+    },
+    {
+     "plane": 31,
+     "q_pair": [
+      1.7578125,
+      1.78125
+     ],
+     "k_pair": [
+      1.76171875,
+      1.77734375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.01315789483487606
+    }
+   ]
+  },
+  {
+   "layer": 51,
+   "rotary_planes": 32,
+   "circle": 0,
+   "sign": 32,
+   "within_1pct": 0,
+   "within_5pct": 1,
+   "circle_planes": [],
+   "position_free": {
+    "coordinates": 192,
+    "distinct_products": 124,
+    "repeated_groups": [
+     5,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "continuous_dimension": 97,
+    "min_abs_product": 1.9013824462890625,
+    "max_abs_product": 4.35113525390625
+   },
+   "planes": [
+    {
+     "plane": 0,
+     "q_pair": [
+      0.015625,
+      0.01171875
+     ],
+     "k_pair": [
+      0.06640625,
+      0.0625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.25
+    },
+    {
+     "plane": 1,
+     "q_pair": [
+      1.2490234375,
+      1.326171875
+     ],
+     "k_pair": [
+      1.150390625,
+      1.294921875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.11161387711763382
+    },
+    {
+     "plane": 2,
+     "q_pair": [
+      1.3046875,
+      1.130859375
+     ],
+     "k_pair": [
+      1.88671875,
+      0.603515625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.6801242232322693
+    },
+    {
+     "plane": 3,
+     "q_pair": [
+      1.3828125,
+      1.75390625
+     ],
+     "k_pair": [
+      0.046875,
+      1.8359375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.9744681119918823
+    },
+    {
+     "plane": 4,
+     "q_pair": [
+      1.26953125,
+      1.466796875
+     ],
+     "k_pair": [
+      1.291015625,
+      1.408203125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.1344873458147049
+    },
+    {
+     "plane": 5,
+     "q_pair": [
+      1.2109375,
+      1.39453125
+     ],
+     "k_pair": [
+      1.1611328125,
+      1.37890625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.15793201327323914
+    },
+    {
+     "plane": 6,
+     "q_pair": [
+      1.5859375,
+      1.74609375
+     ],
+     "k_pair": [
+      1.57421875,
+      1.70703125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.09172259271144867
+    },
+    {
+     "plane": 7,
+     "q_pair": [
+      1.51953125,
+      1.64453125
+     ],
+     "k_pair": [
+      1.67578125,
+      1.515625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.09557109326124191
+    },
+    {
+     "plane": 8,
+     "q_pair": [
+      1.6015625,
+      1.4453125
+     ],
+     "k_pair": [
+      1.470703125,
+      1.578125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.09756097197532654
+    },
+    {
+     "plane": 9,
+     "q_pair": [
+      1.7578125,
+      1.498046875
+     ],
+     "k_pair": [
+      1.59375,
+      1.62890625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.14777778089046478
+    },
+    {
+     "plane": 10,
+     "q_pair": [
+      1.61328125,
+      1.72265625
+     ],
+     "k_pair": [
+      1.58203125,
+      1.71484375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.07744874805212021
+    },
+    {
+     "plane": 11,
+     "q_pair": [
+      1.51171875,
+      1.73046875
+     ],
+     "k_pair": [
+      1.515625,
+      1.6953125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.1264108419418335
+    },
+    {
+     "plane": 12,
+     "q_pair": [
+      1.51953125,
+      1.69921875
+     ],
+     "k_pair": [
+      1.59765625,
+      1.494140625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.10574712604284286
+    },
+    {
+     "plane": 13,
+     "q_pair": [
+      1.53125,
+      1.70703125
+     ],
+     "k_pair": [
+      1.60546875,
+      1.609375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.10297483205795288
+    },
+    {
+     "plane": 14,
+     "q_pair": [
+      1.42578125,
+      1.7734375
+     ],
+     "k_pair": [
+      1.8828125,
+      1.03857421875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.4483921229839325
+    },
+    {
+     "plane": 15,
+     "q_pair": [
+      1.96875,
+      1.77734375
+     ],
+     "k_pair": [
+      1.3828125,
+      2.0703125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.33207547664642334
+    },
+    {
+     "plane": 16,
+     "q_pair": [
+      1.49609375,
+      1.76953125
+     ],
+     "k_pair": [
+      1.93359375,
+      1.208984375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.37474748492240906
+    },
+    {
+     "plane": 17,
+     "q_pair": [
+      1.6328125,
+      1.39453125
+     ],
+     "k_pair": [
+      1.018798828125,
+      1.98046875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.48557692766189575
+    },
+    {
+     "plane": 18,
+     "q_pair": [
+      1.3359375,
+      2.125
+     ],
+     "k_pair": [
+      1.99609375,
+      0.80859375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5949119329452515
+    },
+    {
+     "plane": 19,
+     "q_pair": [
+      1.625,
+      1.89453125
+     ],
+     "k_pair": [
+      1.90625,
+      1.55078125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.18647541105747223
+    },
+    {
+     "plane": 20,
+     "q_pair": [
+      1.875,
+      1.58984375
+     ],
+     "k_pair": [
+      1.35546875,
+      2.1015625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.35501858592033386
+    },
+    {
+     "plane": 21,
+     "q_pair": [
+      2.359375,
+      1.3046875
+     ],
+     "k_pair": [
+      1.0306396484375,
+      2.328125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5573091506958008
+    },
+    {
+     "plane": 22,
+     "q_pair": [
+      2.2578125,
+      1.54296875
+     ],
+     "k_pair": [
+      1.39453125,
+      2.4453125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.4297124743461609
+    },
+    {
+     "plane": 23,
+     "q_pair": [
+      1.63671875,
+      1.8359375
+     ],
+     "k_pair": [
+      2.0234375,
+      1.50390625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2567567527294159
+    },
+    {
+     "plane": 24,
+     "q_pair": [
+      1.21875,
+      2.1328125
+     ],
+     "k_pair": [
+      2.703125,
+      1.00848388671875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.6269192695617676
+    },
+    {
+     "plane": 25,
+     "q_pair": [
+      1.255859375,
+      1.9453125
+     ],
+     "k_pair": [
+      2.6015625,
+      1.12890625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5660660862922668
+    },
+    {
+     "plane": 26,
+     "q_pair": [
+      2.0390625,
+      1.46484375
+     ],
+     "k_pair": [
+      1.34765625,
+      2.5078125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.46261683106422424
+    },
+    {
+     "plane": 27,
+     "q_pair": [
+      1.79296875,
+      1.890625
+     ],
+     "k_pair": [
+      1.98828125,
+      1.71875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.13555991649627686
+    },
+    {
+     "plane": 28,
+     "q_pair": [
+      1.89453125,
+      1.796875
+     ],
+     "k_pair": [
+      1.78515625,
+      1.94140625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.08048290014266968
+    },
+    {
+     "plane": 29,
+     "q_pair": [
+      1.91796875,
+      1.8203125
+     ],
+     "k_pair": [
+      1.78125,
+      1.92578125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.0750507116317749
+    },
+    {
+     "plane": 30,
+     "q_pair": [
+      1.56640625,
+      1.84375
+     ],
+     "k_pair": [
+      1.56640625,
+      1.92578125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.1866125762462616
+    },
+    {
+     "plane": 31,
+     "q_pair": [
+      1.7890625,
+      1.796875
+     ],
+     "k_pair": [
+      1.8203125,
+      1.78515625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.019313305616378784
+    }
+   ]
+  },
+  {
+   "layer": 55,
+   "rotary_planes": 32,
+   "circle": 0,
+   "sign": 32,
+   "within_1pct": 0,
+   "within_5pct": 0,
+   "circle_planes": [],
+   "position_free": {
+    "coordinates": 192,
+    "distinct_products": 137,
+    "repeated_groups": [
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "continuous_dimension": 75,
+    "min_abs_product": 1.707305908203125,
+    "max_abs_product": 3.249847412109375
+   },
+   "planes": [
+    {
+     "plane": 0,
+     "q_pair": [
+      0.12890625,
+      0.1640625
+     ],
+     "k_pair": [
+      0.0078125,
+      0.015625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5
+    },
+    {
+     "plane": 1,
+     "q_pair": [
+      0.0390625,
+      0.0703125
+     ],
+     "k_pair": [
+      0.05078125,
+      0.0546875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.4444444477558136
+    },
+    {
+     "plane": 2,
+     "q_pair": [
+      1.2080078125,
+      1.435546875
+     ],
+     "k_pair": [
+      0.24609375,
+      1.59765625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.8459657430648804
+    },
+    {
+     "plane": 3,
+     "q_pair": [
+      1.5546875,
+      1.1240234375
+     ],
+     "k_pair": [
+      1.55859375,
+      0.0390625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.9749373197555542
+    },
+    {
+     "plane": 4,
+     "q_pair": [
+      1.1298828125,
+      1.54296875
+     ],
+     "k_pair": [
+      0.07421875,
+      1.56640625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.9526184797286987
+    },
+    {
+     "plane": 5,
+     "q_pair": [
+      1.59375,
+      1.26171875
+     ],
+     "k_pair": [
+      1.515625,
+      1.35546875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2083333283662796
+    },
+    {
+     "plane": 6,
+     "q_pair": [
+      1.54296875,
+      1.314453125
+     ],
+     "k_pair": [
+      1.498046875,
+      1.41796875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.14810127019882202
+    },
+    {
+     "plane": 7,
+     "q_pair": [
+      1.271484375,
+      1.609375
+     ],
+     "k_pair": [
+      1.2119140625,
+      1.6171875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2506038546562195
+    },
+    {
+     "plane": 8,
+     "q_pair": [
+      1.33984375,
+      1.62109375
+     ],
+     "k_pair": [
+      1.4609375,
+      1.53515625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.17349398136138916
+    },
+    {
+     "plane": 9,
+     "q_pair": [
+      1.287109375,
+      1.59375
+     ],
+     "k_pair": [
+      1.421875,
+      1.486328125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.1924019604921341
+    },
+    {
+     "plane": 10,
+     "q_pair": [
+      1.59375,
+      1.326171875
+     ],
+     "k_pair": [
+      1.546875,
+      1.408203125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.16789215803146362
+    },
+    {
+     "plane": 11,
+     "q_pair": [
+      1.41015625,
+      1.58984375
+     ],
+     "k_pair": [
+      1.44140625,
+      1.451171875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.11302211135625839
+    },
+    {
+     "plane": 12,
+     "q_pair": [
+      1.359375,
+      1.49609375
+     ],
+     "k_pair": [
+      1.283203125,
+      1.515625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.15335051715373993
+    },
+    {
+     "plane": 13,
+     "q_pair": [
+      1.609375,
+      1.29296875
+     ],
+     "k_pair": [
+      0.828125,
+      1.6953125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5115207433700562
+    },
+    {
+     "plane": 14,
+     "q_pair": [
+      1.447265625,
+      1.609375
+     ],
+     "k_pair": [
+      1.703125,
+      1.051513671875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.3825974762439728
+    },
+    {
+     "plane": 15,
+     "q_pair": [
+      1.5546875,
+      1.94140625
+     ],
+     "k_pair": [
+      1.921875,
+      1.047119140625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.4551575183868408
+    },
+    {
+     "plane": 16,
+     "q_pair": [
+      1.23828125,
+      1.875
+     ],
+     "k_pair": [
+      1.91015625,
+      0.8330078125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5639059543609619
+    },
+    {
+     "plane": 17,
+     "q_pair": [
+      1.234375,
+      1.7578125
+     ],
+     "k_pair": [
+      2.0234375,
+      0.55078125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.7277992367744446
+    },
+    {
+     "plane": 18,
+     "q_pair": [
+      1.43359375,
+      2.015625
+     ],
+     "k_pair": [
+      1.91015625,
+      1.1845703125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.3798568546772003
+    },
+    {
+     "plane": 19,
+     "q_pair": [
+      2.1015625,
+      1.228515625
+     ],
+     "k_pair": [
+      0.7900390625,
+      2.2421875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.6476480960845947
+    },
+    {
+     "plane": 20,
+     "q_pair": [
+      1.48046875,
+      2.0546875
+     ],
+     "k_pair": [
+      2.0625,
+      1.220703125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.40814393758773804
+    },
+    {
+     "plane": 21,
+     "q_pair": [
+      2.2265625,
+      1.11767578125
+     ],
+     "k_pair": [
+      0.7998046875,
+      2.4375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.671875
+    },
+    {
+     "plane": 22,
+     "q_pair": [
+      1.515625,
+      2.0703125
+     ],
+     "k_pair": [
+      1.96875,
+      1.365234375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.306547611951828
+    },
+    {
+     "plane": 23,
+     "q_pair": [
+      1.412109375,
+      2.15625
+     ],
+     "k_pair": [
+      2.1171875,
+      1.1865234375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.4395756423473358
+    },
+    {
+     "plane": 24,
+     "q_pair": [
+      2.2890625,
+      1.1796875
+     ],
+     "k_pair": [
+      0.9267578125,
+      2.6328125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.6479970216751099
+    },
+    {
+     "plane": 25,
+     "q_pair": [
+      1.01446533203125,
+      2.15625
+     ],
+     "k_pair": [
+      2.734375,
+      1.00885009765625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.6310490965843201
+    },
+    {
+     "plane": 26,
+     "q_pair": [
+      1.67578125,
+      1.396484375
+     ],
+     "k_pair": [
+      1.2138671875,
+      1.76171875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.3109756112098694
+    },
+    {
+     "plane": 27,
+     "q_pair": [
+      1.50390625,
+      1.95703125
+     ],
+     "k_pair": [
+      1.7734375,
+      1.48046875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.23153692483901978
+    },
+    {
+     "plane": 28,
+     "q_pair": [
+      1.84765625,
+      1.5546875
+     ],
+     "k_pair": [
+      1.52734375,
+      1.7109375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.15856236219406128
+    },
+    {
+     "plane": 29,
+     "q_pair": [
+      1.51171875,
+      1.80078125
+     ],
+     "k_pair": [
+      1.494140625,
+      1.83984375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.18789808452129364
+    },
+    {
+     "plane": 30,
+     "q_pair": [
+      1.578125,
+      1.83203125
+     ],
+     "k_pair": [
+      1.61328125,
+      1.734375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.13859274983406067
+    },
+    {
+     "plane": 31,
+     "q_pair": [
+      1.60546875,
+      1.73828125
+     ],
+     "k_pair": [
+      1.625,
+      1.73046875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.07640449702739716
+    }
+   ]
+  },
+  {
+   "layer": 59,
+   "rotary_planes": 32,
+   "circle": 0,
+   "sign": 32,
+   "within_1pct": 0,
+   "within_5pct": 1,
+   "circle_planes": [],
+   "position_free": {
+    "coordinates": 192,
+    "distinct_products": 111,
+    "repeated_groups": [
+     6,
+     6,
+     5,
+     5,
+     4,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "continuous_dimension": 137,
+    "min_abs_product": 1.4078369140625,
+    "max_abs_product": 3.2147369384765625
+   },
+   "planes": [
+    {
+     "plane": 0,
+     "q_pair": [
+      0.2734375,
+      0.2109375
+     ],
+     "k_pair": [
+      0.0078125,
+      -0.0078125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.22857142984867096
+    },
+    {
+     "plane": 1,
+     "q_pair": [
+      0.0,
+      1.5703125
+     ],
+     "k_pair": [
+      0.015625,
+      1.56640625
+     ],
+     "class": "sign",
+     "max_rel_gap": 1.0
+    },
+    {
+     "plane": 2,
+     "q_pair": [
+      0.015625,
+      1.5390625
+     ],
+     "k_pair": [
+      0.01953125,
+      1.5234375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.989847719669342
+    },
+    {
+     "plane": 3,
+     "q_pair": [
+      1.0546875,
+      1.53125
+     ],
+     "k_pair": [
+      0.0859375,
+      1.52734375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.9437339901924133
+    },
+    {
+     "plane": 4,
+     "q_pair": [
+      1.271484375,
+      1.57421875
+     ],
+     "k_pair": [
+      1.314453125,
+      1.486328125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.19230769574642181
+    },
+    {
+     "plane": 5,
+     "q_pair": [
+      1.1494140625,
+      1.474609375
+     ],
+     "k_pair": [
+      0.1015625,
+      1.53125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.9336734414100647
+    },
+    {
+     "plane": 6,
+     "q_pair": [
+      1.51171875,
+      1.2197265625
+     ],
+     "k_pair": [
+      1.59375,
+      0.09375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.9411764740943909
+    },
+    {
+     "plane": 7,
+     "q_pair": [
+      1.259765625,
+      1.53515625
+     ],
+     "k_pair": [
+      1.376953125,
+      1.408203125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.17938931286334991
+    },
+    {
+     "plane": 8,
+     "q_pair": [
+      1.490234375,
+      1.1982421875
+     ],
+     "k_pair": [
+      1.41015625,
+      1.208984375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.19593709707260132
+    },
+    {
+     "plane": 9,
+     "q_pair": [
+      1.3125,
+      1.6484375
+     ],
+     "k_pair": [
+      1.55078125,
+      1.390625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.20379146933555603
+    },
+    {
+     "plane": 10,
+     "q_pair": [
+      1.11328125,
+      1.359375
+     ],
+     "k_pair": [
+      1.228515625,
+      1.337890625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.18103447556495667
+    },
+    {
+     "plane": 11,
+     "q_pair": [
+      1.33203125,
+      1.412109375
+     ],
+     "k_pair": [
+      1.45703125,
+      0.8291015625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.4309651553630829
+    },
+    {
+     "plane": 12,
+     "q_pair": [
+      1.5625,
+      1.41015625
+     ],
+     "k_pair": [
+      0.94677734375,
+      1.6953125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.4415322542190552
+    },
+    {
+     "plane": 13,
+     "q_pair": [
+      1.65625,
+      1.1552734375
+     ],
+     "k_pair": [
+      1.12255859375,
+      1.625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.3091947138309479
+    },
+    {
+     "plane": 14,
+     "q_pair": [
+      1.58203125,
+      1.2021484375
+     ],
+     "k_pair": [
+      0.8642578125,
+      1.53515625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.4370228946208954
+    },
+    {
+     "plane": 15,
+     "q_pair": [
+      1.60546875,
+      2.1171875
+     ],
+     "k_pair": [
+      1.9453125,
+      0.9967041015625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.48763805627822876
+    },
+    {
+     "plane": 16,
+     "q_pair": [
+      1.060546875,
+      1.412109375
+     ],
+     "k_pair": [
+      1.7734375,
+      0.85546875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5176211595535278
+    },
+    {
+     "plane": 17,
+     "q_pair": [
+      1.96484375,
+      1.255859375
+     ],
+     "k_pair": [
+      0.93310546875,
+      1.95703125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5232036113739014
+    },
+    {
+     "plane": 18,
+     "q_pair": [
+      1.9609375,
+      1.1904296875
+     ],
+     "k_pair": [
+      0.626953125,
+      2.0703125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.697169840335846
+    },
+    {
+     "plane": 19,
+     "q_pair": [
+      1.2392578125,
+      1.94140625
+     ],
+     "k_pair": [
+      2.078125,
+      0.87890625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5770676732063293
+    },
+    {
+     "plane": 20,
+     "q_pair": [
+      1.26953125,
+      2.140625
+     ],
+     "k_pair": [
+      2.1953125,
+      1.09375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5017793774604797
+    },
+    {
+     "plane": 21,
+     "q_pair": [
+      1.236328125,
+      2.234375
+     ],
+     "k_pair": [
+      2.3046875,
+      0.859375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.6271186470985413
+    },
+    {
+     "plane": 22,
+     "q_pair": [
+      2.0703125,
+      1.3984375
+     ],
+     "k_pair": [
+      1.1328125,
+      1.95703125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.42115768790245056
+    },
+    {
+     "plane": 23,
+     "q_pair": [
+      1.498046875,
+      2.0703125
+     ],
+     "k_pair": [
+      1.8984375,
+      1.310546875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.3096707761287689
+    },
+    {
+     "plane": 24,
+     "q_pair": [
+      2.328125,
+      1.130859375
+     ],
+     "k_pair": [
+      0.84375,
+      2.609375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.6766467094421387
+    },
+    {
+     "plane": 25,
+     "q_pair": [
+      2.09375,
+      1.09033203125
+     ],
+     "k_pair": [
+      1.060791015625,
+      2.46875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5703125
+    },
+    {
+     "plane": 26,
+     "q_pair": [
+      1.6015625,
+      1.25
+     ],
+     "k_pair": [
+      1.1455078125,
+      1.953125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.41350001096725464
+    },
+    {
+     "plane": 27,
+     "q_pair": [
+      1.44140625,
+      1.8671875
+     ],
+     "k_pair": [
+      1.80859375,
+      1.263671875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.3012959063053131
+    },
+    {
+     "plane": 28,
+     "q_pair": [
+      1.671875,
+      1.56640625
+     ],
+     "k_pair": [
+      1.515625,
+      1.72265625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.12018140405416489
+    },
+    {
+     "plane": 29,
+     "q_pair": [
+      1.66015625,
+      1.65625
+     ],
+     "k_pair": [
+      1.6171875,
+      1.6796875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.03720930218696594
+    },
+    {
+     "plane": 30,
+     "q_pair": [
+      1.71484375,
+      1.51953125
+     ],
+     "k_pair": [
+      1.54296875,
+      1.59375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.11389521509408951
+    },
+    {
+     "plane": 31,
+     "q_pair": [
+      1.70703125,
+      1.8125
+     ],
+     "k_pair": [
+      1.69140625,
+      1.80859375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.06479481607675552
+    }
+   ]
+  },
+  {
+   "layer": 63,
+   "rotary_planes": 32,
+   "circle": 0,
+   "sign": 32,
+   "within_1pct": 0,
+   "within_5pct": 2,
+   "circle_planes": [],
+   "position_free": {
+    "coordinates": 192,
+    "distinct_products": 138,
+    "repeated_groups": [
+     6,
+     4,
+     4,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "continuous_dimension": 81,
+    "min_abs_product": 1.197357177734375,
+    "max_abs_product": 3.2992706298828125
+   },
+   "planes": [
+    {
+     "plane": 0,
+     "q_pair": [
+      1.298828125,
+      1.5078125
+     ],
+     "k_pair": [
+      1.453125,
+      1.421875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.13860103487968445
+    },
+    {
+     "plane": 1,
+     "q_pair": [
+      1.43359375,
+      1.396484375
+     ],
+     "k_pair": [
+      0.06640625,
+      1.53515625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.9567430019378662
+    },
+    {
+     "plane": 2,
+     "q_pair": [
+      1.57421875,
+      0.01953125
+     ],
+     "k_pair": [
+      1.50390625,
+      1.271484375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.9875930547714233
+    },
+    {
+     "plane": 3,
+     "q_pair": [
+      1.373046875,
+      1.484375
+     ],
+     "k_pair": [
+      1.4375,
+      1.423828125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.07500000298023224
+    },
+    {
+     "plane": 4,
+     "q_pair": [
+      1.375,
+      1.515625
+     ],
+     "k_pair": [
+      0.01953125,
+      1.625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.9879807829856873
+    },
+    {
+     "plane": 5,
+     "q_pair": [
+      1.58203125,
+      1.25390625
+     ],
+     "k_pair": [
+      1.6640625,
+      1.20703125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.27464789152145386
+    },
+    {
+     "plane": 6,
+     "q_pair": [
+      1.68359375,
+      1.345703125
+     ],
+     "k_pair": [
+      1.5625,
+      1.357421875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.20069605112075806
+    },
+    {
+     "plane": 7,
+     "q_pair": [
+      1.3515625,
+      1.52734375
+     ],
+     "k_pair": [
+      1.24609375,
+      1.55078125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.19647355377674103
+    },
+    {
+     "plane": 8,
+     "q_pair": [
+      1.57421875,
+      1.390625
+     ],
+     "k_pair": [
+      1.52734375,
+      1.412109375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.11662530899047852
+    },
+    {
+     "plane": 9,
+     "q_pair": [
+      1.384765625,
+      1.60546875
+     ],
+     "k_pair": [
+      1.32421875,
+      1.59375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.16911764442920685
+    },
+    {
+     "plane": 10,
+     "q_pair": [
+      1.34765625,
+      1.72265625
+     ],
+     "k_pair": [
+      1.38671875,
+      1.62890625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.21768707036972046
+    },
+    {
+     "plane": 11,
+     "q_pair": [
+      1.41015625,
+      1.65234375
+     ],
+     "k_pair": [
+      1.26171875,
+      1.74609375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.27740493416786194
+    },
+    {
+     "plane": 12,
+     "q_pair": [
+      1.55078125,
+      1.365234375
+     ],
+     "k_pair": [
+      1.7578125,
+      1.11767578125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.3641666769981384
+    },
+    {
+     "plane": 13,
+     "q_pair": [
+      1.44921875,
+      1.5078125
+     ],
+     "k_pair": [
+      1.02392578125,
+      1.81640625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.43629032373428345
+    },
+    {
+     "plane": 14,
+     "q_pair": [
+      1.357421875,
+      1.6796875
+     ],
+     "k_pair": [
+      1.66796875,
+      1.1171875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.33021077513694763
+    },
+    {
+     "plane": 15,
+     "q_pair": [
+      1.53125,
+      1.859375
+     ],
+     "k_pair": [
+      1.93359375,
+      0.939453125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5141414403915405
+    },
+    {
+     "plane": 16,
+     "q_pair": [
+      1.58984375,
+      1.41796875
+     ],
+     "k_pair": [
+      1.1640625,
+      1.8359375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.36595743894577026
+    },
+    {
+     "plane": 17,
+     "q_pair": [
+      1.2890625,
+      1.498046875
+     ],
+     "k_pair": [
+      2.0390625,
+      0.912109375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5526819825172424
+    },
+    {
+     "plane": 18,
+     "q_pair": [
+      1.79296875,
+      1.400390625
+     ],
+     "k_pair": [
+      0.869140625,
+      1.84375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5286017060279846
+    },
+    {
+     "plane": 19,
+     "q_pair": [
+      0.541015625,
+      1.0712890625
+     ],
+     "k_pair": [
+      1.11181640625,
+      0.44921875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5959596037864685
+    },
+    {
+     "plane": 20,
+     "q_pair": [
+      2.2109375,
+      1.443359375
+     ],
+     "k_pair": [
+      1.1591796875,
+      2.0625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.4379734992980957
+    },
+    {
+     "plane": 21,
+     "q_pair": [
+      1.4140625,
+      1.251953125
+     ],
+     "k_pair": [
+      0.986328125,
+      2.125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5358455777168274
+    },
+    {
+     "plane": 22,
+     "q_pair": [
+      1.373046875,
+      1.82421875
+     ],
+     "k_pair": [
+      1.89453125,
+      1.3359375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2948453724384308
+    },
+    {
+     "plane": 23,
+     "q_pair": [
+      1.3359375,
+      2.1328125
+     ],
+     "k_pair": [
+      2.015625,
+      1.1796875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.41472867131233215
+    },
+    {
+     "plane": 24,
+     "q_pair": [
+      1.90234375,
+      1.091796875
+     ],
+     "k_pair": [
+      1.056396484375,
+      2.609375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.5951534509658813
+    },
+    {
+     "plane": 25,
+     "q_pair": [
+      1.1767578125,
+      1.64453125
+     ],
+     "k_pair": [
+      1.2158203125,
+      1.451171875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.2844417989253998
+    },
+    {
+     "plane": 26,
+     "q_pair": [
+      1.318359375,
+      1.330078125
+     ],
+     "k_pair": [
+      1.043212890625,
+      1.93359375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.4604797959327698
+    },
+    {
+     "plane": 27,
+     "q_pair": [
+      1.72265625,
+      1.765625
+     ],
+     "k_pair": [
+      2.046875,
+      1.46875
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.28244274854660034
+    },
+    {
+     "plane": 28,
+     "q_pair": [
+      1.76171875,
+      1.6640625
+     ],
+     "k_pair": [
+      1.84375,
+      1.5
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.18644067645072937
+    },
+    {
+     "plane": 29,
+     "q_pair": [
+      1.54296875,
+      1.47265625
+     ],
+     "k_pair": [
+      1.52734375,
+      1.47265625
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.04556962102651596
+    },
+    {
+     "plane": 30,
+     "q_pair": [
+      1.3671875,
+      1.2373046875
+     ],
+     "k_pair": [
+      1.341796875,
+      1.240234375
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.0949999988079071
+    },
+    {
+     "plane": 31,
+     "q_pair": [
+      1.5234375,
+      1.55078125
+     ],
+     "k_pair": [
+      1.53515625,
+      1.53125
+     ],
+     "class": "sign",
+     "max_rel_gap": 0.017632242292165756
+    }
+   ]
+  }
+ ]
+}
