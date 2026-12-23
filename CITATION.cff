@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Weight Relations: exact symmetry groups of transformer attention and the residual stream in Lean 4, with a weight-only toolkit"
+version: 0.4.0
+license: Apache-2.0
+repository-code: "https://github.com/LocalField/weight-relations"
+authors:
+  - given-names: Brody
+    email: Brody01728@gmail.com
+    orcid: "https://orcid.org/0009-0007-8604-5996"
+keywords:
+  - transformer interpretability
+  - rotary position embedding
+  - gauge symmetry
+  - Lean 4
+  - Mathlib
+  - formal verification

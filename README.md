@@ -12,7 +12,7 @@ that measures them in real Qwen checkpoints from the weights alone.
 | 3 | QK-norm (Qwen3) shrinks the RoPE gauge: U(1) on planes whose q and k gains are both pair-symmetric, ±1 elsewhere. With ε > 0, score invariance forces orthogonality; at ε = 0 a non-orthogonal scale is a symmetry. | `QKNorm.lean`: `qknorm_gauge_iff`, `qknorm_gauge_of_offsets_zero_one`, `orthogonal_of_score_invariant`; [Qwen3 q/k norm](docs/qwen3-qk-norm.md) | **Lean-proved.** No prior statement found. |
 | 4 | The residual stream's exact symmetry group is O(d), for any inner computation. A global scale is not a symmetry. | `Residual.lean`: `sublayer_gauge`, `stack_gauge`, `logits_gauge`, `orthogonal_of_sublayer_equivariant`, `scale_not_sublayer_symmetry` | **Lean-proved.** The forward direction is SliceGPT's computational invariance (Ashkboos et al., arXiv:2401.15024). The converse and the scale witness are new here. |
 | 5 | Goedel-Formalizer-V2-8B (a Qwen3): 5 of 2,304 (layer, plane) pairs have a continuous gauge; all others only ±1. | [Qwen3 q/k norm](docs/qwen3-qk-norm.md) | Measured. The 5 may be bf16 coincidences. |
-| 6 | Weights predict behaviour: the bias–bias kernel ranks previous-token heads on Qwen2.5-0.5B. | [preregistration](prereg/previous-token-bias.md), [result](results/previous-token-qwen25-05b.json), [write-up](docs/previous-token-experiment.md) | Registered before inspection. Spearman 0.32; 0 of 100 shuffled-plane controls as high (median 0.096); per layer −0.84 to +0.82. Modest. Related: Li, arXiv:2607.06621 (per-frequency QK spectra; no Qwen models). |
+| 6 | Weights predict behaviour: the bias–bias kernel ranks previous-token heads on Qwen2.5-0.5B. | [preregistration](prereg/previous-token-bias.md), [result](results/previous-token-qwen25-05b.json), [write-up](docs/previous-token-experiment.md) | Registered before inspection. Spearman 0.32; 0 of 100 shuffled-plane controls as high (median 0.096); per layer −0.84 to +0.82. Modest, and not the best weight-only predictor: Li's `D_head` (arXiv:2607.06621), which reads only W_Q and W_K, ranks these heads better on the same model (0.59 against 0.32; difference +0.27, 95% CI 0.10 to 0.43). See the [comparison](li-head-ranking/README.md). |
 | 7 | Qwen4-35B-A3B (released 2026-12-04): which results carry over, which do not, and a weight-only q/k-norm scan of its full-attention layers (0 of 320 rotary planes continuous). | [Qwen4](docs/qwen4.md), [scan](results/qwen4-35b-a3b-qknorm-scan.json) | Architecture from primary sources. Partial-RoPE and gated-output statements are derived and numerically checked, not yet in Lean. |
 | 8 | Qwen3.8-27B (dense, Qwen3.5 architecture): the residual O(d) gauge carries (plain pre-norm residual, unlike Qwen4); 0 of 512 rotary planes continuous; stored q and k norm gains bit-identical on 2,038 of 3,072 position-free coordinates (Qwen4: 11 of 1,920). | [Qwen3.8](docs/qwen3.8.md), [scan](results/qwen3.8-27b-qknorm-scan.json), [gain equality](results/qwen3.8-27b-qknorm-gain-equality.json) | Residual carry-over derived and checked on a tiny model built from the Transformers implementation, not proved in Lean for this architecture. Gain equality measured; its explanation is partial. |
 
@@ -20,7 +20,8 @@ The Lean project (`formal/`) builds on Lean 4.29.1 and Mathlib `5e932f97dd`. Its
 `propext`, `Classical.choice` and `Quot.sound`, with no `sorry`. See [formal/README.md](formal/README.md).
 
 This repository's public history starts at v0.4. Finding 6 was registered (prereg committed before the model
-was inspected) in the private development repository that precedes it.
+was inspected) in the private development repository that precedes it. Commit ids quoted in `docs/` and
+`li-head-ranking/` refer to that repository.
 
 Measurements never certify mathematics here. Numerical records are exported with
 `formal_status = not_submitted_to_lean`; only Lean certifies a claim.
@@ -192,7 +193,11 @@ checks for each stage.
 - SQLite numerical pipeline has automated tests. DuckDB export requires
   the optional dependency and should be CI-validated before production use.
 
-Licensed under the Apache License 2.0 ([LICENSE](LICENSE)).
+Licensed under the Apache License 2.0 ([LICENSE](LICENSE)). To cite it: [CITATION.cff](CITATION.cff).
+
+Contact: Brody, [Brody01728@gmail.com](mailto:Brody01728@gmail.com), ORCID
+[0009-0007-8604-5996](https://orcid.org/0009-0007-8604-5996).
+
 Synthetic tests use no externally licensed checkpoint weights. Files in `results/` hold derived numbers and
 hashes, plus the few gain values they classify, from Qwen2.5-0.5B, Qwen4-35B-A3B and Qwen3.8-27B (all Apache-2.0).
 

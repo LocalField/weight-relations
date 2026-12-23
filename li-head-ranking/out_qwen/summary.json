@@ -1,0 +1,189 @@
+{
+ "model": "Qwen/Qwen2.5-0.5B",
+ "standin": false,
+ "seed": 0,
+ "heads": 336,
+ "checkpoint": {
+  "dir": "checkpoints/previous-token-qwen25-05b",
+  "source_revision": {
+   "repo_id": "Qwen/Qwen2.5-0.5B",
+   "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+   "download_bytes": 999586188,
+   "files": {
+    "config.json": {
+     "sha256": "479dcf0c5286339e41ad3992cd08ae88a467c4187587936248e2b7c96283484b",
+     "bytes": 681
+    },
+    "generation_config.json": {
+     "sha256": "8c970692323e3ea0e9b8b0a4dca79388d31226e41f83c9fd6014804280ebf6e8",
+     "bytes": 138
+    },
+    "merges.txt": {
+     "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+     "bytes": 1671839
+    },
+    "model.safetensors": {
+     "sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+     "bytes": 988097824
+    },
+    "tokenizer.json": {
+     "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+     "bytes": 7031645
+    },
+    "tokenizer_config.json": {
+     "sha256": "c91efca15ceff6e9ee9424db58a6f59cd41294e550a86cbd07e3c1fb500b34f9",
+     "bytes": 7228
+    },
+    "vocab.json": {
+     "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+     "bytes": 2776833
+    }
+   },
+   "trust_remote_code": false
+  },
+  "safetensors_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+  "claim5_recorded_sha256": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342"
+ },
+ "li_commit": "e183d43b26f12ed124352cd97565e2c14742082c",
+ "driver_sha256": "1eed3e78d82f2ecd6012a7f2f023b90130bd9ea179d95dfa38dd93066fc04a85",
+ "versions": {
+  "python": "3.11.15",
+  "torch": "2.15.0+cpu",
+  "transformers": "5.26.0",
+  "transformer_lens": "3.9.0"
+ },
+ "witnesses": {
+  "score_reconstruction_max_abs": {
+   "0.0": 4.736838567964696e-05,
+   "0.13": 2.7717282762296236e-05,
+   "12.7": 3.541756013358821e-06,
+   "23.7": 3.823969238148095e-06,
+   "23.13": 2.607690895217729e-06
+  },
+  "diagonal_logit_match_max_abs": 0.00018897304914844426,
+  "fastpath_dir_frac_abs_diff": 5.551115123125783e-16,
+  "claim5_detector_tl_vs_stored_max_abs": 1.6134193475680902e-07,
+  "claim5_passages": 8
+ },
+ "D_head_median": 0.44314667499184934,
+ "D_head_null_median": 0.6022344423922835,
+ "readouts": {
+  "D_head~prev_li (Li's test on Qwen)": {
+   "rho": 0.5215364466349894,
+   "ci95": [
+    0.3853874037828253,
+    0.6407268753883002
+   ],
+   "groups": 48,
+   "reps": 10000
+  },
+  "dir_frac~prev_li (Li's F3 comparator)": {
+   "rho": 0.3917584607694888,
+   "ci95": [
+    0.23606572149286414,
+    0.5413827655609544
+   ],
+   "groups": 48,
+   "reps": 10000
+  },
+  "D_head~prev_c5 (Li's score, claim 5's detector)": {
+   "rho": 0.5849506178307277,
+   "ci95": [
+    0.4770484359031742,
+    0.68043492150814
+   ],
+   "groups": 48,
+   "reps": 10000
+  },
+  "prev_li~prev_c5 (detector agreement)": {
+   "rho": 0.9041160243715717,
+   "ci95": [
+    0.8664727542584951,
+    0.9310682672698365
+   ],
+   "groups": 48,
+   "reps": 10000
+  },
+  "margin~prev_c5 (claim 5, reproduced through TL)": {
+   "rho": 0.31992369648156,
+   "ci95": [
+    0.17760121764580447,
+    0.4456439662160096
+   ],
+   "groups": 48,
+   "reps": 10000
+  },
+  "margin~prev_li (claim 5's kernel on Li's detector)": {
+   "rho": 0.3032558698664372,
+   "ci95": [
+    0.1690655037251827,
+    0.4253538180012126
+   ],
+   "groups": 48,
+   "reps": 10000
+  },
+  "D_head~margin (do the two scores rank alike)": {
+   "rho": 0.19596179762484733,
+   "ci95": [
+    0.06145252905241703,
+    0.3256346744790715
+   ],
+   "groups": 48,
+   "reps": 10000
+  },
+  "DIFF rho(D_head,prev_li) - rho(margin,prev_li)": {
+   "rho": 0.21828057676855223,
+   "ci95": [
+    0.03184349381400582,
+    0.39971461980586986
+   ],
+   "groups": 48,
+   "reps": 10000
+  },
+  "DIFF rho(D_head,prev_c5) - rho(margin,prev_c5)": {
+   "rho": 0.26502692134916767,
+   "ci95": [
+    0.10049494229883535,
+    0.43303675579180706
+   ],
+   "groups": 48,
+   "reps": 10000
+  }
+ },
+ "li_seven_models_D_head_prev": {
+  "bloom-1b1": {
+   "n": 384,
+   "rho": 0.2543021599810112
+  },
+  "gpt-neo-1.3b": {
+   "n": 384,
+   "rho": 0.4107212793733681
+  },
+  "gpt2": {
+   "n": 144,
+   "rho": 0.28848967124829195
+  },
+  "llama-3-8b": {
+   "n": 1024,
+   "rho": 0.38087032866163195
+  },
+  "opt-1.3b": {
+   "n": 768,
+   "rho": 0.28364677305734093
+  },
+  "pythia-1.4b": {
+   "n": 384,
+   "rho": 0.598752797463633
+  },
+  "pythia-410m": {
+   "n": 384,
+   "rho": 0.6206986877352413
+  }
+ },
+ "notes": [
+  "Li's M = W_Q W_K^T excludes the QK biases; the claim-5 kernel is built only from biases.",
+  "Li's random tokens are drawn from d_vocab = 151936, which includes 271 untrained padding ids.",
+  "BOS for Li's detector is <|endoftext|> (151643); Qwen2.5 has no separate BOS."
+ ],
+ "seconds": 582.9
+}

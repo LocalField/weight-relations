@@ -1,0 +1,5 @@
+.venv/
+qk-spectral-fingerprint/
+__pycache__/
+*.log
+out_standin_stop/

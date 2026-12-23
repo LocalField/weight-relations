@@ -21,8 +21,7 @@ example and an explicit acceptance result.
   PYTHONPATH=src python -m pytest -q
   ```
 
-Local implementation: `codex/rope-normalization` at `a7c0816`.
-GitHub `main` was at `52460c5` when context was recovered. Subsequent milestones
+The starting point is commit `a7c0816` of the development repository. Subsequent milestones
 are tracked below; checkpoint format and formal status remain separate contracts.
 
 ## Working contract

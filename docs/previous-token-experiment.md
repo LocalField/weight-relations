@@ -48,9 +48,8 @@ PYTHONPATH=src python examples/previous_token_experiment.py
 
 The second command sets Hugging Face/Transformers offline mode and uses
 `local_files_only=True`. Inputs, token IDs, weights, hooks, prediction seals
-and results stay on the execution machine. It does not call Firecrawl or
-another hosted inference service. The optional Firecrawl feedback request
-was stopped at the user's request; subsequent work uses local sources.
+and results stay on the execution machine. It does not call a hosted
+inference service.
 
 Computation is CPU float32, evaluation mode, no generation or KV cache, and
 one passage at a time. Two Torch threads are used. The original stored
@@ -98,7 +97,12 @@ and measured mass, selected heads, all control correlations and per-layer
 results. Ignored artifacts preserve the complete coefficients, curves,
 control margins, token IDs and passage-level observations. The run used two
 CPU threads and a 14 GiB process address-space limit. No hosted inference,
-Firecrawl call, token generation or large-model SQL conversion was involved.
+token generation or large-model SQL conversion was involved.
+
+**Later comparison (2026-12-05).** Li's weight-only score `D_head` (arXiv:2607.06621) ranks previous-token
+heads better than this predictor on the same model and detector: 0.585 against 0.320, difference +0.265
+(95% CI 0.100 to 0.433). The result above stands as registered, but it is not the best weight-only
+predictor of these heads. See [the comparison](../li-head-ranking/README.md).
 
 An independent artifact audit reproduced the ranking, selected heads,
 equal-passage means, primary statistics, tokenization and all 100 controls.
