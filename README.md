@@ -1,5 +1,7 @@
 # Weight Relations
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25583308.svg)](https://doi.org/10.5281/zenodo.25583308)
+
 Exact symmetry groups of transformer attention and of the residual stream, proved in Lean 4, plus a CPU-only toolkit
 that measures them in real Qwen checkpoints from the weights alone.
 
@@ -193,7 +195,9 @@ checks for each stage.
 - SQLite numerical pipeline has automated tests. DuckDB export requires
   the optional dependency and should be CI-validated before production use.
 
-Licensed under the Apache License 2.0 ([LICENSE](LICENSE)). To cite it: [CITATION.cff](CITATION.cff). How it
+Licensed under the Apache License 2.0 ([LICENSE](LICENSE)). To cite it: [CITATION.cff](CITATION.cff),
+DOI [10.5281/zenodo.25583308](https://doi.org/10.5281/zenodo.25583308) (all versions) or
+[10.5281/zenodo.25583309](https://doi.org/10.5281/zenodo.25583309) (v0.4.0). How it
 was made: [PROVENANCE.md](PROVENANCE.md).
 
 Contact: Brody, [Brody01728@gmail.com](mailto:Brody01728@gmail.com), ORCID
