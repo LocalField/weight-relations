@@ -1,6 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "Weight Relations: exact symmetry groups of transformer attention and the residual stream in Lean 4, with a weight-only toolkit"
+type: software
+abstract: "Exact symmetry groups of transformer attention and the residual stream, proved in Lean 4, plus a weight-only toolkit for Qwen checkpoints."
 version: 0.4.0
 license: Apache-2.0
 repository-code: "https://github.com/LocalField/weight-relations"

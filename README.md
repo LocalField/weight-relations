@@ -193,7 +193,8 @@ checks for each stage.
 - SQLite numerical pipeline has automated tests. DuckDB export requires
   the optional dependency and should be CI-validated before production use.
 
-Licensed under the Apache License 2.0 ([LICENSE](LICENSE)). To cite it: [CITATION.cff](CITATION.cff).
+Licensed under the Apache License 2.0 ([LICENSE](LICENSE)). To cite it: [CITATION.cff](CITATION.cff). How it
+was made: [PROVENANCE.md](PROVENANCE.md).
 
 Contact: Brody, [Brody01728@gmail.com](mailto:Brody01728@gmail.com), ORCID
 [0009-0007-8604-5996](https://orcid.org/0009-0007-8604-5996).
