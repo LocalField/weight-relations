@@ -13,9 +13,9 @@ import sys
 
 
 ROOT = Path(__file__).resolve().parent
-REVISION = "5e932f97dd25535344f80f9dd8da3aab83df0fe6"
+REVISION = "c55e6e786f49471c72fbddbec5415808896aec1e"
 MATHLIB = Path(os.environ.get("MATHLIB_ROOT", str(ROOT / ".lake/packages/mathlib"))).resolve()
-TOOLCHAIN = "leanprover--lean4---v4.29.1"
+TOOLCHAIN = "leanprover--lean4---v4.35.0-rc3"
 LEAN = Path(os.environ.get("LEAN_BINARY",
     str(Path.home() / ".elan/toolchains" / TOOLCHAIN / "bin/lean")))
 
@@ -28,7 +28,7 @@ def main():
                       cwd=MATHLIB).returncode:
         raise SystemExit("mathlib tracked sources differ from the pinned revision")
     version = subprocess.check_output([str(LEAN), "--version"], text=True).strip()
-    if "version 4.29.1" not in version:
+    if "version 4.35.0-rc3" not in version:
         raise SystemExit(f"Lean version mismatch: {version}")
     built = MATHLIB / ".lake/build/lib/lean"
     if not (built / "Mathlib.olean").is_file():

@@ -11,7 +11,7 @@ From the repository root:
 python3 formal/check.py
 ```
 
-The checker uses installed Lean **4.29.1** and an already-built mathlib checkout,
+The checker uses installed Lean **4.35.0-rc3** and an already-built mathlib checkout,
 by default the one Lake manages at `formal/.lake/packages/mathlib`. To provision it
 from scratch (elan installs the pinned toolchain from `lean-toolchain`):
 
@@ -23,7 +23,7 @@ python3 formal/check.py
 Set `MATHLIB_ROOT` and optionally `LEAN_BINARY` to use another local checkout of the
 same revision.
 It checks mathlib HEAD against
-`5e932f97dd25535344f80f9dd8da3aab83df0fe6` and rejects modifications to tracked
+`c55e6e786f49471c72fbddbec5415808896aec1e` and rejects modifications to tracked
 mathlib sources. It downloads nothing and writes only under `formal/.check`.
 The portable Lake configuration pins the same revision for a conventional
 fresh build in a separately provisioned environment.

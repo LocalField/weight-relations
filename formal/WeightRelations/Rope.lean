@@ -126,10 +126,11 @@ lemma eq_blockDiagonal_of_cross_plane_zero
     (h : ∀ p q : Fin 2 × ι, p.2 ≠ q.2 → A p q = 0) :
     A = blockDiagonal (fun i => fun a b => A (a, i) (b, i)) := by
   ext ⟨a, i⟩ ⟨b, j⟩
+  refine Eq.trans ?_ (blockDiagonal_apply _ (a, i) (b, j)).symm
   by_cases hij : i = j
   · subst j
-    simp
-  · simp [blockDiagonal_apply, hij, h (a, i) (b, j) hij]
+    exact (if_pos rfl).symm
+  · exact (h (a, i) (b, j) hij).trans (if_neg hij).symm
 
 theorem commute_rope_one_iff (θ : ι → ℝ)
     (hcos : Function.Injective (fun i => Real.cos (θ i)))
@@ -145,9 +146,10 @@ theorem commute_rope_one_iff (θ : ι → ℝ)
       intro i
       have hm := h.eq
       rw [hA, rope, ← blockDiagonal_mul, ← blockDiagonal_mul] at hm
-      have hi := congrArg (fun M : Matrix (Fin 2 × ι) (Fin 2 × ι) ℝ =>
-        fun a b => M (a, i) (b, i)) hm
-      simpa only [blockDiagonal_apply_eq, one_mul] using hi
+      have hi : B i * rotation (1 * θ i) = rotation (1 * θ i) * B i :=
+        congrFun (blockDiagonal_injective hm) i
+      rw [one_mul] at hi
+      exact hi
     choose a b hab using fun i => (commute_rotation_iff (B i) (θ i) (hsin i)).mp (hblocks i)
     refine ⟨a, b, ?_⟩
     rw [hA]

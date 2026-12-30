@@ -56,7 +56,8 @@ theorem paired_conjugation_eq_iff_commute (A : (Matrix r r ℝ)ˣ)
   constructor
   · intro h
     have h' := congrArg (fun M : Matrix r r ℝ => M * (A : Matrix r r ℝ)ᵀ) h
-    simpa only [Matrix.mul_assoc, transpose_unit_inv_mul, Matrix.mul_one] using h'
+    simp only [Matrix.mul_assoc, transpose_unit_inv_mul, Matrix.mul_one] at h'
+    exact h'
   · intro h
     rw [h.eq, Matrix.mul_assoc, transpose_unit_mul_inv, Matrix.mul_one]
 
