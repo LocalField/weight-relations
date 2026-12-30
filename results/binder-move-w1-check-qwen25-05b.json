@@ -1,0 +1,153 @@
+{
+ "model": "qwen25-05b",
+ "registration": "prereg/binder-move-capacity.md \u00a78.3",
+ "dtype": "bf16",
+ "prompts": 8,
+ "decided_layers": "all",
+ "offloaded_layers": [],
+ "tolerance": 0.01,
+ "decided_on": [
+  "heads",
+  "logits"
+ ],
+ "worst_decided": {
+  "heads": 0.0036786494310945272,
+  "z_recomputed": 0.005580872762948275,
+  "residual": 0.007894736714661121,
+  "logits": 0.0035708558280020952
+ },
+ "worst_all_layers": {
+  "heads": 0.0036786494310945272,
+  "z_recomputed": 0.005580872762948275,
+  "residual": 0.007894736714661121,
+  "logits": 0.0035708558280020952
+ },
+ "pass": true,
+ "rows": [
+  {
+   "tokens": 102,
+   "decided_layers": {
+    "heads": 0.0036121313460171223,
+    "z_recomputed": 0.005256510805338621,
+    "residual": 0.007894736714661121,
+    "logits": 0.0035567914601415396
+   },
+   "all_layers": {
+    "heads": 0.0036121313460171223,
+    "z_recomputed": 0.005256510805338621,
+    "residual": 0.007894736714661121,
+    "logits": 0.0035567914601415396
+   }
+  },
+  {
+   "tokens": 101,
+   "decided_layers": {
+    "heads": 0.003272626083344221,
+    "z_recomputed": 0.005580872762948275,
+    "residual": 0.006465517450124025,
+    "logits": 0.002609092276543379
+   },
+   "all_layers": {
+    "heads": 0.003272626083344221,
+    "z_recomputed": 0.005580872762948275,
+    "residual": 0.006465517450124025,
+    "logits": 0.002609092276543379
+   }
+  },
+  {
+   "tokens": 103,
+   "decided_layers": {
+    "heads": 0.003349516075104475,
+    "z_recomputed": 0.005205962806940079,
+    "residual": 0.004638671875,
+    "logits": 0.003053261199966073
+   },
+   "all_layers": {
+    "heads": 0.003349516075104475,
+    "z_recomputed": 0.005205962806940079,
+    "residual": 0.004638671875,
+    "logits": 0.003053261199966073
+   }
+  },
+  {
+   "tokens": 100,
+   "decided_layers": {
+    "heads": 0.0035278103314340115,
+    "z_recomputed": 0.0046715764328837395,
+    "residual": 0.005368098150938749,
+    "logits": 0.0030490912031382322
+   },
+   "all_layers": {
+    "heads": 0.0035278103314340115,
+    "z_recomputed": 0.0046715764328837395,
+    "residual": 0.005368098150938749,
+    "logits": 0.0030490912031382322
+   }
+  },
+  {
+   "tokens": 109,
+   "decided_layers": {
+    "heads": 0.003240274265408516,
+    "z_recomputed": 0.004242917522788048,
+    "residual": 0.004726080223917961,
+    "logits": 0.002674010582268238
+   },
+   "all_layers": {
+    "heads": 0.003240274265408516,
+    "z_recomputed": 0.004242917522788048,
+    "residual": 0.004726080223917961,
+    "logits": 0.002674010582268238
+   }
+  },
+  {
+   "tokens": 108,
+   "decided_layers": {
+    "heads": 0.0035325270146131516,
+    "z_recomputed": 0.004174911417067051,
+    "residual": 0.004699247889220715,
+    "logits": 0.0035708558280020952
+   },
+   "all_layers": {
+    "heads": 0.0035325270146131516,
+    "z_recomputed": 0.004174911417067051,
+    "residual": 0.004699247889220715,
+    "logits": 0.0035708558280020952
+   }
+  },
+  {
+   "tokens": 101,
+   "decided_layers": {
+    "heads": 0.0036786494310945272,
+    "z_recomputed": 0.004590665455907583,
+    "residual": 0.0078125,
+    "logits": 0.003294559195637703
+   },
+   "all_layers": {
+    "heads": 0.0036786494310945272,
+    "z_recomputed": 0.004590665455907583,
+    "residual": 0.0078125,
+    "logits": 0.003294559195637703
+   }
+  },
+  {
+   "tokens": 108,
+   "decided_layers": {
+    "heads": 0.0035883586388081312,
+    "z_recomputed": 0.004572735633701086,
+    "residual": 0.006756756920367479,
+    "logits": 0.002933603012934327
+   },
+   "all_layers": {
+    "heads": 0.0035883586388081312,
+    "z_recomputed": 0.004572735633701086,
+    "residual": 0.006756756920367479,
+    "logits": 0.002933603012934327
+   }
+  }
+ ],
+ "cuda_peak_bytes": 1601605632,
+ "sources_sha256": {
+  "src/weight_relations/activations.py": "f4912efdec3930f6eb618b2ba6d732880c9ee34597b98d7644ee9d7831d76121",
+  "examples/binder_move_w1.py": "15c19199956f18b7a1e96592c1550aa10472d4ebd886df21949955915564dabb"
+ }
+}

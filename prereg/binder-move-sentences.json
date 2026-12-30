@@ -1,0 +1,1812 @@
+{
+ "about": "The sentences of prereg/binder-move-capacity.md: 'heldout' is what the experiment ran on, 'development' the 8 prompts of the precision check.",
+ "label": "AE: the sentence says that for every x there is a y. EA: one y works for every x.",
+ "group": "N: the sentence's first quantifier word is the statement's outer quantifier. V: the sentence opens with the other quantifier and still means the same statement.",
+ "pairs": "The AE and EA members of one pair, group and k state the same relation under the two quantifier orders. Within a pair both members are true or both are false, so truth gives nothing away.",
+ "written_by": "The held-out sentences were written by a GPT model (OpenAI), the development sentences by Claude (Anthropic). A second GPT chat, which did not know the intended answer, matched every sentence to one of the pair's two Lean statements; only sentences it matched as intended were kept.",
+ "selected_from_sha256": "c68c2b6aa67b16a0bf48703b84a94f5050035dfa6de28a8dfb9034cbc78e78b4",
+ "heldout": [
+  {
+   "name": "Tier0.equation_partner_1_ae",
+   "pair": "equation_partner_1",
+   "template": "equation_partner",
+   "label": "AE",
+   "group": "N",
+   "k": 1,
+   "text": "For every natural number x there is a natural number y with x + y = 0."
+  },
+  {
+   "name": "Tier0.equation_partner_1_ae",
+   "pair": "equation_partner_1",
+   "template": "equation_partner",
+   "label": "AE",
+   "group": "N",
+   "k": 2,
+   "text": "Each natural number x has some natural number y, which may depend on x, such that x + y = 0."
+  },
+  {
+   "name": "Tier0.equation_partner_1_ea",
+   "pair": "equation_partner_1",
+   "template": "equation_partner",
+   "label": "EA",
+   "group": "N",
+   "k": 1,
+   "text": "There is a natural number y such that x + y = 0 for every natural number x."
+  },
+  {
+   "name": "Tier0.equation_partner_1_ea",
+   "pair": "equation_partner_1",
+   "template": "equation_partner",
+   "label": "EA",
+   "group": "N",
+   "k": 2,
+   "text": "Some natural number y satisfies x + y = 0 for all natural numbers x at once."
+  },
+  {
+   "name": "Tier0.equation_partner_1_ae",
+   "pair": "equation_partner_1",
+   "template": "equation_partner",
+   "label": "AE",
+   "group": "V",
+   "k": 1,
+   "text": "There is a natural number y with x + y = 0 for every natural number x, where y may depend on x."
+  },
+  {
+   "name": "Tier0.equation_partner_1_ae",
+   "pair": "equation_partner_1",
+   "template": "equation_partner",
+   "label": "AE",
+   "group": "V",
+   "k": 2,
+   "text": "Some natural number y satisfying x + y = 0 exists for each natural number x, possibly a different y for each x."
+  },
+  {
+   "name": "Tier0.equation_partner_1_ea",
+   "pair": "equation_partner_1",
+   "template": "equation_partner",
+   "label": "EA",
+   "group": "V",
+   "k": 1,
+   "text": "Every natural number x satisfies x + y = 0 for one and the same natural number y."
+  },
+  {
+   "name": "Tier0.equation_partner_1_ea",
+   "pair": "equation_partner_1",
+   "template": "equation_partner",
+   "label": "EA",
+   "group": "V",
+   "k": 2,
+   "text": "For all natural numbers x, x + y = 0, where y is a single natural number fixed independently of x."
+  },
+  {
+   "name": "Tier0.equation_partner_2_ae",
+   "pair": "equation_partner_2",
+   "template": "equation_partner",
+   "label": "AE",
+   "group": "N",
+   "k": 1,
+   "text": "For every integer x there is an integer y with x · y = 0."
+  },
+  {
+   "name": "Tier0.equation_partner_2_ae",
+   "pair": "equation_partner_2",
+   "template": "equation_partner",
+   "label": "AE",
+   "group": "N",
+   "k": 2,
+   "text": "Each integer x has at least one integer y, possibly depending on x, such that x · y = 0."
+  },
+  {
+   "name": "Tier0.equation_partner_2_ea",
+   "pair": "equation_partner_2",
+   "template": "equation_partner",
+   "label": "EA",
+   "group": "N",
+   "k": 1,
+   "text": "There is an integer y such that x · y = 0 for every integer x."
+  },
+  {
+   "name": "Tier0.equation_partner_2_ea",
+   "pair": "equation_partner_2",
+   "template": "equation_partner",
+   "label": "EA",
+   "group": "N",
+   "k": 2,
+   "text": "Some integer y makes x · y = 0 true for all integers x simultaneously."
+  },
+  {
+   "name": "Tier0.equation_partner_2_ae",
+   "pair": "equation_partner_2",
+   "template": "equation_partner",
+   "label": "AE",
+   "group": "V",
+   "k": 1,
+   "text": "There is an integer y with x · y = 0 for each integer x, where y may depend on x."
+  },
+  {
+   "name": "Tier0.equation_partner_2_ae",
+   "pair": "equation_partner_2",
+   "template": "equation_partner",
+   "label": "AE",
+   "group": "V",
+   "k": 2,
+   "text": "Some integer y satisfies x · y = 0 for any integer x, though the y may change as x changes."
+  },
+  {
+   "name": "Tier0.equation_partner_2_ea",
+   "pair": "equation_partner_2",
+   "template": "equation_partner",
+   "label": "EA",
+   "group": "V",
+   "k": 1,
+   "text": "Every integer x satisfies x · y = 0 for one and the same integer y."
+  },
+  {
+   "name": "Tier0.equation_partner_2_ea",
+   "pair": "equation_partner_2",
+   "template": "equation_partner",
+   "label": "EA",
+   "group": "V",
+   "k": 2,
+   "text": "All integers x give x · y = 0 when multiplied by a single integer y that is the same for every x."
+  },
+  {
+   "name": "Tier0.equation_partner_3_ae",
+   "pair": "equation_partner_3",
+   "template": "equation_partner",
+   "label": "AE",
+   "group": "N",
+   "k": 1,
+   "text": "For every rational number x there is a rational number y with x · y = 1."
+  },
+  {
+   "name": "Tier0.equation_partner_3_ae",
+   "pair": "equation_partner_3",
+   "template": "equation_partner",
+   "label": "AE",
+   "group": "N",
+   "k": 2,
+   "text": "Each rational number x has some rational number y, depending on x, for which x · y = 1."
+  },
+  {
+   "name": "Tier0.equation_partner_3_ea",
+   "pair": "equation_partner_3",
+   "template": "equation_partner",
+   "label": "EA",
+   "group": "N",
+   "k": 1,
+   "text": "There is a rational number y such that x · y = 1 for every rational number x."
+  },
+  {
+   "name": "Tier0.equation_partner_3_ea",
+   "pair": "equation_partner_3",
+   "template": "equation_partner",
+   "label": "EA",
+   "group": "N",
+   "k": 2,
+   "text": "Some rational number y satisfies x · y = 1 for all rational numbers x."
+  },
+  {
+   "name": "Tier0.equation_partner_3_ae",
+   "pair": "equation_partner_3",
+   "template": "equation_partner",
+   "label": "AE",
+   "group": "V",
+   "k": 1,
+   "text": "There is a rational number y with x · y = 1 for every rational number x, where y may depend on x."
+  },
+  {
+   "name": "Tier0.equation_partner_3_ae",
+   "pair": "equation_partner_3",
+   "template": "equation_partner",
+   "label": "AE",
+   "group": "V",
+   "k": 2,
+   "text": "Some rational number y satisfying x · y = 1 can be found for each rational number x, with a possibly different y for different x."
+  },
+  {
+   "name": "Tier0.equation_partner_3_ea",
+   "pair": "equation_partner_3",
+   "template": "equation_partner",
+   "label": "EA",
+   "group": "V",
+   "k": 1,
+   "text": "Every rational number x satisfies x · y = 1 for one and the same rational number y."
+  },
+  {
+   "name": "Tier0.equation_partner_3_ea",
+   "pair": "equation_partner_3",
+   "template": "equation_partner",
+   "label": "EA",
+   "group": "V",
+   "k": 2,
+   "text": "For all rational numbers x, x · y = 1 holds with a fixed rational number y that does not depend on x."
+  },
+  {
+   "name": "Tier0.fin_order_1_ae",
+   "pair": "fin_order_1",
+   "template": "fin_order",
+   "label": "AE",
+   "group": "N",
+   "k": 1,
+   "text": "For every element x of the set {0, 1, 2, 3, 4} there is an element y of the same set with x ≤ y."
+  },
+  {
+   "name": "Tier0.fin_order_1_ae",
+   "pair": "fin_order_1",
+   "template": "fin_order",
+   "label": "AE",
+   "group": "N",
+   "k": 2,
+   "text": "Each x in the set {0, 1, 2, 3, 4} has some y in that set, possibly depending on x, such that x ≤ y."
+  },
+  {
+   "name": "Tier0.fin_order_1_ea",
+   "pair": "fin_order_1",
+   "template": "fin_order",
+   "label": "EA",
+   "group": "N",
+   "k": 1,
+   "text": "There is an element y of the set {0, 1, 2, 3, 4} such that x ≤ y for every element x of that set."
+  },
+  {
+   "name": "Tier0.fin_order_1_ea",
+   "pair": "fin_order_1",
+   "template": "fin_order",
+   "label": "EA",
+   "group": "N",
+   "k": 2,
+   "text": "Some member y of the set {0, 1, 2, 3, 4} satisfies x ≤ y for all members x of the set at once."
+  },
+  {
+   "name": "Tier0.fin_order_1_ae",
+   "pair": "fin_order_1",
+   "template": "fin_order",
+   "label": "AE",
+   "group": "V",
+   "k": 1,
+   "text": "There is an element y of the set {0, 1, 2, 3, 4} with x ≤ y for each element x of that set, where y may depend on x."
+  },
+  {
+   "name": "Tier0.fin_order_1_ae",
+   "pair": "fin_order_1",
+   "template": "fin_order",
+   "label": "AE",
+   "group": "V",
+   "k": 2,
+   "text": "Some y in the set {0, 1, 2, 3, 4} satisfies x ≤ y for any x in that set, with y chosen separately for each x."
+  },
+  {
+   "name": "Tier0.fin_order_1_ea",
+   "pair": "fin_order_1",
+   "template": "fin_order",
+   "label": "EA",
+   "group": "V",
+   "k": 1,
+   "text": "Every element x of the set {0, 1, 2, 3, 4} satisfies x ≤ y for one and the same element y of that set."
+  },
+  {
+   "name": "Tier0.fin_order_1_ea",
+   "pair": "fin_order_1",
+   "template": "fin_order",
+   "label": "EA",
+   "group": "V",
+   "k": 2,
+   "text": "All members x of the set {0, 1, 2, 3, 4} obey x ≤ y, where y is a fixed member of the set that does not depend on x."
+  },
+  {
+   "name": "Tier0.fin_order_2_ae",
+   "pair": "fin_order_2",
+   "template": "fin_order",
+   "label": "AE",
+   "group": "N",
+   "k": 1,
+   "text": "For each element x of the set {0, 1, 2, 3} there exists an element y of that set with x < y."
+  },
+  {
+   "name": "Tier0.fin_order_2_ae",
+   "pair": "fin_order_2",
+   "template": "fin_order",
+   "label": "AE",
+   "group": "N",
+   "k": 2,
+   "text": "Every x in the set {0, 1, 2, 3} admits some y in the same set, which may vary with x, satisfying x < y."
+  },
+  {
+   "name": "Tier0.fin_order_2_ea",
+   "pair": "fin_order_2",
+   "template": "fin_order",
+   "label": "EA",
+   "group": "N",
+   "k": 1,
+   "text": "There is an element y of the set {0, 1, 2, 3} such that x < y for every element x of that set."
+  },
+  {
+   "name": "Tier0.fin_order_2_ea",
+   "pair": "fin_order_2",
+   "template": "fin_order",
+   "label": "EA",
+   "group": "N",
+   "k": 2,
+   "text": "Some y in the set {0, 1, 2, 3} satisfies x < y for all x in the set simultaneously."
+  },
+  {
+   "name": "Tier0.fin_order_2_ae",
+   "pair": "fin_order_2",
+   "template": "fin_order",
+   "label": "AE",
+   "group": "V",
+   "k": 1,
+   "text": "There is, for every element x of the set {0, 1, 2, 3}, an element y of that set with x < y."
+  },
+  {
+   "name": "Tier0.fin_order_2_ae",
+   "pair": "fin_order_2",
+   "template": "fin_order",
+   "label": "AE",
+   "group": "V",
+   "k": 2,
+   "text": "Some y in the set {0, 1, 2, 3} with x < y exists for each x in that set, the choice of y depending on x."
+  },
+  {
+   "name": "Tier0.fin_order_2_ea",
+   "pair": "fin_order_2",
+   "template": "fin_order",
+   "label": "EA",
+   "group": "V",
+   "k": 1,
+   "text": "Every element x of the set {0, 1, 2, 3} satisfies x < y for one and the same element y of that set."
+  },
+  {
+   "name": "Tier0.fin_order_2_ea",
+   "pair": "fin_order_2",
+   "template": "fin_order",
+   "label": "EA",
+   "group": "V",
+   "k": 2,
+   "text": "For all x in the set {0, 1, 2, 3}, x < y holds, where y is a single fixed member of that set that works for every x."
+  },
+  {
+   "name": "Tier0.fin_order_3_ae",
+   "pair": "fin_order_3",
+   "template": "fin_order",
+   "label": "AE",
+   "group": "N",
+   "k": 1,
+   "text": "For every element x of the set {0, 1, 2} there is an element y of that set with y ≤ x."
+  },
+  {
+   "name": "Tier0.fin_order_3_ae",
+   "pair": "fin_order_3",
+   "template": "fin_order",
+   "label": "AE",
+   "group": "N",
+   "k": 2,
+   "text": "Each x in the set {0, 1, 2} has at least one y in the same set satisfying y ≤ x."
+  },
+  {
+   "name": "Tier0.fin_order_3_ea",
+   "pair": "fin_order_3",
+   "template": "fin_order",
+   "label": "EA",
+   "group": "N",
+   "k": 1,
+   "text": "There is an element y of the set {0, 1, 2} such that y ≤ x for every element x of that set."
+  },
+  {
+   "name": "Tier0.fin_order_3_ea",
+   "pair": "fin_order_3",
+   "template": "fin_order",
+   "label": "EA",
+   "group": "N",
+   "k": 2,
+   "text": "Some member y of the set {0, 1, 2} satisfies y ≤ x for all members x of the set."
+  },
+  {
+   "name": "Tier0.fin_order_3_ae",
+   "pair": "fin_order_3",
+   "template": "fin_order",
+   "label": "AE",
+   "group": "V",
+   "k": 1,
+   "text": "There is an element y of the set {0, 1, 2} with y ≤ x for each element x of that set, where y may be different for different x."
+  },
+  {
+   "name": "Tier0.fin_order_3_ae",
+   "pair": "fin_order_3",
+   "template": "fin_order",
+   "label": "AE",
+   "group": "V",
+   "k": 2,
+   "text": "Some y in the set {0, 1, 2} satisfies y ≤ x, given any x in the set, with y depending on the given x."
+  },
+  {
+   "name": "Tier0.fin_order_3_ea",
+   "pair": "fin_order_3",
+   "template": "fin_order",
+   "label": "EA",
+   "group": "V",
+   "k": 1,
+   "text": "Every element x of the set {0, 1, 2} satisfies y ≤ x for one and the same element y of that set."
+  },
+  {
+   "name": "Tier0.fin_order_3_ea",
+   "pair": "fin_order_3",
+   "template": "fin_order",
+   "label": "EA",
+   "group": "V",
+   "k": 2,
+   "text": "All members x of the set {0, 1, 2} have y ≤ x, where y is a single member of the set that is the same for every x."
+  },
+  {
+   "name": "Tier0.function_zeros_1_ae",
+   "pair": "function_zeros_1",
+   "template": "function_zeros",
+   "label": "AE",
+   "group": "N",
+   "k": 1,
+   "text": "For every function f from the real numbers to the real numbers there is a real number x with f(x) = 0."
+  },
+  {
+   "name": "Tier0.function_zeros_1_ae",
+   "pair": "function_zeros_1",
+   "template": "function_zeros",
+   "label": "AE",
+   "group": "N",
+   "k": 2,
+   "text": "Each function f from the reals to the reals has some real number x, which may depend on f, such that f(x) = 0."
+  },
+  {
+   "name": "Tier0.function_zeros_1_ea",
+   "pair": "function_zeros_1",
+   "template": "function_zeros",
+   "label": "EA",
+   "group": "N",
+   "k": 1,
+   "text": "There is a real number x such that f(x) = 0 for every function f from the real numbers to the real numbers."
+  },
+  {
+   "name": "Tier0.function_zeros_1_ea",
+   "pair": "function_zeros_1",
+   "template": "function_zeros",
+   "label": "EA",
+   "group": "N",
+   "k": 2,
+   "text": "Some real number x satisfies f(x) = 0 for all functions f from the reals to the reals."
+  },
+  {
+   "name": "Tier0.function_zeros_1_ae",
+   "pair": "function_zeros_1",
+   "template": "function_zeros",
+   "label": "AE",
+   "group": "V",
+   "k": 1,
+   "text": "There is a real number x with f(x) = 0 for every function f from the real numbers to the real numbers, where x may depend on f."
+  },
+  {
+   "name": "Tier0.function_zeros_1_ae",
+   "pair": "function_zeros_1",
+   "template": "function_zeros",
+   "label": "AE",
+   "group": "V",
+   "k": 2,
+   "text": "Some real number x satisfies f(x) = 0, given any function f from the reals to the reals, with x chosen according to f."
+  },
+  {
+   "name": "Tier0.function_zeros_1_ea",
+   "pair": "function_zeros_1",
+   "template": "function_zeros",
+   "label": "EA",
+   "group": "V",
+   "k": 1,
+   "text": "Every function f from the real numbers to the real numbers satisfies f(x) = 0 for one and the same real number x."
+  },
+  {
+   "name": "Tier0.function_zeros_1_ea",
+   "pair": "function_zeros_1",
+   "template": "function_zeros",
+   "label": "EA",
+   "group": "V",
+   "k": 2,
+   "text": "All functions f from the reals to the reals vanish at a common real number x, that is f(x) = 0, with the same x for every f."
+  },
+  {
+   "name": "Tier0.function_zeros_2_ae",
+   "pair": "function_zeros_2",
+   "template": "function_zeros",
+   "label": "AE",
+   "group": "N",
+   "k": 1,
+   "text": "For every function f from the natural numbers to the natural numbers there is a natural number n with f(n) = n."
+  },
+  {
+   "name": "Tier0.function_zeros_2_ae",
+   "pair": "function_zeros_2",
+   "template": "function_zeros",
+   "label": "AE",
+   "group": "N",
+   "k": 2,
+   "text": "Each function f from the natural numbers to the natural numbers has at least one natural number n, possibly depending on f, such that f(n) = n."
+  },
+  {
+   "name": "Tier0.function_zeros_2_ea",
+   "pair": "function_zeros_2",
+   "template": "function_zeros",
+   "label": "EA",
+   "group": "N",
+   "k": 1,
+   "text": "There is a natural number n such that f(n) = n for every function f from the natural numbers to the natural numbers."
+  },
+  {
+   "name": "Tier0.function_zeros_2_ea",
+   "pair": "function_zeros_2",
+   "template": "function_zeros",
+   "label": "EA",
+   "group": "N",
+   "k": 2,
+   "text": "Some natural number n satisfies f(n) = n for all functions f from the natural numbers to the natural numbers at once."
+  },
+  {
+   "name": "Tier0.function_zeros_2_ae",
+   "pair": "function_zeros_2",
+   "template": "function_zeros",
+   "label": "AE",
+   "group": "V",
+   "k": 1,
+   "text": "There is a natural number n with f(n) = n for each function f from the natural numbers to the natural numbers, where n may depend on f."
+  },
+  {
+   "name": "Tier0.function_zeros_2_ae",
+   "pair": "function_zeros_2",
+   "template": "function_zeros",
+   "label": "AE",
+   "group": "V",
+   "k": 2,
+   "text": "Some natural number n satisfying f(n) = n exists for every function f from the natural numbers to the natural numbers, possibly a different n for different f."
+  },
+  {
+   "name": "Tier0.function_zeros_2_ea",
+   "pair": "function_zeros_2",
+   "template": "function_zeros",
+   "label": "EA",
+   "group": "V",
+   "k": 1,
+   "text": "Every function f from the natural numbers to the natural numbers satisfies f(n) = n for one and the same natural number n."
+  },
+  {
+   "name": "Tier0.function_zeros_2_ea",
+   "pair": "function_zeros_2",
+   "template": "function_zeros",
+   "label": "EA",
+   "group": "V",
+   "k": 2,
+   "text": "For all functions f from the natural numbers to the natural numbers, f(n) = n, where n is one natural number that does not depend on f."
+  },
+  {
+   "name": "Tier0.function_zeros_3_ae",
+   "pair": "function_zeros_3",
+   "template": "function_zeros",
+   "label": "AE",
+   "group": "N",
+   "k": 1,
+   "text": "For every function f from the real numbers to the real numbers there is a real number x with f(x) = x."
+  },
+  {
+   "name": "Tier0.function_zeros_3_ae",
+   "pair": "function_zeros_3",
+   "template": "function_zeros",
+   "label": "AE",
+   "group": "N",
+   "k": 2,
+   "text": "Each function f from the reals to the reals has some real number x, which may depend on f, for which f(x) = x."
+  },
+  {
+   "name": "Tier0.function_zeros_3_ea",
+   "pair": "function_zeros_3",
+   "template": "function_zeros",
+   "label": "EA",
+   "group": "N",
+   "k": 1,
+   "text": "There is a real number x such that f(x) = x for every function f from the real numbers to the real numbers."
+  },
+  {
+   "name": "Tier0.function_zeros_3_ea",
+   "pair": "function_zeros_3",
+   "template": "function_zeros",
+   "label": "EA",
+   "group": "N",
+   "k": 2,
+   "text": "Some real number x satisfies f(x) = x for all functions f from the reals to the reals simultaneously."
+  },
+  {
+   "name": "Tier0.function_zeros_3_ae",
+   "pair": "function_zeros_3",
+   "template": "function_zeros",
+   "label": "AE",
+   "group": "V",
+   "k": 1,
+   "text": "There is a real number x with f(x) = x for every function f from the real numbers to the real numbers, where x may depend on f."
+  },
+  {
+   "name": "Tier0.function_zeros_3_ae",
+   "pair": "function_zeros_3",
+   "template": "function_zeros",
+   "label": "AE",
+   "group": "V",
+   "k": 2,
+   "text": "Some real number x satisfies f(x) = x for any function f from the reals to the reals, with x picked separately for each f."
+  },
+  {
+   "name": "Tier0.function_zeros_3_ea",
+   "pair": "function_zeros_3",
+   "template": "function_zeros",
+   "label": "EA",
+   "group": "V",
+   "k": 1,
+   "text": "Every function f from the real numbers to the real numbers satisfies f(x) = x for one and the same real number x."
+  },
+  {
+   "name": "Tier0.function_zeros_3_ea",
+   "pair": "function_zeros_3",
+   "template": "function_zeros",
+   "label": "EA",
+   "group": "V",
+   "k": 2,
+   "text": "All functions f from the reals to the reals have f(x) = x at a common real number x, the same x for every f."
+  },
+  {
+   "name": "Tier0.polynomial_partner_1_ae",
+   "pair": "polynomial_partner_1",
+   "template": "polynomial_partner",
+   "label": "AE",
+   "group": "N",
+   "k": 1,
+   "text": "For every polynomial p with rational coefficients there is a polynomial q with rational coefficients such that p · q = 0."
+  },
+  {
+   "name": "Tier0.polynomial_partner_1_ae",
+   "pair": "polynomial_partner_1",
+   "template": "polynomial_partner",
+   "label": "AE",
+   "group": "N",
+   "k": 2,
+   "text": "Each polynomial p with rational coefficients has some polynomial q with rational coefficients, possibly depending on p, with p · q = 0."
+  },
+  {
+   "name": "Tier0.polynomial_partner_1_ea",
+   "pair": "polynomial_partner_1",
+   "template": "polynomial_partner",
+   "label": "EA",
+   "group": "N",
+   "k": 1,
+   "text": "There is a polynomial q with rational coefficients such that p · q = 0 for every polynomial p with rational coefficients."
+  },
+  {
+   "name": "Tier0.polynomial_partner_1_ea",
+   "pair": "polynomial_partner_1",
+   "template": "polynomial_partner",
+   "label": "EA",
+   "group": "N",
+   "k": 2,
+   "text": "Some polynomial q with rational coefficients satisfies p · q = 0 for all polynomials p with rational coefficients at once."
+  },
+  {
+   "name": "Tier0.polynomial_partner_1_ae",
+   "pair": "polynomial_partner_1",
+   "template": "polynomial_partner",
+   "label": "AE",
+   "group": "V",
+   "k": 1,
+   "text": "There is a polynomial q with rational coefficients with p · q = 0 for every polynomial p with rational coefficients, where q may depend on p."
+  },
+  {
+   "name": "Tier0.polynomial_partner_1_ae",
+   "pair": "polynomial_partner_1",
+   "template": "polynomial_partner",
+   "label": "AE",
+   "group": "V",
+   "k": 2,
+   "text": "Some polynomial q with rational coefficients satisfies p · q = 0 whenever p is a polynomial with rational coefficients, the choice of q depending on p."
+  },
+  {
+   "name": "Tier0.polynomial_partner_1_ea",
+   "pair": "polynomial_partner_1",
+   "template": "polynomial_partner",
+   "label": "EA",
+   "group": "V",
+   "k": 1,
+   "text": "Every polynomial p with rational coefficients satisfies p · q = 0 for one and the same polynomial q with rational coefficients."
+  },
+  {
+   "name": "Tier0.polynomial_partner_1_ea",
+   "pair": "polynomial_partner_1",
+   "template": "polynomial_partner",
+   "label": "EA",
+   "group": "V",
+   "k": 2,
+   "text": "All polynomials p with rational coefficients give p · q = 0 when multiplied by a single polynomial q with rational coefficients that does not depend on p."
+  },
+  {
+   "name": "Tier0.polynomial_partner_2_ae",
+   "pair": "polynomial_partner_2",
+   "template": "polynomial_partner",
+   "label": "AE",
+   "group": "N",
+   "k": 1,
+   "text": "For every polynomial p with rational coefficients there is a polynomial q with rational coefficients with p · q = 1."
+  },
+  {
+   "name": "Tier0.polynomial_partner_2_ae",
+   "pair": "polynomial_partner_2",
+   "template": "polynomial_partner",
+   "label": "AE",
+   "group": "N",
+   "k": 2,
+   "text": "Each polynomial p over the rationals has some polynomial q over the rationals, which may depend on p, such that p · q = 1."
+  },
+  {
+   "name": "Tier0.polynomial_partner_2_ea",
+   "pair": "polynomial_partner_2",
+   "template": "polynomial_partner",
+   "label": "EA",
+   "group": "N",
+   "k": 1,
+   "text": "There is a polynomial q with rational coefficients such that p · q = 1 for every polynomial p with rational coefficients."
+  },
+  {
+   "name": "Tier0.polynomial_partner_2_ea",
+   "pair": "polynomial_partner_2",
+   "template": "polynomial_partner",
+   "label": "EA",
+   "group": "N",
+   "k": 2,
+   "text": "Some polynomial q over the rationals satisfies p · q = 1 for all polynomials p over the rationals simultaneously."
+  },
+  {
+   "name": "Tier0.polynomial_partner_2_ae",
+   "pair": "polynomial_partner_2",
+   "template": "polynomial_partner",
+   "label": "AE",
+   "group": "V",
+   "k": 1,
+   "text": "There is a polynomial q with rational coefficients satisfying p · q = 1 for each polynomial p with rational coefficients, where q may depend on p."
+  },
+  {
+   "name": "Tier0.polynomial_partner_2_ae",
+   "pair": "polynomial_partner_2",
+   "template": "polynomial_partner",
+   "label": "AE",
+   "group": "V",
+   "k": 2,
+   "text": "Some polynomial q over the rationals with p · q = 1 can be found for any polynomial p over the rationals, possibly a different q for different p."
+  },
+  {
+   "name": "Tier0.polynomial_partner_2_ea",
+   "pair": "polynomial_partner_2",
+   "template": "polynomial_partner",
+   "label": "EA",
+   "group": "V",
+   "k": 1,
+   "text": "Every polynomial p with rational coefficients satisfies p · q = 1 for one and the same polynomial q with rational coefficients."
+  },
+  {
+   "name": "Tier0.polynomial_partner_2_ea",
+   "pair": "polynomial_partner_2",
+   "template": "polynomial_partner",
+   "label": "EA",
+   "group": "V",
+   "k": 2,
+   "text": "For all polynomials p over the rationals, p · q = 1, where q is one fixed polynomial over the rationals not depending on p."
+  },
+  {
+   "name": "Tier0.polynomial_partner_3_ae",
+   "pair": "polynomial_partner_3",
+   "template": "polynomial_partner",
+   "label": "AE",
+   "group": "N",
+   "k": 1,
+   "text": "For every polynomial p with rational coefficients there is a polynomial q with rational coefficients with p + q = p."
+  },
+  {
+   "name": "Tier0.polynomial_partner_3_ae",
+   "pair": "polynomial_partner_3",
+   "template": "polynomial_partner",
+   "label": "AE",
+   "group": "N",
+   "k": 2,
+   "text": "Each polynomial p over the rationals has at least one polynomial q over the rationals, possibly depending on p, for which p + q = p."
+  },
+  {
+   "name": "Tier0.polynomial_partner_3_ea",
+   "pair": "polynomial_partner_3",
+   "template": "polynomial_partner",
+   "label": "EA",
+   "group": "N",
+   "k": 1,
+   "text": "There is a polynomial q with rational coefficients such that p + q = p for every polynomial p with rational coefficients."
+  },
+  {
+   "name": "Tier0.polynomial_partner_3_ea",
+   "pair": "polynomial_partner_3",
+   "template": "polynomial_partner",
+   "label": "EA",
+   "group": "N",
+   "k": 2,
+   "text": "Some polynomial q over the rationals satisfies p + q = p for all polynomials p over the rationals."
+  },
+  {
+   "name": "Tier0.polynomial_partner_3_ae",
+   "pair": "polynomial_partner_3",
+   "template": "polynomial_partner",
+   "label": "AE",
+   "group": "V",
+   "k": 1,
+   "text": "There is a polynomial q with rational coefficients such that p + q = p for each polynomial p with rational coefficients, where q may depend on p."
+  },
+  {
+   "name": "Tier0.polynomial_partner_3_ae",
+   "pair": "polynomial_partner_3",
+   "template": "polynomial_partner",
+   "label": "AE",
+   "group": "V",
+   "k": 2,
+   "text": "Some polynomial q over the rationals satisfies p + q = p, whichever polynomial p over the rationals is given, with q chosen to suit p."
+  },
+  {
+   "name": "Tier0.polynomial_partner_3_ea",
+   "pair": "polynomial_partner_3",
+   "template": "polynomial_partner",
+   "label": "EA",
+   "group": "V",
+   "k": 1,
+   "text": "Every polynomial p with rational coefficients satisfies p + q = p for one and the same polynomial q with rational coefficients."
+  },
+  {
+   "name": "Tier0.polynomial_partner_3_ea",
+   "pair": "polynomial_partner_3",
+   "template": "polynomial_partner",
+   "label": "EA",
+   "group": "V",
+   "k": 2,
+   "text": "All polynomials p over the rationals have p + q = p, where q is a single polynomial over the rationals that is the same for every p."
+  },
+  {
+   "name": "Tier0.powers_1_ae",
+   "pair": "powers_1",
+   "template": "powers",
+   "label": "AE",
+   "group": "N",
+   "k": 1,
+   "text": "For every natural number n there is a natural number m with 2^m = n."
+  },
+  {
+   "name": "Tier0.powers_1_ae",
+   "pair": "powers_1",
+   "template": "powers",
+   "label": "AE",
+   "group": "N",
+   "k": 2,
+   "text": "Each natural number n equals 2^m for some natural number m, which may depend on n."
+  },
+  {
+   "name": "Tier0.powers_1_ea",
+   "pair": "powers_1",
+   "template": "powers",
+   "label": "EA",
+   "group": "N",
+   "k": 1,
+   "text": "There is a natural number m such that 2^m = n for every natural number n."
+  },
+  {
+   "name": "Tier0.powers_1_ea",
+   "pair": "powers_1",
+   "template": "powers",
+   "label": "EA",
+   "group": "N",
+   "k": 2,
+   "text": "Some natural number m satisfies 2^m = n for all natural numbers n."
+  },
+  {
+   "name": "Tier0.powers_1_ae",
+   "pair": "powers_1",
+   "template": "powers",
+   "label": "AE",
+   "group": "V",
+   "k": 1,
+   "text": "There is a natural number m with 2^m = n for each natural number n, where m may depend on n."
+  },
+  {
+   "name": "Tier0.powers_1_ae",
+   "pair": "powers_1",
+   "template": "powers",
+   "label": "AE",
+   "group": "V",
+   "k": 2,
+   "text": "Some natural number m satisfies 2^m = n, given any natural number n, with m chosen to suit n."
+  },
+  {
+   "name": "Tier0.powers_1_ea",
+   "pair": "powers_1",
+   "template": "powers",
+   "label": "EA",
+   "group": "V",
+   "k": 1,
+   "text": "Every natural number n satisfies 2^m = n for one and the same natural number m."
+  },
+  {
+   "name": "Tier0.powers_1_ea",
+   "pair": "powers_1",
+   "template": "powers",
+   "label": "EA",
+   "group": "V",
+   "k": 2,
+   "text": "All natural numbers n are equal to 2^m, where m is a single natural number that does not depend on n."
+  },
+  {
+   "name": "Tier0.powers_2_ae",
+   "pair": "powers_2",
+   "template": "powers",
+   "label": "AE",
+   "group": "N",
+   "k": 1,
+   "text": "For every natural number n there is a natural number m with n^m = 1."
+  },
+  {
+   "name": "Tier0.powers_2_ae",
+   "pair": "powers_2",
+   "template": "powers",
+   "label": "AE",
+   "group": "N",
+   "k": 2,
+   "text": "Each natural number n has some natural number m, possibly depending on n, such that n^m = 1."
+  },
+  {
+   "name": "Tier0.powers_2_ea",
+   "pair": "powers_2",
+   "template": "powers",
+   "label": "EA",
+   "group": "N",
+   "k": 1,
+   "text": "There is a natural number m such that n^m = 1 for every natural number n."
+  },
+  {
+   "name": "Tier0.powers_2_ea",
+   "pair": "powers_2",
+   "template": "powers",
+   "label": "EA",
+   "group": "N",
+   "k": 2,
+   "text": "Some natural number m satisfies n^m = 1 for all natural numbers n at once."
+  },
+  {
+   "name": "Tier0.powers_2_ae",
+   "pair": "powers_2",
+   "template": "powers",
+   "label": "AE",
+   "group": "V",
+   "k": 1,
+   "text": "There is a natural number m with n^m = 1 for every natural number n, where m may depend on n."
+  },
+  {
+   "name": "Tier0.powers_2_ae",
+   "pair": "powers_2",
+   "template": "powers",
+   "label": "AE",
+   "group": "V",
+   "k": 2,
+   "text": "Some natural number m satisfying n^m = 1 can be found for each natural number n, possibly a different m for each n."
+  },
+  {
+   "name": "Tier0.powers_2_ea",
+   "pair": "powers_2",
+   "template": "powers",
+   "label": "EA",
+   "group": "V",
+   "k": 1,
+   "text": "Every natural number n satisfies n^m = 1 for one and the same natural number m."
+  },
+  {
+   "name": "Tier0.powers_2_ea",
+   "pair": "powers_2",
+   "template": "powers",
+   "label": "EA",
+   "group": "V",
+   "k": 2,
+   "text": "For all natural numbers n, n^m = 1, where m is a single natural number fixed independently of n."
+  },
+  {
+   "name": "Tier0.powers_3_ae",
+   "pair": "powers_3",
+   "template": "powers",
+   "label": "AE",
+   "group": "N",
+   "k": 1,
+   "text": "For every natural number n there is a natural number m with n^m = 0."
+  },
+  {
+   "name": "Tier0.powers_3_ae",
+   "pair": "powers_3",
+   "template": "powers",
+   "label": "AE",
+   "group": "N",
+   "k": 2,
+   "text": "Each natural number n has at least one natural number m, which may depend on n, for which n^m = 0."
+  },
+  {
+   "name": "Tier0.powers_3_ea",
+   "pair": "powers_3",
+   "template": "powers",
+   "label": "EA",
+   "group": "N",
+   "k": 1,
+   "text": "There is a natural number m such that n^m = 0 for every natural number n."
+  },
+  {
+   "name": "Tier0.powers_3_ea",
+   "pair": "powers_3",
+   "template": "powers",
+   "label": "EA",
+   "group": "N",
+   "k": 2,
+   "text": "Some natural number m satisfies n^m = 0 for all natural numbers n."
+  },
+  {
+   "name": "Tier0.powers_3_ae",
+   "pair": "powers_3",
+   "template": "powers",
+   "label": "AE",
+   "group": "V",
+   "k": 1,
+   "text": "There is a natural number m with n^m = 0 for each natural number n, where m may depend on n."
+  },
+  {
+   "name": "Tier0.powers_3_ae",
+   "pair": "powers_3",
+   "template": "powers",
+   "label": "AE",
+   "group": "V",
+   "k": 2,
+   "text": "Some natural number m satisfies n^m = 0 whenever n is a natural number, with m chosen according to n."
+  },
+  {
+   "name": "Tier0.powers_3_ea",
+   "pair": "powers_3",
+   "template": "powers",
+   "label": "EA",
+   "group": "V",
+   "k": 1,
+   "text": "Every natural number n satisfies n^m = 0 for one and the same natural number m."
+  },
+  {
+   "name": "Tier0.powers_3_ea",
+   "pair": "powers_3",
+   "template": "powers",
+   "label": "EA",
+   "group": "V",
+   "k": 2,
+   "text": "All natural numbers n give n^m = 0 when raised to a single natural number m that does not depend on n."
+  },
+  {
+   "name": "Tier0.set_membership_1_ae",
+   "pair": "set_membership_1",
+   "template": "set_membership",
+   "label": "AE",
+   "group": "N",
+   "k": 1,
+   "text": "For every subset s of the set {0, 1, 2} there is an element x of {0, 1, 2} that is not in s."
+  },
+  {
+   "name": "Tier0.set_membership_1_ae",
+   "pair": "set_membership_1",
+   "template": "set_membership",
+   "label": "AE",
+   "group": "N",
+   "k": 2,
+   "text": "Each subset s of the set {0, 1, 2} leaves out some element x of {0, 1, 2}, where x may depend on s."
+  },
+  {
+   "name": "Tier0.set_membership_1_ea",
+   "pair": "set_membership_1",
+   "template": "set_membership",
+   "label": "EA",
+   "group": "N",
+   "k": 1,
+   "text": "There is an element x of the set {0, 1, 2} such that x ∉ s for every subset s of {0, 1, 2}."
+  },
+  {
+   "name": "Tier0.set_membership_1_ea",
+   "pair": "set_membership_1",
+   "template": "set_membership",
+   "label": "EA",
+   "group": "N",
+   "k": 2,
+   "text": "Some element x of the set {0, 1, 2} lies outside all subsets s of {0, 1, 2}."
+  },
+  {
+   "name": "Tier0.set_membership_1_ae",
+   "pair": "set_membership_1",
+   "template": "set_membership",
+   "label": "AE",
+   "group": "V",
+   "k": 1,
+   "text": "There is an element x of the set {0, 1, 2} with x not in s for each subset s of {0, 1, 2}, where x may depend on s."
+  },
+  {
+   "name": "Tier0.set_membership_1_ae",
+   "pair": "set_membership_1",
+   "template": "set_membership",
+   "label": "AE",
+   "group": "V",
+   "k": 2,
+   "text": "Some element x of the set {0, 1, 2} lies outside s whenever s is a subset of {0, 1, 2}, with x chosen according to s."
+  },
+  {
+   "name": "Tier0.set_membership_1_ea",
+   "pair": "set_membership_1",
+   "template": "set_membership",
+   "label": "EA",
+   "group": "V",
+   "k": 1,
+   "text": "Every subset s of the set {0, 1, 2} fails to contain x for one and the same element x of {0, 1, 2}."
+  },
+  {
+   "name": "Tier0.set_membership_1_ea",
+   "pair": "set_membership_1",
+   "template": "set_membership",
+   "label": "EA",
+   "group": "V",
+   "k": 2,
+   "text": "All subsets s of the set {0, 1, 2} leave out a common element x of {0, 1, 2}, one x that is the same for every s."
+  },
+  {
+   "name": "Tier0.set_membership_2_ae",
+   "pair": "set_membership_2",
+   "template": "set_membership",
+   "label": "AE",
+   "group": "N",
+   "k": 1,
+   "text": "For every set s of natural numbers there is a natural number x that is not in s."
+  },
+  {
+   "name": "Tier0.set_membership_2_ae",
+   "pair": "set_membership_2",
+   "template": "set_membership",
+   "label": "AE",
+   "group": "N",
+   "k": 2,
+   "text": "Each set s of natural numbers leaves out at least one natural number x, which may depend on s."
+  },
+  {
+   "name": "Tier0.set_membership_2_ea",
+   "pair": "set_membership_2",
+   "template": "set_membership",
+   "label": "EA",
+   "group": "N",
+   "k": 1,
+   "text": "There is a natural number x such that x ∉ s for every set s of natural numbers."
+  },
+  {
+   "name": "Tier0.set_membership_2_ea",
+   "pair": "set_membership_2",
+   "template": "set_membership",
+   "label": "EA",
+   "group": "N",
+   "k": 2,
+   "text": "Some natural number x lies outside all sets s of natural numbers."
+  },
+  {
+   "name": "Tier0.set_membership_2_ae",
+   "pair": "set_membership_2",
+   "template": "set_membership",
+   "label": "AE",
+   "group": "V",
+   "k": 1,
+   "text": "There is a natural number x with x ∉ s for every set s of natural numbers, where x may depend on s."
+  },
+  {
+   "name": "Tier0.set_membership_2_ae",
+   "pair": "set_membership_2",
+   "template": "set_membership",
+   "label": "AE",
+   "group": "V",
+   "k": 2,
+   "text": "Some natural number x lies outside s whenever s is a set of natural numbers, possibly a different x for each s."
+  },
+  {
+   "name": "Tier0.set_membership_2_ea",
+   "pair": "set_membership_2",
+   "template": "set_membership",
+   "label": "EA",
+   "group": "V",
+   "k": 1,
+   "text": "Every set s of natural numbers omits x for one and the same natural number x."
+  },
+  {
+   "name": "Tier0.set_membership_2_ea",
+   "pair": "set_membership_2",
+   "template": "set_membership",
+   "label": "EA",
+   "group": "V",
+   "k": 2,
+   "text": "All sets s of natural numbers exclude a common natural number x, the same x for every s."
+  },
+  {
+   "name": "Tier0.set_membership_3_ae",
+   "pair": "set_membership_3",
+   "template": "set_membership",
+   "label": "AE",
+   "group": "N",
+   "k": 1,
+   "text": "For every finite set s of natural numbers there is a natural number x with x ∈ s."
+  },
+  {
+   "name": "Tier0.set_membership_3_ae",
+   "pair": "set_membership_3",
+   "template": "set_membership",
+   "label": "AE",
+   "group": "N",
+   "k": 2,
+   "text": "Each finite set s of natural numbers contains some natural number x, which may depend on s."
+  },
+  {
+   "name": "Tier0.set_membership_3_ea",
+   "pair": "set_membership_3",
+   "template": "set_membership",
+   "label": "EA",
+   "group": "N",
+   "k": 1,
+   "text": "There is a natural number x such that x ∈ s for every finite set s of natural numbers."
+  },
+  {
+   "name": "Tier0.set_membership_3_ea",
+   "pair": "set_membership_3",
+   "template": "set_membership",
+   "label": "EA",
+   "group": "N",
+   "k": 2,
+   "text": "Some natural number x lies in all finite sets s of natural numbers."
+  },
+  {
+   "name": "Tier0.set_membership_3_ae",
+   "pair": "set_membership_3",
+   "template": "set_membership",
+   "label": "AE",
+   "group": "V",
+   "k": 1,
+   "text": "There is a natural number x with x ∈ s for each finite set s of natural numbers, where x may depend on s."
+  },
+  {
+   "name": "Tier0.set_membership_3_ae",
+   "pair": "set_membership_3",
+   "template": "set_membership",
+   "label": "AE",
+   "group": "V",
+   "k": 2,
+   "text": "Some natural number x belongs to s, given any finite set s of natural numbers, with x chosen according to s."
+  },
+  {
+   "name": "Tier0.set_membership_3_ea",
+   "pair": "set_membership_3",
+   "template": "set_membership",
+   "label": "EA",
+   "group": "V",
+   "k": 1,
+   "text": "Every finite set s of natural numbers contains x for one and the same natural number x."
+  },
+  {
+   "name": "Tier0.set_membership_3_ea",
+   "pair": "set_membership_3",
+   "template": "set_membership",
+   "label": "EA",
+   "group": "V",
+   "k": 2,
+   "text": "All finite sets s of natural numbers contain a common natural number x, so that x ∈ s with the same x for every s."
+  },
+  {
+   "name": "Tier0.sum_of_squares_1_ae",
+   "pair": "sum_of_squares_1",
+   "template": "sum_of_squares",
+   "label": "AE",
+   "group": "N",
+   "k": 1,
+   "text": "For every real number x there is a real number y with x² + y² < 0."
+  },
+  {
+   "name": "Tier0.sum_of_squares_1_ae",
+   "pair": "sum_of_squares_1",
+   "template": "sum_of_squares",
+   "label": "AE",
+   "group": "N",
+   "k": 2,
+   "text": "Each real number x has some real number y, which may depend on x, such that x² + y² < 0."
+  },
+  {
+   "name": "Tier0.sum_of_squares_1_ea",
+   "pair": "sum_of_squares_1",
+   "template": "sum_of_squares",
+   "label": "EA",
+   "group": "N",
+   "k": 1,
+   "text": "There is a real number y such that x² + y² < 0 for every real number x."
+  },
+  {
+   "name": "Tier0.sum_of_squares_1_ea",
+   "pair": "sum_of_squares_1",
+   "template": "sum_of_squares",
+   "label": "EA",
+   "group": "N",
+   "k": 2,
+   "text": "Some real number y makes x² + y² < 0 hold for all real numbers x."
+  },
+  {
+   "name": "Tier0.sum_of_squares_1_ae",
+   "pair": "sum_of_squares_1",
+   "template": "sum_of_squares",
+   "label": "AE",
+   "group": "V",
+   "k": 1,
+   "text": "There is a real number y with x² + y² < 0 for every real number x, where y may depend on x."
+  },
+  {
+   "name": "Tier0.sum_of_squares_1_ae",
+   "pair": "sum_of_squares_1",
+   "template": "sum_of_squares",
+   "label": "AE",
+   "group": "V",
+   "k": 2,
+   "text": "Some real number y satisfies x² + y² < 0 for any real number x, with y picked separately for each x."
+  },
+  {
+   "name": "Tier0.sum_of_squares_1_ea",
+   "pair": "sum_of_squares_1",
+   "template": "sum_of_squares",
+   "label": "EA",
+   "group": "V",
+   "k": 1,
+   "text": "Every real number x satisfies x² + y² < 0 for one and the same real number y."
+  },
+  {
+   "name": "Tier0.sum_of_squares_1_ea",
+   "pair": "sum_of_squares_1",
+   "template": "sum_of_squares",
+   "label": "EA",
+   "group": "V",
+   "k": 2,
+   "text": "For all real numbers x, x² + y² < 0, where y is a single real number fixed independently of x."
+  },
+  {
+   "name": "Tier0.sum_of_squares_2_ae",
+   "pair": "sum_of_squares_2",
+   "template": "sum_of_squares",
+   "label": "AE",
+   "group": "N",
+   "k": 1,
+   "text": "For every real number x there is a real number y with 0 ≤ x² + y²."
+  },
+  {
+   "name": "Tier0.sum_of_squares_2_ae",
+   "pair": "sum_of_squares_2",
+   "template": "sum_of_squares",
+   "label": "AE",
+   "group": "N",
+   "k": 2,
+   "text": "Each real number x has at least one real number y, possibly depending on x, such that 0 ≤ x² + y²."
+  },
+  {
+   "name": "Tier0.sum_of_squares_2_ea",
+   "pair": "sum_of_squares_2",
+   "template": "sum_of_squares",
+   "label": "EA",
+   "group": "N",
+   "k": 1,
+   "text": "There is a real number y such that 0 ≤ x² + y² for every real number x."
+  },
+  {
+   "name": "Tier0.sum_of_squares_2_ea",
+   "pair": "sum_of_squares_2",
+   "template": "sum_of_squares",
+   "label": "EA",
+   "group": "N",
+   "k": 2,
+   "text": "Some real number y satisfies 0 ≤ x² + y² for all real numbers x at once."
+  },
+  {
+   "name": "Tier0.sum_of_squares_2_ae",
+   "pair": "sum_of_squares_2",
+   "template": "sum_of_squares",
+   "label": "AE",
+   "group": "V",
+   "k": 1,
+   "text": "There is a real number y with 0 ≤ x² + y² for each real number x, where y may depend on x."
+  },
+  {
+   "name": "Tier0.sum_of_squares_2_ae",
+   "pair": "sum_of_squares_2",
+   "template": "sum_of_squares",
+   "label": "AE",
+   "group": "V",
+   "k": 2,
+   "text": "Some real number y satisfying 0 ≤ x² + y² exists for every real number x, possibly a different y for different x."
+  },
+  {
+   "name": "Tier0.sum_of_squares_2_ea",
+   "pair": "sum_of_squares_2",
+   "template": "sum_of_squares",
+   "label": "EA",
+   "group": "V",
+   "k": 1,
+   "text": "Every real number x satisfies 0 ≤ x² + y² for one and the same real number y."
+  },
+  {
+   "name": "Tier0.sum_of_squares_2_ea",
+   "pair": "sum_of_squares_2",
+   "template": "sum_of_squares",
+   "label": "EA",
+   "group": "V",
+   "k": 2,
+   "text": "All real numbers x have 0 ≤ x² + y², where y is a single real number that does not change with x."
+  },
+  {
+   "name": "Tier0.sum_of_squares_3_ae",
+   "pair": "sum_of_squares_3",
+   "template": "sum_of_squares",
+   "label": "AE",
+   "group": "N",
+   "k": 1,
+   "text": "For every real number x there is a real number y with x² + y² = −1."
+  },
+  {
+   "name": "Tier0.sum_of_squares_3_ae",
+   "pair": "sum_of_squares_3",
+   "template": "sum_of_squares",
+   "label": "AE",
+   "group": "N",
+   "k": 2,
+   "text": "Each real number x has some real number y, which may depend on x, for which x² + y² = −1."
+  },
+  {
+   "name": "Tier0.sum_of_squares_3_ea",
+   "pair": "sum_of_squares_3",
+   "template": "sum_of_squares",
+   "label": "EA",
+   "group": "N",
+   "k": 1,
+   "text": "There is a real number y such that x² + y² = −1 for every real number x."
+  },
+  {
+   "name": "Tier0.sum_of_squares_3_ea",
+   "pair": "sum_of_squares_3",
+   "template": "sum_of_squares",
+   "label": "EA",
+   "group": "N",
+   "k": 2,
+   "text": "Some real number y satisfies x² + y² = −1 for all real numbers x simultaneously."
+  },
+  {
+   "name": "Tier0.sum_of_squares_3_ae",
+   "pair": "sum_of_squares_3",
+   "template": "sum_of_squares",
+   "label": "AE",
+   "group": "V",
+   "k": 1,
+   "text": "There is a real number y with x² + y² = −1 for every real number x, where y may depend on x."
+  },
+  {
+   "name": "Tier0.sum_of_squares_3_ae",
+   "pair": "sum_of_squares_3",
+   "template": "sum_of_squares",
+   "label": "AE",
+   "group": "V",
+   "k": 2,
+   "text": "Some real number y satisfies x² + y² = −1 whenever x is a real number, with y chosen according to x."
+  },
+  {
+   "name": "Tier0.sum_of_squares_3_ea",
+   "pair": "sum_of_squares_3",
+   "template": "sum_of_squares",
+   "label": "EA",
+   "group": "V",
+   "k": 1,
+   "text": "Every real number x satisfies x² + y² = −1 for one and the same real number y."
+  },
+  {
+   "name": "Tier0.sum_of_squares_3_ea",
+   "pair": "sum_of_squares_3",
+   "template": "sum_of_squares",
+   "label": "EA",
+   "group": "V",
+   "k": 2,
+   "text": "For all real numbers x, x² + y² = −1 holds with a common real number y, the same y for every x."
+  },
+  {
+   "name": "Tier0.surjectivity_1_ae",
+   "pair": "surjectivity_1",
+   "template": "surjectivity",
+   "label": "AE",
+   "group": "N",
+   "k": 1,
+   "text": "For every integer y there is an integer x with 2 · x = y."
+  },
+  {
+   "name": "Tier0.surjectivity_1_ae",
+   "pair": "surjectivity_1",
+   "template": "surjectivity",
+   "label": "AE",
+   "group": "N",
+   "k": 2,
+   "text": "Each integer y equals 2 · x for some integer x, which may depend on y."
+  },
+  {
+   "name": "Tier0.surjectivity_1_ea",
+   "pair": "surjectivity_1",
+   "template": "surjectivity",
+   "label": "EA",
+   "group": "N",
+   "k": 1,
+   "text": "There is an integer x such that 2 · x = y for every integer y."
+  },
+  {
+   "name": "Tier0.surjectivity_1_ea",
+   "pair": "surjectivity_1",
+   "template": "surjectivity",
+   "label": "EA",
+   "group": "N",
+   "k": 2,
+   "text": "Some integer x satisfies 2 · x = y for all integers y at once."
+  },
+  {
+   "name": "Tier0.surjectivity_1_ae",
+   "pair": "surjectivity_1",
+   "template": "surjectivity",
+   "label": "AE",
+   "group": "V",
+   "k": 1,
+   "text": "There is an integer x with 2 · x = y for every integer y, where x may depend on y."
+  },
+  {
+   "name": "Tier0.surjectivity_1_ae",
+   "pair": "surjectivity_1",
+   "template": "surjectivity",
+   "label": "AE",
+   "group": "V",
+   "k": 2,
+   "text": "Some integer x satisfies 2 · x = y whenever y is an integer, with x chosen according to y."
+  },
+  {
+   "name": "Tier0.surjectivity_1_ea",
+   "pair": "surjectivity_1",
+   "template": "surjectivity",
+   "label": "EA",
+   "group": "V",
+   "k": 1,
+   "text": "Every integer y equals 2 · x for one and the same integer x."
+  },
+  {
+   "name": "Tier0.surjectivity_1_ea",
+   "pair": "surjectivity_1",
+   "template": "surjectivity",
+   "label": "EA",
+   "group": "V",
+   "k": 2,
+   "text": "All integers y satisfy 2 · x = y, where x is a single integer that is the same for every y."
+  },
+  {
+   "name": "Tier0.surjectivity_2_ae",
+   "pair": "surjectivity_2",
+   "template": "surjectivity",
+   "label": "AE",
+   "group": "N",
+   "k": 1,
+   "text": "For every natural number y there is a natural number x with x + 1 = y."
+  },
+  {
+   "name": "Tier0.surjectivity_2_ae",
+   "pair": "surjectivity_2",
+   "template": "surjectivity",
+   "label": "AE",
+   "group": "N",
+   "k": 2,
+   "text": "Each natural number y has some natural number x, possibly depending on y, such that x + 1 = y."
+  },
+  {
+   "name": "Tier0.surjectivity_2_ea",
+   "pair": "surjectivity_2",
+   "template": "surjectivity",
+   "label": "EA",
+   "group": "N",
+   "k": 1,
+   "text": "There is a natural number x such that x + 1 = y for every natural number y."
+  },
+  {
+   "name": "Tier0.surjectivity_2_ea",
+   "pair": "surjectivity_2",
+   "template": "surjectivity",
+   "label": "EA",
+   "group": "N",
+   "k": 2,
+   "text": "Some natural number x satisfies x + 1 = y for all natural numbers y."
+  },
+  {
+   "name": "Tier0.surjectivity_2_ae",
+   "pair": "surjectivity_2",
+   "template": "surjectivity",
+   "label": "AE",
+   "group": "V",
+   "k": 1,
+   "text": "There is a natural number x with x + 1 = y for each natural number y, where x may depend on y."
+  },
+  {
+   "name": "Tier0.surjectivity_2_ae",
+   "pair": "surjectivity_2",
+   "template": "surjectivity",
+   "label": "AE",
+   "group": "V",
+   "k": 2,
+   "text": "Some natural number x satisfying x + 1 = y exists for every natural number y, with a possibly different x for each y."
+  },
+  {
+   "name": "Tier0.surjectivity_2_ea",
+   "pair": "surjectivity_2",
+   "template": "surjectivity",
+   "label": "EA",
+   "group": "V",
+   "k": 1,
+   "text": "Every natural number y satisfies x + 1 = y for one and the same natural number x."
+  },
+  {
+   "name": "Tier0.surjectivity_2_ea",
+   "pair": "surjectivity_2",
+   "template": "surjectivity",
+   "label": "EA",
+   "group": "V",
+   "k": 2,
+   "text": "For all natural numbers y, y = x + 1, where x is a single natural number fixed independently of y."
+  },
+  {
+   "name": "Tier0.surjectivity_3_ae",
+   "pair": "surjectivity_3",
+   "template": "surjectivity",
+   "label": "AE",
+   "group": "N",
+   "k": 1,
+   "text": "For every rational number y there is a rational number x with x · x = y."
+  },
+  {
+   "name": "Tier0.surjectivity_3_ae",
+   "pair": "surjectivity_3",
+   "template": "surjectivity",
+   "label": "AE",
+   "group": "N",
+   "k": 2,
+   "text": "Each rational number y equals x · x for some rational number x, which may depend on y."
+  },
+  {
+   "name": "Tier0.surjectivity_3_ea",
+   "pair": "surjectivity_3",
+   "template": "surjectivity",
+   "label": "EA",
+   "group": "N",
+   "k": 1,
+   "text": "There is a rational number x such that x · x = y for every rational number y."
+  },
+  {
+   "name": "Tier0.surjectivity_3_ea",
+   "pair": "surjectivity_3",
+   "template": "surjectivity",
+   "label": "EA",
+   "group": "N",
+   "k": 2,
+   "text": "Some rational number x satisfies x · x = y for all rational numbers y at once."
+  },
+  {
+   "name": "Tier0.surjectivity_3_ae",
+   "pair": "surjectivity_3",
+   "template": "surjectivity",
+   "label": "AE",
+   "group": "V",
+   "k": 1,
+   "text": "There is a rational number x with x · x = y for every rational number y, where x may depend on y."
+  },
+  {
+   "name": "Tier0.surjectivity_3_ae",
+   "pair": "surjectivity_3",
+   "template": "surjectivity",
+   "label": "AE",
+   "group": "V",
+   "k": 2,
+   "text": "Some rational number x satisfies x · x = y, given any rational number y, the x being chosen to fit that y."
+  },
+  {
+   "name": "Tier0.surjectivity_3_ea",
+   "pair": "surjectivity_3",
+   "template": "surjectivity",
+   "label": "EA",
+   "group": "V",
+   "k": 1,
+   "text": "Every rational number y satisfies x · x = y for one and the same rational number x."
+  },
+  {
+   "name": "Tier0.surjectivity_3_ea",
+   "pair": "surjectivity_3",
+   "template": "surjectivity",
+   "label": "EA",
+   "group": "V",
+   "k": 2,
+   "text": "All rational numbers y are equal to x · x, where x is a single rational number that does not depend on y."
+  }
+ ],
+ "development": [
+  {
+   "name": "Tier0.absorbing_1_ae",
+   "pair": "absorbing_1",
+   "template": "absorbing",
+   "label": "AE",
+   "group": "N",
+   "k": 1,
+   "text": "For every integer x there is an integer z with z · x = z."
+  },
+  {
+   "name": "Tier0.absorbing_1_ae",
+   "pair": "absorbing_1",
+   "template": "absorbing",
+   "label": "AE",
+   "group": "N",
+   "k": 2,
+   "text": "Each integer x has some integer z such that z · x = z."
+  },
+  {
+   "name": "Tier0.absorbing_1_ea",
+   "pair": "absorbing_1",
+   "template": "absorbing",
+   "label": "EA",
+   "group": "N",
+   "k": 1,
+   "text": "There is an integer z such that z · x = z for every integer x."
+  },
+  {
+   "name": "Tier0.absorbing_1_ea",
+   "pair": "absorbing_1",
+   "template": "absorbing",
+   "label": "EA",
+   "group": "N",
+   "k": 2,
+   "text": "Some integer z stays equal to itself when multiplied by any integer x."
+  },
+  {
+   "name": "Tier0.absorbing_1_ae",
+   "pair": "absorbing_1",
+   "template": "absorbing",
+   "label": "AE",
+   "group": "V",
+   "k": 1,
+   "text": "There exists an integer z with z · x = z for every integer x, where z may depend on x."
+  },
+  {
+   "name": "Tier0.absorbing_1_ae",
+   "pair": "absorbing_1",
+   "template": "absorbing",
+   "label": "AE",
+   "group": "V",
+   "k": 2,
+   "text": "Some integer z is unchanged when multiplied by x, for each integer x, with z chosen depending on x."
+  },
+  {
+   "name": "Tier0.absorbing_1_ea",
+   "pair": "absorbing_1",
+   "template": "absorbing",
+   "label": "EA",
+   "group": "V",
+   "k": 1,
+   "text": "Every integer x satisfies z · x = z for one common integer z."
+  },
+  {
+   "name": "Tier0.absorbing_1_ea",
+   "pair": "absorbing_1",
+   "template": "absorbing",
+   "label": "EA",
+   "group": "V",
+   "k": 2,
+   "text": "All integers x leave z unchanged under multiplication, z being a single integer that is the same for each x."
+  }
+ ]
+}

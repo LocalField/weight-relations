@@ -1,0 +1,176 @@
+{
+ "model": "goedel",
+ "registration": "prereg/binder-move-capacity.md \u00a78.3",
+ "dtype": "bf16",
+ "prompts": 8,
+ "decided_layers": [
+  0,
+  35
+ ],
+ "offloaded_layers": [
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34
+ ],
+ "tolerance": 0.01,
+ "decided_on": [
+  "heads",
+  "logits"
+ ],
+ "worst_decided": {
+  "heads": 0.0023394462186843157,
+  "z_recomputed": 0.006335036363452673,
+  "residual": 0.004464285913854837,
+  "logits": 0.0024316899944096804
+ },
+ "worst_all_layers": {
+  "heads": 0.0035965864080935717,
+  "z_recomputed": 0.006550276186317205,
+  "residual": 0.006097560748457909,
+  "logits": 0.0024316899944096804
+ },
+ "pass": true,
+ "rows": [
+  {
+   "tokens": 100,
+   "decided_layers": {
+    "heads": 0.001991799334064126,
+    "z_recomputed": 0.004849532153457403,
+    "residual": 0.004464285913854837,
+    "logits": 0.0017189235659316182
+   },
+   "all_layers": {
+    "heads": 0.0035915090702474117,
+    "z_recomputed": 0.006550276186317205,
+    "residual": 0.005597014911472797,
+    "logits": 0.0017189235659316182
+   }
+  },
+  {
+   "tokens": 99,
+   "decided_layers": {
+    "heads": 0.0020251295063644648,
+    "z_recomputed": 0.004622305743396282,
+    "residual": 0.002676792908459902,
+    "logits": 0.001727367634885013
+   },
+   "all_layers": {
+    "heads": 0.0032848010305315256,
+    "z_recomputed": 0.005498723592609167,
+    "residual": 0.005163944326341152,
+    "logits": 0.001727367634885013
+   }
+  },
+  {
+   "tokens": 101,
+   "decided_layers": {
+    "heads": 0.0021492259111255407,
+    "z_recomputed": 0.0039265952073037624,
+    "residual": 0.0017605633474886417,
+    "logits": 0.0019870183896273375
+   },
+   "all_layers": {
+    "heads": 0.0034753046929836273,
+    "z_recomputed": 0.005173536017537117,
+    "residual": 0.006097560748457909,
+    "logits": 0.0019870183896273375
+   }
+  },
+  {
+   "tokens": 98,
+   "decided_layers": {
+    "heads": 0.0020677417051047087,
+    "z_recomputed": 0.006335036363452673,
+    "residual": 0.0021306818816810846,
+    "logits": 0.001241880701854825
+   },
+   "all_layers": {
+    "heads": 0.0034376962576061487,
+    "z_recomputed": 0.006335036363452673,
+    "residual": 0.004488950129598379,
+    "logits": 0.001241880701854825
+   }
+  },
+  {
+   "tokens": 107,
+   "decided_layers": {
+    "heads": 0.0023394462186843157,
+    "z_recomputed": 0.003969446290284395,
+    "residual": 0.00248893816024065,
+    "logits": 0.0018398708198219538
+   },
+   "all_layers": {
+    "heads": 0.0034111286513507366,
+    "z_recomputed": 0.004569620825350285,
+    "residual": 0.0052083334885537624,
+    "logits": 0.0018398708198219538
+   }
+  },
+  {
+   "tokens": 106,
+   "decided_layers": {
+    "heads": 0.0021398700773715973,
+    "z_recomputed": 0.00471082329750061,
+    "residual": 0.0016025641234591603,
+    "logits": 0.0024316899944096804
+   },
+   "all_layers": {
+    "heads": 0.00328893237747252,
+    "z_recomputed": 0.005493573844432831,
+    "residual": 0.00561797758564353,
+    "logits": 0.0024316899944096804
+   }
+  },
+  {
+   "tokens": 99,
+   "decided_layers": {
+    "heads": 0.002287482377141714,
+    "z_recomputed": 0.003613110166043043,
+    "residual": 0.0021476594265550375,
+    "logits": 0.002110847271978855
+   },
+   "all_layers": {
+    "heads": 0.0033794802147895098,
+    "z_recomputed": 0.005939483642578125,
+    "residual": 0.005845323670655489,
+    "logits": 0.002110847271978855
+   }
+  },
+  {
+   "tokens": 106,
+   "decided_layers": {
+    "heads": 0.0021862764842808247,
+    "z_recomputed": 0.004028549883514643,
+    "residual": 0.0023053279146552086,
+    "logits": 0.0012747065629810095
+   },
+   "all_layers": {
+    "heads": 0.0035965864080935717,
+    "z_recomputed": 0.005400267895311117,
+    "residual": 0.0053571430034935474,
+    "logits": 0.0012747065629810095
+   }
+  }
+ ],
+ "cuda_peak_bytes": 11709218304,
+ "sources_sha256": {
+  "src/weight_relations/activations.py": "f4912efdec3930f6eb618b2ba6d732880c9ee34597b98d7644ee9d7831d76121",
+  "examples/binder_move_w1.py": "15c19199956f18b7a1e96592c1550aa10472d4ebd886df21949955915564dabb"
+ }
+}
