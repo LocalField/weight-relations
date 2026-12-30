@@ -18,12 +18,14 @@ that measures them in real Qwen checkpoints from the weights alone.
 | 7 | Qwen4-35B-A3B (released 2026-12-04): which results carry over, which do not, and a weight-only q/k-norm scan of its full-attention layers (0 of 320 rotary planes continuous). | [Qwen4](docs/qwen4.md), [scan](results/qwen4-35b-a3b-qknorm-scan.json) | Architecture from primary sources. Partial-RoPE and gated-output statements are derived and numerically checked, not yet in Lean. |
 | 8 | Qwen3.8-27B (dense, Qwen3.5 architecture): the residual O(d) gauge carries (plain pre-norm residual, unlike Qwen4); 0 of 512 rotary planes continuous; stored q and k norm gains bit-identical on 2,038 of 3,072 position-free coordinates (Qwen4: 11 of 1,920). | [Qwen3.8](docs/qwen3.8.md), [scan](results/qwen3.8-27b-qknorm-scan.json), [gain equality](results/qwen3.8-27b-qknorm-gain-equality.json) | Residual carry-over derived and checked on a tiny model built from the Transformers implementation, not proved in Lean for this architecture. Gain equality measured; its explanation is partial. |
 
-The Lean project (`formal/`) builds on Lean 4.29.1 and Mathlib `5e932f97dd`. Its 25 audited results use only
+| 9 | Which attention heads can write a statement's first binder, `∀` or `∃`, in two models that translate mathematics into Lean, predicted from the weights before any sentence was run. A head's largest possible effect on the `∀`-against-`∃` logit ranks its measured effect in both models (Spearman 0.71 and 0.68). Most of that is overall head size: random word pairs do almost as well (medians 0.71 and 0.67). Separately, both models tend to choose the quantifier the sentence mentions first: with reversed wordings only 6 of 48 pairs come out right in either model, against 48 and 43 of 48 with aligned wordings. | [preregistration and results](prereg/binder-move-capacity.md), [sentences](prereg/binder-move-sentences.json), [Goedel](results/binder-move-w1-stats-goedel.json), [StepFun](results/binder-move-w1-stats-stepfun.json) | Goedel-Formalizer-V2-8B and StepFun-Formalizer-7B. By the registered rule the prediction is specific to the binder in both, in StepFun exactly at the limit (5 of 100 random word pairs reach it). A predictor with head size removed passes in Goedel and fails in StepFun. Direct effects only: nothing here is causal, and the models answered without their usual reasoning step. |
+
+The Lean project (`formal/`) builds on Lean 4.35.0-rc3 and Mathlib `c55e6e786f`. Its 25 audited results use only
 `propext`, `Classical.choice` and `Quot.sound`, with no `sorry`. See [formal/README.md](formal/README.md).
 
-This repository's public history starts at v0.4. Finding 6 was registered (prereg committed before the model
-was inspected) in the private development repository that precedes it. Commit ids quoted in `docs/` and
-`li-head-ranking/` refer to that repository.
+This repository's public history starts at v0.4. Findings 6 and 9 were registered (prereg committed before the model
+was inspected, or before any sentence was run) in the private development repository that precedes it. Commit ids
+quoted in `docs/`, `li-head-ranking/` and `prereg/binder-move-capacity.md` refer to that repository.
 
 Measurements never certify mathematics here. Numerical records are exported with
 `formal_status = not_submitted_to_lean`; only Lean certifies a claim.
@@ -38,7 +40,15 @@ python examples/qwen4_qknorm_scan.py --repo Qwen/Qwen3.8-27B --revision 37561816
     --out results/qwen3.8-27b-qknorm-scan.json                                    # 16 KB; same for qknorm_gain_equality.py
 ```
 
-The previous-token experiment (finding 6) needs Qwen2.5-0.5B locally; see its write-up.
+The previous-token experiment (finding 6) needs Qwen2.5-0.5B locally; see its write-up. The binder experiment
+(finding 9) needs both formalizers in `checkpoints/`, `torch`, `transformers` and `accelerate`, and a 12 GB GPU for its
+two measuring steps:
+
+```sh
+export PYTHONPATH=src
+python examples/binder_move_capacity_seal.py && python examples/binder_move_alignment_seal.py   # CPU, minutes each
+for step in prompts check run stats; do python examples/binder_move_w1.py $step goedel; done    # then stepfun
+```
 
 ## The toolkit
 
@@ -53,6 +63,10 @@ with inspectable SQL, intermediate rows, and QK/OV/RoPE operator views checked a
 The [real Qwen2 oracle](docs/validation-qwen-oracle.md) also checks the SQL block against the unchanged Transformers
 implementation and rejects deliberate RoPE/GQA/epsilon mutations. The Python package does not depend on the Lean
 project, a training loop, or any external service.
+
+`weight_relations.activations` is the one part that runs a model. It records the residual stream and each head's
+linear write in an unchanged Transformers Qwen2 or Qwen3 model, on CPU or GPU, and `decomposition_check` measures how
+well those pieces add up to what the model computed.
 
 ## Run it
 
@@ -182,7 +196,7 @@ checks for each stage.
 - This is a *prototype*, not a full transformer interpreter.
 - BF16 analysis needs optional CPU PyTorch.
 - Bias-aware functional contracts, quantized GGUF support,
-  lineage joins, actual activation analysis,
+  lineage joins,
   interval-certified spectral errors and a complete Lean bridge remain future work.
 - SQL execution covers a tiny ReLU MLP and one supplied-input Qwen2-style
   decoder block, including GQA attention, plain RoPE, RMSNorm and SwiGLU.
@@ -204,7 +218,8 @@ Contact: Brody, [Brody01728@gmail.com](mailto:Brody01728@gmail.com), ORCID
 [0009-0007-8604-5996](https://orcid.org/0009-0007-8604-5996).
 
 Synthetic tests use no externally licensed checkpoint weights. Files in `results/` hold derived numbers and
-hashes, plus the few gain values they classify, from Qwen2.5-0.5B, Qwen4-35B-A3B and Qwen3.8-27B (all Apache-2.0).
+hashes, plus the few gain values they classify, from Qwen2.5-0.5B, Qwen4-35B-A3B and Qwen3.8-27B (all Apache-2.0), and
+numbers derived from Goedel-Formalizer-V2-8B and StepFun-Formalizer-7B.
 
 ### Selected raw values (SQLite JSON1 or DuckDB JSON)
 
