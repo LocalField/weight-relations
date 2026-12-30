@@ -210,7 +210,7 @@ checks for each stage.
 
 Licensed under the Apache License 2.0 ([LICENSE](LICENSE)). To cite it: [CITATION.cff](CITATION.cff),
 DOI [10.5281/zenodo.25583308](https://doi.org/10.5281/zenodo.25583308) (all versions) or
-[10.5281/zenodo.25583309](https://doi.org/10.5281/zenodo.25583309) (v0.4.0). How it
+[10.5281/zenodo.25781077](https://doi.org/10.5281/zenodo.25781077) (v0.5.0). How it
 was made: [PROVENANCE.md](PROVENANCE.md).
 
 Contact: Brody, [Brody01728@gmail.com](mailto:Brody01728@gmail.com), ORCID
