@@ -5,7 +5,7 @@
 Exact symmetry groups of transformer attention and of the residual stream, proved in Lean 4, plus a CPU-only toolkit
 that measures them in real Qwen checkpoints from the weights alone.
 
-## Findings (v0.4)
+## Findings (v0.5)
 
 | # | Result | Where | Status |
 |---|---|---|---|
@@ -17,7 +17,6 @@ that measures them in real Qwen checkpoints from the weights alone.
 | 6 | Weights predict behaviour: the bias–bias kernel ranks previous-token heads on Qwen2.5-0.5B. | [preregistration](prereg/previous-token-bias.md), [result](results/previous-token-qwen25-05b.json), [write-up](docs/previous-token-experiment.md) | Registered before inspection. Spearman 0.32; 0 of 100 shuffled-plane controls as high (median 0.096); per layer −0.84 to +0.82. Modest, and not the best weight-only predictor: Li's `D_head` (arXiv:2607.06621), which reads only W_Q and W_K, ranks these heads better on the same model (0.59 against 0.32; difference +0.27, 95% CI 0.10 to 0.43). See the [comparison](li-head-ranking/README.md). |
 | 7 | Qwen4-35B-A3B (released 2026-12-04): which results carry over, which do not, and a weight-only q/k-norm scan of its full-attention layers (0 of 320 rotary planes continuous). | [Qwen4](docs/qwen4.md), [scan](results/qwen4-35b-a3b-qknorm-scan.json) | Architecture from primary sources. Partial-RoPE and gated-output statements are derived and numerically checked, not yet in Lean. |
 | 8 | Qwen3.8-27B (dense, Qwen3.5 architecture): the residual O(d) gauge carries (plain pre-norm residual, unlike Qwen4); 0 of 512 rotary planes continuous; stored q and k norm gains bit-identical on 2,038 of 3,072 position-free coordinates (Qwen4: 11 of 1,920). | [Qwen3.8](docs/qwen3.8.md), [scan](results/qwen3.8-27b-qknorm-scan.json), [gain equality](results/qwen3.8-27b-qknorm-gain-equality.json) | Residual carry-over derived and checked on a tiny model built from the Transformers implementation, not proved in Lean for this architecture. Gain equality measured; its explanation is partial. |
-
 | 9 | Which attention heads can write a statement's first binder, `∀` or `∃`, in two models that translate mathematics into Lean, predicted from the weights before any sentence was run. A head's largest possible effect on the `∀`-against-`∃` logit ranks its measured effect in both models (Spearman 0.71 and 0.68). Most of that is overall head size: random word pairs do almost as well (medians 0.71 and 0.67). Separately, both models tend to choose the quantifier the sentence mentions first: with reversed wordings only 6 of 48 pairs come out right in either model, against 48 and 43 of 48 with aligned wordings. | [preregistration and results](prereg/binder-move-capacity.md), [sentences](prereg/binder-move-sentences.json), [Goedel](results/binder-move-w1-stats-goedel.json), [StepFun](results/binder-move-w1-stats-stepfun.json) | Goedel-Formalizer-V2-8B and StepFun-Formalizer-7B. By the registered rule the prediction is specific to the binder in both, in StepFun exactly at the limit (5 of 100 random word pairs reach it). A predictor with head size removed passes in Goedel and fails in StepFun. Direct effects only: nothing here is causal, and the models answered without their usual reasoning step. |
 
 The Lean project (`formal/`) builds on Lean 4.35.0-rc3 and Mathlib `c55e6e786f`. Its 25 audited results use only

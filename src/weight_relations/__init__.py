@@ -3,4 +3,4 @@
 This package makes no claim to formally verify model behavior or equivalence.
 """
 
-__version__ = "0.3.0"
+__version__ = "0.5.0"

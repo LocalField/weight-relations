@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "weight-relations"
-version = "0.4.0"
+version = "0.5.0"
 description = "Queryable checkpoint archives, tiny SQL reference execution, and weight-only operator circuits"
 readme = "README.md"
 license = {text = "Apache-2.0"}
